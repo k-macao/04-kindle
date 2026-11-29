@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-28T04:38:20+00:00",
+  "checked": "2026-11-29T03:36:28+00:00",
   "providers": [
     "direct",
     "rsshub",
@@ -10,11 +10,11 @@
   "summary": {
     "ok": 24,
     "total": 25,
-    "items": 194,
+    "items": 165,
     "by_provider": {
       "direct": 2,
-      "mirror": 7,
-      "rsshub": 14,
+      "mirror": 4,
+      "rsshub": 17,
       "native": 1
     }
   },
@@ -42,7 +42,7 @@
       "group": "flash",
       "ok": true,
       "provider": "mirror",
-      "count": 10,
+      "count": 6,
       "error": "",
       "attempts": [
         {
@@ -71,7 +71,7 @@
       "group": "flash",
       "ok": true,
       "provider": "direct",
-      "count": 11,
+      "count": 10,
       "error": "",
       "attempts": [
         {
@@ -88,7 +88,7 @@
       "group": "flash",
       "ok": true,
       "provider": "mirror",
-      "count": 8,
+      "count": 4,
       "error": "",
       "attempts": [
         {
@@ -151,7 +151,7 @@
       "group": "flash",
       "ok": true,
       "provider": "rsshub",
-      "count": 11,
+      "count": 12,
       "error": "",
       "attempts": [
         {
@@ -208,7 +208,7 @@
       "group": "depth",
       "ok": true,
       "provider": "rsshub",
-      "count": 12,
+      "count": 10,
       "error": "",
       "attempts": [
         {
@@ -225,7 +225,7 @@
       "group": "depth",
       "ok": true,
       "provider": "rsshub",
-      "count": 4,
+      "count": 1,
       "error": "",
       "attempts": [
         {
@@ -242,7 +242,7 @@
       "group": "depth",
       "ok": true,
       "provider": "rsshub",
-      "count": 7,
+      "count": 3,
       "error": "",
       "attempts": [
         {
@@ -259,7 +259,7 @@
       "group": "depth",
       "ok": true,
       "provider": "rsshub",
-      "count": 1,
+      "count": 3,
       "error": "",
       "attempts": [
         {
@@ -276,7 +276,7 @@
       "group": "flash",
       "ok": true,
       "provider": "mirror",
-      "count": 10,
+      "count": 3,
       "error": "",
       "attempts": [
         {
@@ -316,7 +316,7 @@
       "group": "global",
       "ok": true,
       "provider": "rsshub",
-      "count": 2,
+      "count": 1,
       "error": "",
       "attempts": [
         {
@@ -332,19 +332,13 @@
       "name": "彭博社 · 市场",
       "group": "global",
       "ok": true,
-      "provider": "mirror",
-      "count": 11,
+      "provider": "rsshub",
+      "count": 12,
       "error": "",
       "attempts": [
         {
           "provider": "rsshub",
           "label": "https://rsshub.rss.tips",
-          "ok": false,
-          "error": "The read operation timed out"
-        },
-        {
-          "provider": "mirror",
-          "label": "https://rsshub.isrss.com",
           "ok": true,
           "error": ""
         }
@@ -355,19 +349,13 @@
       "name": "彭博社 · 经济",
       "group": "global",
       "ok": true,
-      "provider": "mirror",
-      "count": 12,
+      "provider": "rsshub",
+      "count": 6,
       "error": "",
       "attempts": [
         {
           "provider": "rsshub",
           "label": "https://rsshub.rss.tips",
-          "ok": false,
-          "error": "The read operation timed out"
-        },
-        {
-          "provider": "mirror",
-          "label": "https://rsshub.isrss.com",
           "ok": true,
           "error": ""
         }
@@ -380,7 +368,7 @@
       "ok": false,
       "provider": "",
       "count": 0,
-      "error": "rsshub/https://rsshub.rss.tips: 解析出 20 条，7 天窗口内 0 条；mirror/https://rsshub.isrss.com: 解析出 20 条，7 天窗口内 0 条；mirror/https://rsshub.cups.moe: 解析出 20 条，7 天窗口内 0 条",
+      "error": "rsshub/https://rsshub.rss.tips: 解析出 20 条，7 天窗口内 0 条；mirror/https://rsshub.isrss.com: 解析出 20 条，7 天窗口内 0 条；mirror/https://rsshub.cups.moe: XML 解析失败：syntax error: line 1, column 0",
       "attempts": [
         {
           "provider": "rsshub",
@@ -398,7 +386,7 @@
           "provider": "mirror",
           "label": "https://rsshub.cups.moe",
           "ok": false,
-          "error": "解析出 20 条，窗口内 0 条"
+          "error": "XML 解析失败：syntax error: line 1, column 0"
         },
         {
           "provider": "mirror",
@@ -471,19 +459,13 @@
       "name": "彭博社 · 政治",
       "group": "politics",
       "ok": true,
-      "provider": "mirror",
+      "provider": "rsshub",
       "count": 12,
       "error": "",
       "attempts": [
         {
           "provider": "rsshub",
           "label": "https://rsshub.rss.tips",
-          "ok": false,
-          "error": "The read operation timed out"
-        },
-        {
-          "provider": "mirror",
-          "label": "https://rsshub.isrss.com",
           "ok": true,
           "error": ""
         }
@@ -495,7 +477,7 @@
       "group": "thought",
       "ok": true,
       "provider": "rsshub",
-      "count": 2,
+      "count": 1,
       "error": "",
       "attempts": [
         {

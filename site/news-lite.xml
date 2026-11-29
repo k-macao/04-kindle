@@ -4,547 +4,551 @@
     <title>004 每日新闻聚合（精简）</title>
     <link>https://github.com/k-macao/04-kindle</link>
     <atom:link href="https://raw.githubusercontent.com/k-macao/04-kindle/main/site/news-lite.xml" rel="self" type="application/rss+xml"/>
-    <description>每天 07:00（北京时间）从 RSSHub 抓取并合并的财经、政治与哲学思想新闻，英文条目附中文译文，本次 60 条。 本期 AI 线索分析未生成（分析接口调用失败），只保留原文与中文译文。</description>
+    <description>每天 07:00（北京时间）从 RSSHub 抓取并合并的财经、政治与哲学思想新闻，英文条目附中文译文，本次 60 条。 AI 已按资产影响、证据、新鲜度与自选相关性将 10 条每日精选置顶。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 04:48:19 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 03:46:27 +0000</lastBuildDate>
     <generator>04-kindle tools/build_feed.py</generator>
     <ttl>60</ttl>
     <item>
-      <title>前10个月黑龙江省货物贸易进出口总值同比增长9.7%</title>
-      <link>https://flash.jin10.com/detail/20261128123553459800</link>
-      <guid isPermaLink="true">https://flash.jin10.com/detail/20261128123553459800</guid>
-      <pubDate>Sat, 28 Nov 2026 04:35:53 +0000</pubDate>
+      <title>【精选01·74】A股重要调整 明起实施 | 据央视新闻，日前，为加强融资融券逆周期调节，促进融资融券业务健康平稳发展，经中国证监会批准，沪深北交易所发布《关于调整融...</title>
+      <link>https://www.yicai.com/brief/103458757.html</link>
+      <guid isPermaLink="true">https://www.yicai.com/brief/103458757.html</guid>
+      <pubDate>Sun, 29 Nov 2026 01:44:18 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://yicai.com">第一财经 · 简报</source>
+      <description>&lt;p&gt;据央视新闻，日前，为加强融资融券逆周期调节，促进融资融券业务健康平稳发展，经中国证监会批准，沪深北交易所发布《关于调整融资保证金比例等相关安排的通知》，将融资保证金比例下限从100%降低至80%，此次调整将自明日（11月30日）起实施。据测算，此次调整理论上可带来增量资金近400…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：第一财经简报转述央视新闻，沪深北交易所经证监会批准发布融资保证金比例调整通知。&lt;/p&gt;&lt;p&gt;事实：融资保证金比例下限从100%降至80%，自11月30日起实施；报道称理论上可带来增量资金近4000亿元。&lt;/p&gt;&lt;p&gt;推断：这是融资融券逆周期调节的放松举措，理论上提高融资买入杠杆空间；但4000亿元为报道引述的测算值，实际增量取决于投资者意愿与市场环境。&lt;/p&gt;&lt;p&gt;影响：可能边际改善A股两融资金供给与券商两融业务活跃度，但不构成确定性资金流入。&lt;/p&gt;&lt;p&gt;验证：核对沪深北交易所及证监会官方通知原文、实施日期与测算口径。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜A股市场｜行业｜正面｜短期｜置信 65/100：融资保证金比例下限下调直接放宽两融杠杆空间，但实际资金流入取决于投资者参与意愿&lt;/p&gt;&lt;p&gt;直接｜证券公司｜行业｜正面｜中期｜置信 55/100：两融业务规模若扩张可带动券商利息收入，传导依赖实际融资余额变化&lt;/p&gt;&lt;p&gt;直接｜中国证监会｜机构｜中性｜短期｜置信 70/100：作为批准与监管主体，政策意图为逆周期调节，方向性影响需看后续配套&lt;/p&gt;&lt;p&gt;证据与共识：报道引述多方｜强度 70/100｜报道内一致；第一财经简报转述央视新闻，属媒体引述官方媒体信息，尚未见交易所原文（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：精选第 1 名｜总分 74/100｜影响 75 · 紧迫 80 · 新颖 60 · 证据 70 · 新鲜 90 · 自选 65；涉及全市场两融杠杆规则且次日实施，时效性强&lt;/p&gt;&lt;p&gt;关注命中：主题：中国政策&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>【精选02·70】伊朗海军：三艘违规油轮在关闭识别和导航系统后，进入霍尔木兹海峡东部的禁航区；其中一艘因触及水雷起火并失去动力，另外两艘同</title>
+      <link>https://flash.jin10.com/detail/20261129111938983800</link>
+      <guid isPermaLink="true">https://flash.jin10.com/detail/20261129111938983800</guid>
+      <pubDate>Sun, 29 Nov 2026 03:19:38 +0000</pubDate>
       <category>中文财经快讯</category>
       <source url="https://jin10.com">金十数据 · 快讯</source>
-      <description>金十数据11月28日讯，据哈尔滨海关统计，2026年前10个月，黑龙江省货物贸易进出口总值2830.1亿元，比去年同期增长9.7%。其中，出口877.3亿元，增长21.2%；进口1952.8亿元，增长5.2%。</description>
+      <description>&lt;p&gt;伊朗海军：三艘违规油轮在关闭识别和导航系统后，进入霍尔木兹海峡东部的禁航区；其中一艘因触及水雷起火并失去动力，另外两艘同行油轮随即改变航向，返回波斯湾方向。&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：伊朗海军称三艘油轮关闭识别和导航系统后进入霍尔木兹海峡东部禁航区，其中一艘触雷起火失去动力，另两艘改向返回波斯湾；&lt;/p&gt;&lt;p&gt;事实：上述为伊朗海军单方面表述，涉及霍尔木兹海峡航运安全事件；&lt;/p&gt;&lt;p&gt;推断：若属实，海峡航运风险上升，可能影响油轮通行与保险成本，但事件细节与责任方尚无独立来源证实；&lt;/p&gt;&lt;p&gt;影响：短期或推升航运风险溢价与地区紧张情绪，具体幅度取决于后续核实与是否影响正常航道通行；&lt;/p&gt;&lt;p&gt;验证：需等待航运机构、船东、第三方海事监测或相关国家官方确认，当前线索有限。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜霍尔木兹海峡航运｜行业｜负面｜短期｜置信 55/100：禁航区与触雷事件若属实将提高该航道通行风险与保险成本&lt;/p&gt;&lt;p&gt;间接｜原油运输｜行业｜不确定｜短期｜置信 40/100：海峡为重要原油运输通道，风险事件可能影响运输预期，但当前无运量或价格数据&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 45/100｜暂无独立互证；仅伊朗海军单方面表述，经单一RSS转述，无其他来源交叉验证（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：精选第 2 名｜总分 70/100｜影响 65 · 紧迫 70 · 新颖 60 · 证据 45 · 新鲜 100 · 自选 80；涉及重要航道安全事件，但来源单一且细节待核实&lt;/p&gt;&lt;p&gt;关注命中：行业：能源&lt;/p&gt;</description>
     </item>
     <item>
-      <title>全球股市情绪改善金银大涨 市场认为黄金进入超卖区域</title>
-      <link>https://www.cls.cn/detail/2547201</link>
-      <guid isPermaLink="true">https://www.cls.cn/detail/2547201</guid>
-      <pubDate>Sat, 28 Nov 2026 04:32:40 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://cls.cn">财联社 · 电报</source>
-      <description>【全球股市情绪改善金银大涨 市场认为黄金进入超卖区域】财联社11月28日电，受美元走软、黄金实物需求回升以及全球股市情绪改善等因素影响，国际黄金和白银期价27日大幅上涨，延续近期反弹趋势。美国节日假期后交易活动减少，一定程度上缓解了近期股市抛售给贵金属带来的承压局面。当日纽约商品…</description>
-    </item>
-    <item>
-      <title>南京发布鸿蒙智能体三年行动计划：2028年营收破千亿，集聚企业超100家</title>
-      <link>https://www.cls.cn/detail/2547200</link>
-      <guid isPermaLink="true">https://www.cls.cn/detail/2547200</guid>
-      <pubDate>Sat, 28 Nov 2026 04:26:27 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://cls.cn">财联社 · 电报</source>
-      <description>【南京发布鸿蒙智能体三年行动计划：2028年营收破千亿，集聚企业超100家】《科创板日报》28日讯，南京市今日发布《开源鸿蒙智能体发展行动计划（2026—2028年）》，部署九项重点任务，涵盖鸿蒙智能体产品发展、生态企业培育、公共服务体系完善、产业园区建设、特色OPC社区打造、安…</description>
-    </item>
-    <item>
-      <title>崔东树：1-10月汽车行业利润率3.2%、收入增1.9%、成本增3.2%、利润降26%</title>
-      <link>https://www.cls.cn/detail/2547199</link>
-      <guid isPermaLink="true">https://www.cls.cn/detail/2547199</guid>
-      <pubDate>Sat, 28 Nov 2026 04:24:18 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://cls.cn">财联社 · 电报</source>
-      <description>【崔东树：1-10月汽车行业利润率3.2%、收入增1.9%、成本增3.2%、利润降26%】财联社11月28日电，乘联分会崔东树发文称，2026年1-10月汽车生产2641万台，同比降4%，收入90589亿元增1.9%，成本80809亿元增3.2%，利润2867亿元降26%，销售利…</description>
-    </item>
-    <item>
-      <title>华福证券任志强：健全多层次稳市机制</title>
-      <link>https://news.10jqka.com.cn/20261128/c682325432.shtml</link>
-      <guid isPermaLink="true">https://news.10jqka.com.cn/20261128/c682325432.shtml</guid>
-      <pubDate>Sat, 28 Nov 2026 04:07:00 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
-      <description>华福证券总裁助理兼研究所所长任志强接受采访时表示，本次会议指出资本市场事关经济发展大局，并要求坚持目标导向、问题导向，坚持逆周期调节和改革攻坚两手抓。这一表述把资本市场的平稳健康发展放在经济发展大局中统筹考虑，同时明确稳市与改革不是二选一，而是两手抓。逆周期调节对应短期稳定，改革…</description>
-    </item>
-    <item>
-      <title>乌克兰因港口停运三个月损失近30亿美元</title>
-      <link>https://flash.jin10.com/detail/20261128120619768800</link>
-      <guid isPermaLink="true">https://flash.jin10.com/detail/20261128120619768800</guid>
-      <pubDate>Sat, 28 Nov 2026 04:06:19 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://jin10.com">金十数据 · 快讯</source>
-      <description>金十数据11月28日讯，据俄罗斯卫星网报道，在乌克兰开始袭击俄罗斯炼油厂和民用货船后，俄罗斯开始对乌克兰经济至关重要的基设施实施报复性打击。乌克兰的海上贸易因俄罗斯对港口基础设施的持续打击而严重受阻。海港出口收入骤降至15.4亿美元，低于去年同期的43.9亿美元。全国出口总额降至…</description>
-    </item>
-    <item>
-      <title>中信证券：AH两地上市公司数量或仍将快速提升</title>
-      <link>https://www.yicai.com/news/103458587.html</link>
-      <guid isPermaLink="true">https://www.yicai.com/news/103458587.html</guid>
-      <pubDate>Sat, 28 Nov 2026 04:05:23 +0000</pubDate>
-      <category>中文财经深度</category>
-      <source url="https://yicai.com">第一财经 · 最新</source>
-      <description>中信证券发文称，AH两地上市公司的数量呈现提升趋势，且2025年开始有加速特征，主要系2025年开始A2H上市显著增加，截至2026年10月31日，两地上市公司数量已达200家以上。展望来看，截至2026年11月8日，仍处于申报港股IPO的项目中有约1/3为A2H项目，故A2H上…</description>
-    </item>
-    <item>
-      <title>韩当局密切关注金正恩可能访华相关动向</title>
-      <link>https://www.zaobao.com.sg/news/world/story20261128-10071582</link>
-      <guid isPermaLink="true">https://www.zaobao.com.sg/news/world/story20261128-10071582</guid>
-      <pubDate>Sat, 28 Nov 2026 04:04:07 +0000</pubDate>
+      <title>【精选03·70】黄仁勋周二接受美国国会质询 晶片走私及国安疑虑成焦点</title>
+      <link>https://www.zaobao.com.sg/news/world/story20261129-10074598</link>
+      <guid isPermaLink="true">https://www.zaobao.com.sg/news/world/story20261129-10074598</guid>
+      <pubDate>Sun, 29 Nov 2026 02:26:15 +0000</pubDate>
       <category>政治与政策</category>
       <source url="https://zaobao.com">联合早报 · 国际</source>
-      <description>韩国情报当局说，正在密切关注朝鲜领导人金正恩可能访问中国的各种相关动向。 韩国广播公司（KBS）早前引述一名外交消息人士报道称，中国国家主席习近平11月初与韩国总统李在明会晤时曾表明，金正恩可能会访华。 报道还引述一名政府消息人士称，中国东北边境城市丹东已发布“紧急指令”，此举与…</description>
+      <description>&lt;p&gt;美国晶片巨头英伟达总裁黄仁勋星期二将接受美国国会多个委员会质询，共和与民主两党议员均要求彻查事件，并加强先进人工智能（AI）晶片出口管制。 法新社报道，黄仁勋定星期二（12月1日）接受共和党主导的众议院外交事务委员会、情报委员会及中国问题特别委员会闭门质询。 三个委员会的主席发表…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：RSS称黄仁勋将于12月1日接受美国众议院三个委员会闭门质询，议题涉及晶片走私与国安疑虑；&lt;/p&gt;&lt;p&gt;事实：报道引述法新社，三个委员会主席发表联合声明，称英伟达内部调查及让黄仁勋复职不能消除国安疑问；&lt;/p&gt;&lt;p&gt;推断：美国国会正把英伟达产品流向与出口管制执行问题作为监督重点，可能推动更严的AI晶片出口管制讨论；&lt;/p&gt;&lt;p&gt;影响：对英伟达及AI晶片供应链构成政策与合规不确定性，短期情绪偏负面，但具体政策结果未定；&lt;/p&gt;&lt;p&gt;验证：需核对三个委员会官方声明、听证安排及英伟达回应。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜英伟达｜公司｜负面｜短期｜置信 65/100：国会质询直接涉及该公司产品走私与出口管制，若推动收紧管制将影响其合规与市场预期&lt;/p&gt;&lt;p&gt;直接｜美国国会｜机构｜中性｜中期｜置信 60/100：三个委员会主导质询，后续可能影响出口管制立法或监督方向&lt;/p&gt;&lt;p&gt;间接｜AI晶片出口管制｜政策/宏观｜不确定｜中期｜置信 55/100：质询可能强化管制讨论，但报道未给出具体政策变动&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 55/100｜暂无独立互证；当前仅一个RSS来源，内容引述法新社及委员会联合声明，未提供独立第二来源（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：精选第 3 名｜总分 70/100｜影响 70 · 紧迫 65 · 新颖 55 · 证据 55 · 新鲜 90 · 自选 80；涉及英伟达与美对华晶片出口管制，属高关注议题且听证临近&lt;/p&gt;&lt;p&gt;关注命中：行业：人工智能&lt;/p&gt;</description>
     </item>
     <item>
-      <title>金银刚跌完，CME就来提高保证金，大家还在骂它打压多头，行情却突然掉头大涨。同一条规则，真能一夜换边？CME这次到底碰到</title>
-      <link>https://flash.jin10.com/detail/20261128120150186800</link>
-      <guid isPermaLink="true">https://flash.jin10.com/detail/20261128120150186800</guid>
-      <pubDate>Sat, 28 Nov 2026 04:01:50 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://jin10.com">金十数据 · 快讯</source>
-      <description>金银刚跌完，CME就来提高保证金，大家还在骂它打压多头，行情却突然掉头大涨。同一条规则，真能一夜换边？CME这次到底碰到了谁的痛处？一文带你看清真正“推手”&gt;&gt;</description>
-    </item>
-    <item>
-      <title>11月份沪牌拍卖结果公布 平均成交价为93779元</title>
-      <link>https://www.cls.cn/detail/2547197</link>
-      <guid isPermaLink="true">https://www.cls.cn/detail/2547197</guid>
-      <pubDate>Sat, 28 Nov 2026 04:00:10 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://cls.cn">财联社 · 电报</source>
-      <description>【11月份沪牌拍卖结果公布 平均成交价为93779元】财联社11月28日电，据上海发布，11月沪牌拍卖结果刚刚出炉：个人额度合计拍卖总数4229个，参加拍卖人数20384人，中标率20.7%。最低成交价93700元，平均成交价为93779元，比上个月93874元减少了95元。最低…</description>
-    </item>
-    <item>
-      <title>不满特朗普称普京“朋友” 泽连斯基敦促美对俄施压</title>
-      <link>https://news.10jqka.com.cn/20261128/c682325401.shtml</link>
-      <guid isPermaLink="true">https://news.10jqka.com.cn/20261128/c682325401.shtml</guid>
-      <pubDate>Sat, 28 Nov 2026 03:57:53 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
-      <description>在英国广播公司27日播出的采访中，乌克兰总统泽连斯基对美国总统特朗普称俄罗斯总统普京为“朋友”表达不满，并敦促美国加大力度对俄罗斯施压。俄方回应称，泽连斯基的言论表明他“不愿走和平解决的道路”。泽连斯基在位于乌克兰首都基辅的办公室接受采访时，再次以激烈言辞批评普京。他还称，特朗普…</description>
-    </item>
-    <item>
-      <title>世卫组织呼吁加快埃博拉疫苗和疗法试验 | 据央视新闻，世界卫生组织27日表示，刚果（金）本轮埃博拉疫情持续，应加快候选疫苗和疗法的临床试验。世卫组织...</title>
-      <link>https://www.yicai.com/brief/103458582.html</link>
-      <guid isPermaLink="true">https://www.yicai.com/brief/103458582.html</guid>
-      <pubDate>Sat, 28 Nov 2026 03:56:27 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://yicai.com">第一财经 · 简报</source>
-      <description>据央视新闻，世界卫生组织27日表示，刚果（金）本轮埃博拉疫情持续，应加快候选疫苗和疗法的临床试验。世卫组织在官网发布声明说，根据近期紧急委员会会议建议，世卫组织总干事谭德塞发布了更新的疫情应对建议，同时判定本轮由本迪布焦型埃博拉病毒引发的埃博拉疫情仍构成“国际关注的突发公共卫生事…</description>
-    </item>
-    <item>
-      <title>经历职业生涯最大规模清仓之一后，高盛对冲基金主管警告：AI交易最赚钱的阶段或已过去</title>
-      <link>https://wallstreetcn.com/articles/3786895</link>
-      <guid isPermaLink="true">https://wallstreetcn.com/articles/3786895</guid>
-      <pubDate>Sat, 28 Nov 2026 03:55:29 +0000</pubDate>
+      <title>【精选04·69】左右AI交易！国会听证会和英伟达GTC大会在“同一天”，黄仁勋下周如何亮相？</title>
+      <link>https://wallstreetcn.com/articles/3786924</link>
+      <guid isPermaLink="true">https://wallstreetcn.com/articles/3786924</guid>
+      <pubDate>Sun, 29 Nov 2026 02:12:23 +0000</pubDate>
       <category>中文财经深度</category>
       <source url="https://wallstreetcn.com">华尔街见闻 · 要闻文章</source>
-      <description>高盛全球对冲基金业务主管Tony Pasquariello在最新客户报告中给出罕见直白的判断：过去八周是他职业生涯中见过规模最大的清仓之一，而AI基础设施交易最丰厚的上行空间已经过去，2027年将是一个回报较少的年份。 Pasquariello的核心论据在于供需格局的转换。他认为…</description>
+      <description>&lt;p&gt;英伟达首席执行官黄仁勋正面临重返岗位后的首个重大考验，其国会听证会日程与该公司在华盛顿举行的年度GTC开发者大会发生罕见的“撞期”。 最新的日程冲突显示，在12月1日原定发表GTC主题演讲的同一天，黄仁勋必须接受美国众议院三个委员会的闭门质询，随后在12月3日作为唯一证人出席参议…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：英伟达CEO黄仁勋的国会听证会日程与公司GTC大会撞期，主题演讲改由副总裁Ian Buck承担。&lt;/p&gt;&lt;p&gt;事实：12月1日黄仁勋需接受美国众议院三个委员会闭门质询，12月3日作为唯一证人出席参议院银行委员会公开听证会；英伟达拒绝透露其是否出席GTC活动。&lt;/p&gt;&lt;p&gt;推断：国会质询可能涉及AI芯片出口或对华政策等议题，公司对外沟通安排受影响。&lt;/p&gt;&lt;p&gt;影响：英伟达政策不确定性上升，AI芯片监管议题受关注。&lt;/p&gt;&lt;p&gt;验证：需关注听证会实际议题与黄仁勋证词内容。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜英伟达｜公司｜不确定｜短期｜置信 60/100：CEO需出席国会听证，议题若涉及出口管制等将影响公司政策环境&lt;/p&gt;&lt;p&gt;间接｜AI芯片行业｜行业｜不确定｜中期｜置信 45/100：国会质询议题可能涉及AI芯片监管框架，传导至行业政策预期&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 50/100｜暂无独立互证；仅财新一条RSS，英伟达方面未确认细节（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：精选第 4 名｜总分 69/100｜影响 60 · 紧迫 65 · 新颖 55 · 证据 50 · 新鲜 90 · 自选 100；听证会临近且与GTC撞期罕见，短期事件驱动明显&lt;/p&gt;&lt;p&gt;关注命中：行业：人工智能、行业：半导体&lt;/p&gt;</description>
     </item>
     <item>
-      <title>朱学东：美味与乡愁，青蒜茨菇炒咸肉丝|饮食</title>
-      <link>https://mini.caixin.com/2026-11-28/102509546.html</link>
-      <guid isPermaLink="true">https://mini.caixin.com/2026-11-28/102509546.html</guid>
-      <pubDate>Sat, 28 Nov 2026 03:53:48 +0000</pubDate>
+      <title>【精选05·69】下周重磅日程：美非农、黄仁勋听证会、特斯拉股东大会、亚马逊与英伟达AI大会</title>
+      <link>https://wallstreetcn.com/articles/3786921</link>
+      <guid isPermaLink="true">https://wallstreetcn.com/articles/3786921</guid>
+      <pubDate>Sun, 29 Nov 2026 01:00:03 +0000</pubDate>
       <category>中文财经深度</category>
-      <source url="https://caixin.com">财新 · 最新</source>
-      <description>一青（蒜叶）二白（蒜茎和茨菇片）三暗红（咸肉瘦肉部分），色泽明快，真正的色香味俱全 大蒜茨菇炒咸肉丝。 “这道菜叫大蒜茨菇炒咸肉丝，是本地经典名菜，各位可以尝尝。茨菇这东西，做菜，沈从文说‘格比土豆高’。” 2026年11月21日，在故乡武进一家餐厅，与一群在常州聚会的清华EMB…</description>
+      <source url="https://wallstreetcn.com">华尔街见闻 · 要闻文章</source>
+      <description>&lt;p&gt;11月29日 - 12月07日当周重磅财经事件一览，以下均为北京时间： 见闻财经日历提醒下周重点关注： 首先是议息前的非农数据。 美国11月非农下周五揭晓，新增就业预期由16.5万降至9万，失业率预计持平4.1%，这是12月议息会议前最后一份就业报告；美联储已进入静默期。此外，中…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：WSCN_NEWS列出11月29日至12月7日当周财经日程，包括美国11月非农、黄仁勋参议院银行委员会听证、特斯拉股东大会、亚马逊与英伟达AI大会及中国11月官方制造业PMI。&lt;/p&gt;&lt;p&gt;事实：报道称美国11月非农新增就业预期由16.5万降至9万，失业率预计持平4.1%，为12月议息前最后一份就业报告，美联储已进入静默期；中国11月官方制造业PMI前值49.3。&lt;/p&gt;&lt;p&gt;推断：市场关注点集中于就业数据对利率预期的影响及AI相关企业动态。&lt;/p&gt;&lt;p&gt;影响：非农与PMI数据可能影响利率与景气预期，AI大会与听证会影响相关科技板块关注度。&lt;/p&gt;&lt;p&gt;验证：需以美国劳工部、国家统计局及企业官方公告核实数据与日程。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜美国就业与利率预期｜政策/宏观｜不确定｜短期｜置信 60/100：非农为议息前关键数据，预期下调可能影响利率定价&lt;/p&gt;&lt;p&gt;直接｜英伟达｜公司｜不确定｜短期｜置信 55/100：黄仁勋出席参议院听证及AI大会，事件本身影响关注度而非业绩&lt;/p&gt;&lt;p&gt;直接｜中国制造业景气｜政策/宏观｜不确定｜短期｜置信 50/100：PMI前值49.3处于收缩区间，新数据决定景气方向&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 55/100｜暂无独立互证；单一财经媒体日程汇总，数据为预期值（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：精选第 5 名｜总分 69/100｜影响 65 · 紧迫 60 · 新颖 40 · 证据 55 · 新鲜 90 · 自选 100；涵盖多项短期关键宏观与企业事件，时效性强&lt;/p&gt;&lt;p&gt;关注命中：行业：人工智能、主题：美联储与美元利率&lt;/p&gt;</description>
     </item>
     <item>
-      <title>世卫组织呼吁加快埃博拉疫苗和疗法试验</title>
-      <link>https://www.cls.cn/detail/2547196</link>
-      <guid isPermaLink="true">https://www.cls.cn/detail/2547196</guid>
-      <pubDate>Sat, 28 Nov 2026 03:50:46 +0000</pubDate>
+      <title>【精选06·69】伊朗反复袭船，美国武力拦截！霍尔木兹海峡遭美伊双向封锁，战前通航水平恐难恢复</title>
+      <link>https://wallstreetcn.com/articles/3786912</link>
+      <guid isPermaLink="true">https://wallstreetcn.com/articles/3786912</guid>
+      <pubDate>Sat, 28 Nov 2026 10:35:00 +0000</pubDate>
+      <category>中文财经深度</category>
+      <source url="https://wallstreetcn.com">华尔街见闻 · 要闻文章</source>
+      <description>&lt;p&gt;霍尔木兹海峡正陷入一场双向封锁的僵局。美国持续以海上封锁和制裁压制伊朗经济，伊朗则以愈发激进的袭船战术反制过往船只，两股力量的对峙正将这条全球最重要的能源航运通道推向长期失序的边缘。 据媒体报道，美国中央司令部于当地时间周五宣布，美军飞机于周四击中并瘫痪了一艘在阿曼湾试图突破美国…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：霍尔木兹海峡出现美伊双向封锁僵局，美军称击中并瘫痪帕劳籍散货船M/V Pacific Archer，为美军第六次对拒绝服从船只采取行动；&lt;/p&gt;&lt;p&gt;事实：摘要引述媒体报道美国中央司令部周五声明，伊朗以袭船战术反制，海峡通航水平恐难恢复；&lt;/p&gt;&lt;p&gt;推断：若对峙持续，能源航运通道风险溢价上升，油轮绕行与保险成本可能增加，全球能源供应链承压；&lt;/p&gt;&lt;p&gt;影响：对原油运输、航运保险与能源价格形成潜在上行压力，具体幅度取决于封锁持续时间；&lt;/p&gt;&lt;p&gt;验证：需核对美国中央司令部原始声明、航运机构通航数据，当前为媒体转述多方。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜霍尔木兹海峡航运｜行业｜负面｜短期｜置信 65/100：袭船与拦截直接威胁通航安全与运输效率&lt;/p&gt;&lt;p&gt;间接｜原油及能源资产｜资产｜不确定｜短期｜置信 50/100：通道风险可能推升风险溢价，但实际价格影响取决于供应中断程度&lt;/p&gt;&lt;p&gt;直接｜美国中央司令部/伊朗｜机构｜负面｜中期｜置信 60/100：双方军事对峙升级，短期难见缓和&lt;/p&gt;&lt;p&gt;证据与共识：报道引述多方｜强度 60/100｜报道内一致；摘要引述媒体报道与美军声明，事件描述内部一致但缺原始文件（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：精选第 6 名｜总分 69/100｜影响 75 · 紧迫 70 · 新颖 55 · 证据 60 · 新鲜 65 · 自选 80；涉及全球最重要能源航运通道的军事对峙，外溢影响大&lt;/p&gt;&lt;p&gt;关注命中：行业：能源&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>【精选07·68】OpenAI正式反诉苹果，指控其获取未发布硬件机密、施压供应商限制合作</title>
+      <link>https://news.10jqka.com.cn/20261129/c682328352.shtml</link>
+      <guid isPermaLink="true">https://news.10jqka.com.cn/20261129/c682328352.shtml</guid>
+      <pubDate>Sun, 29 Nov 2026 02:46:30 +0000</pubDate>
       <category>中文财经快讯</category>
-      <source url="https://cls.cn">财联社 · 电报</source>
-      <description>【世卫组织呼吁加快埃博拉疫苗和疗法试验】财联社11月28日电，世界卫生组织27日表示，刚果（金）本轮埃博拉疫情持续，应加快候选疫苗和疗法的临床试验。世卫组织在官网发布声明说，根据近期紧急委员会会议建议，世卫组织总干事谭德塞发布了更新的疫情应对建议，同时判定本轮由本迪布焦型埃博拉病…</description>
+      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
+      <description>&lt;p&gt;当地时间11月27日，OpenAI在苹果今年7月提起的商业秘密诉讼中正式提出反诉，指控苹果通过一名离职员工获取其未发布硬件的机密信息，并向双方共用的供应商施压，干扰其AI设备的研发和生产。81页的答辩及反诉文件已提交至美国加州北区联邦地区法院圣何塞分院。 OpenAI Group…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：THS_NEWS报道OpenAI于11月27日在苹果7月提起的商业秘密诉讼中正式反诉，指控苹果通过离职员工获取未发布硬件机密、向共用供应商施压，81页文件提交至加州北区联邦法院圣何塞分院，OpenAI Group PBC、io Products及两名前苹果员工共提12项反诉主张。&lt;/p&gt;&lt;p&gt;事实：上述诉讼时间、地点、主体与主张均来自单一RSS摘要，属报道事实。&lt;/p&gt;&lt;p&gt;推断：双方争议已从单向诉讼升级为互诉，可能延长诉讼周期并增加供应商合规压力；但摘要未披露证据细节与法院是否受理反诉，具体走向不确定。&lt;/p&gt;&lt;p&gt;影响：短期或扰动双方AI硬件供应链合作节奏与供应商选择，长期取决于禁令与损害赔偿结果。&lt;/p&gt;&lt;p&gt;验证：需核对法院公开案卷、苹果回应及独立媒体报道。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜OpenAI｜公司｜不确定｜中期｜置信 55/100：作为反诉方，诉讼进展影响其硬件研发与供应商关系，但结果取决于法院裁决&lt;/p&gt;&lt;p&gt;直接｜苹果｜公司｜负面｜中期｜置信 50/100：被指控获取机密与干预供应商合同，若成立可能面临禁令或赔偿，目前仅为指控&lt;/p&gt;&lt;p&gt;间接｜AI硬件供应链｜行业｜不确定｜短期｜置信 40/100：双方共用供应商可能面临选边压力，传导程度取决于诉讼与合同约束&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 45/100｜暂无独立互证；当前仅一个RSS来源转述诉讼文件内容，未提供法院文书或对方回应（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：精选第 7 名｜总分 68/100｜影响 65 · 紧迫 55 · 新颖 70 · 证据 45 · 新鲜 100 · 自选 80；涉及两家科技巨头互诉且指向未发布硬件机密，但信息仅来自单一报道&lt;/p&gt;&lt;p&gt;关注命中：行业：人工智能&lt;/p&gt;</description>
     </item>
     <item>
-      <title>中信证券：AH上市仍处于火热状态，两地上市公司数量或仍将快速提升</title>
-      <link>https://flash.jin10.com/detail/20261128114834434800</link>
-      <guid isPermaLink="true">https://flash.jin10.com/detail/20261128114834434800</guid>
-      <pubDate>Sat, 28 Nov 2026 03:48:34 +0000</pubDate>
+      <title>【精选08·68】A股重要调整 明起实施</title>
+      <link>https://flash.jin10.com/detail/20261129094255279800</link>
+      <guid isPermaLink="true">https://flash.jin10.com/detail/20261129094255279800</guid>
+      <pubDate>Sun, 29 Nov 2026 01:42:55 +0000</pubDate>
       <category>中文财经快讯</category>
       <source url="https://jin10.com">金十数据 · 快讯</source>
-      <description>金十数据11月28日讯，据中信证券，AH两地上市公司的数量呈现提升趋势，且2025年开始有加速特征，主要系2025年开始AH上市显著增加，截至2026年10月31日，两地上市公司数量已达200家以上。展望来看，截至2026年11月8日，仍处于申报港股IPO的项目中有约1/3为AH…</description>
+      <description>&lt;p&gt;金十数据11月29日讯，日前，为加强融资融券逆周期调节，促进融资融券业务健康平稳发展，经中国证监会批准，沪深北交易所发布《关于调整融资保证金比例等相关安排的通知》，将融资保证金比例下限从100%降低至80%，此次调整将自明日（11月30日）起实施。据测算，此次调整理论上可带来增量…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：金十数据快讯，内容与第一财经简报条目高度重合。&lt;/p&gt;&lt;p&gt;事实：融资保证金比例下限由100%降至80%，11月30日起实施，报道称理论增量资金近4000亿元。&lt;/p&gt;&lt;p&gt;推断：与条目60为同一政策事件的重复报道，不构成独立信源；政策方向为放宽两融杠杆。&lt;/p&gt;&lt;p&gt;影响：同上，边际利好两融资金面，实际效果待观察。&lt;/p&gt;&lt;p&gt;验证：以交易所与证监会官方文件为准，并区分两家媒体是否同源转述。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜A股市场｜行业｜正面｜短期｜置信 65/100：两融保证金比例下调放宽杠杆，但资金实际入场取决于市场情绪&lt;/p&gt;&lt;p&gt;直接｜证券公司｜行业｜正面｜中期｜置信 55/100：两融余额潜在扩张影响券商信用业务收入&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 55/100｜暂无独立互证；金十快讯与条目60内容重合，属同一事件转述，不能计为独立来源（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：精选第 8 名｜总分 68/100｜影响 70 · 紧迫 80 · 新颖 35 · 证据 55 · 新鲜 90 · 自选 65；政策重要且次日实施，但与条目60重复，新颖度低&lt;/p&gt;&lt;p&gt;关注命中：主题：中国政策&lt;/p&gt;</description>
     </item>
     <item>
-      <title>深圳首座空铁联运城市候机楼现已启用 | 据深视新闻，最近，深圳首座空铁联运城市候机楼——深圳北站城市候机楼旅客联程运输中心，正式投入运营。该候机楼...</title>
-      <link>https://www.yicai.com/brief/103458580.html</link>
-      <guid isPermaLink="true">https://www.yicai.com/brief/103458580.html</guid>
-      <pubDate>Sat, 28 Nov 2026 03:47:34 +0000</pubDate>
+      <title>【精选09·68】港交所决定取消恒大汽车上市地位</title>
+      <link>https://www.caixin.com/2026-11-28/102509672.html</link>
+      <guid isPermaLink="true">https://www.caixin.com/2026-11-28/102509672.html</guid>
+      <pubDate>Sat, 28 Nov 2026 07:50:53 +0000</pubDate>
+      <category>中文财经深度</category>
+      <source url="https://caixin.com">财新 · 最新</source>
+      <description>&lt;p&gt;恒大汽车未能在规定期限内满足复牌要求，上市地位最快将于12月14日正式取消 2025年5月15日，广东广州，南沙区恒大恒驰汽车工厂。图：视觉中国 【财新网】 因认定 恒大汽车 （00708.HK）未能在规定期限内满足复牌要求，港交所决定取消其上市地位。11月27日晚间，恒大汽车发…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：财新报道港交所因恒大汽车未能在规定期限内满足复牌要求，决定取消其上市地位，恒大汽车公告披露，最快12月14日生效，公司可在七个工作日内申请复核。&lt;/p&gt;&lt;p&gt;事实：港交所决定取消恒大汽车上市地位；公司公告确认；存在复核申请窗口。&lt;/p&gt;&lt;p&gt;推断：若不复核，恒大汽车将退市，流动性及融资渠道进一步受限。&lt;/p&gt;&lt;p&gt;影响：短期恒大汽车股票交易与投资者处置受影响，对新能源汽车相关债权方有间接影响。&lt;/p&gt;&lt;p&gt;验证：关注恒大汽车后续公告及港交所正式退市安排。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜恒大汽车（00708.HK）｜公司｜负面｜短期｜置信 80/100：港交所决定取消上市地位，若不复核将于12月14日生效&lt;/p&gt;&lt;p&gt;直接｜港交所｜机构｜中性｜短期｜置信 50/100：执行复牌规则与退市程序，属常规监管操作&lt;/p&gt;&lt;p&gt;间接｜新能源汽车及恒大相关债权方｜行业｜负面｜中期｜置信 45/100：退市可能削弱融资能力，传导至相关债权与供应链，具体影响待评估&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 70/100｜暂无独立互证；仅财新一条RSS，引述恒大汽车公告与港交所决定，无其他来源互证（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：精选第 9 名｜总分 68/100｜影响 65 · 紧迫 60 · 新颖 45 · 证据 70 · 新鲜 65 · 自选 100；退市决定具明确时间节点，对相关主体影响直接&lt;/p&gt;&lt;p&gt;关注命中：自选股：香港交易所、行业：新能源汽车、行业：能源&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>【精选10·67】《财新周刊》第1233期</title>
+      <link>https://weekly.caixin.com/2026/cw1233/</link>
+      <guid isPermaLink="true">https://weekly.caixin.com/2026/cw1233/</guid>
+      <pubDate>Sun, 29 Nov 2026 03:36:28 +0000</pubDate>
+      <category>中文财经深度</category>
+      <source url="https://weekly.caixin.com">财新周刊</source>
+      <description>&lt;p&gt;封面报道 Cover Story 黄仁勋回归 特朗普介入，董事会立场反转，黄仁勋重返英伟达，但风波并未结束，AI行业的尴尬处境也才开始 财新观察 Opinion 应对气候变化，坚持多边主义、团结合作是惟一出路 各国和地区须拿出更务实的态度和行动，为子孙后代留出更自由的选择机会和更…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：财新周刊第1233期封面报道摘要称“黄仁勋回归”“特朗普介入，董事会立场反转，黄仁勋重返英伟达”，并称风波未结束、AI行业尴尬处境才开始；另有气候大会与多边主义评论。&lt;/p&gt;&lt;p&gt;事实：摘要仅给出上述概括性表述，未提供时间、董事会决议细节、特朗普介入方式或英伟达官方确认。&lt;/p&gt;&lt;p&gt;推断：若摘要所述成立，则涉及英伟达管理层变动与外部政治因素介入公司治理的叙事；但“回归”“立场反转”的具体含义不明，可能指董事会对某事项的态度变化，不能据此认定黄仁勋职务发生实质变更。&lt;/p&gt;&lt;p&gt;影响：可能影响市场对英伟达治理稳定性与AI行业政策环境的预期，但传导路径依赖后续事实确认。&lt;/p&gt;&lt;p&gt;验证：需核对英伟达公告、董事会声明及财新原文全文；当前仅有刊物摘要。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜英伟达｜公司｜不确定｜短期｜置信 35/100：摘要提及董事会立场反转与黄仁勋回归，但未说明具体治理事项，影响方向取决于后续官方确认&lt;/p&gt;&lt;p&gt;间接｜AI行业｜行业｜不确定｜中期｜置信 30/100：摘要称AI行业尴尬处境才开始，属评论性表述，缺乏可量化传导路径&lt;/p&gt;&lt;p&gt;间接｜美国政治与公司治理｜政策/宏观｜不确定｜不明｜置信 25/100：摘要提及特朗普介入，但介入方式与法律效力未披露&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 40/100｜暂无独立互证；仅财新周刊封面报道摘要，无其他来源或官方材料互证（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：精选第 10 名｜总分 67/100｜影响 70 · 紧迫 45 · 新颖 65 · 证据 40 · 新鲜 100 · 自选 80；涉及英伟达治理与政治介入的叙事，但摘要信息高度概括、细节缺失&lt;/p&gt;&lt;p&gt;关注命中：行业：人工智能&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>空军运-9抵达珠海 将参加航展地面静态展示 | 据央视新闻，今天上午10时许，一架空军运-9飞机抵达珠海金湾机场。据了解，这架运输机将参加第16届中国航展...</title>
+      <link>https://www.yicai.com/brief/103458781.html</link>
+      <guid isPermaLink="true">https://www.yicai.com/brief/103458781.html</guid>
+      <pubDate>Sun, 29 Nov 2026 03:33:18 +0000</pubDate>
       <category>中文财经快讯</category>
       <source url="https://yicai.com">第一财经 · 简报</source>
-      <description>据深视新闻，最近，深圳首座空铁联运城市候机楼——深圳北站城市候机楼旅客联程运输中心，正式投入运营。该候机楼依托广深港高铁、厦深铁路等干线高铁网络，直接辐射大湾区及广东省主要城市群，成为深圳机场航空网与大湾区轨道交通网深度融合的“物理接口”。</description>
+      <description>&lt;p&gt;据央视新闻，今天上午10时许，一架空军运-9飞机抵达珠海金湾机场。据了解，这架运输机将参加第16届中国航展地面静态展示。&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：据央视新闻，一架空军运-9飞机抵达珠海金湾机场，将参加第16届中国航展地面静态展示。&lt;/p&gt;&lt;p&gt;事实：报道确认运-9抵达珠海及参展安排，来源为央视新闻，经第一财经快讯转述。&lt;/p&gt;&lt;p&gt;推断：属航展常规装备展示安排，摘要未涉及订单、技术参数或出口信息，不宜延伸解读。&lt;/p&gt;&lt;p&gt;影响：对航展关注度有正面作用，但对具体企业订单与业绩的传导无依据。&lt;/p&gt;&lt;p&gt;验证：可对照央视新闻原报道及中国航展官方展品清单。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜中国航展｜行业｜正面｜短期｜置信 55/100：运-9参展属航展静态展示安排，提升展会内容，但无商业订单信息&lt;/p&gt;&lt;p&gt;间接｜航空装备｜行业｜中性｜短期｜置信 30/100：仅展示安排，未披露采购或交付信息，对产业链无明确传导&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 60/100｜暂无独立互证；第一财经快讯引述央视新闻，属同一来源转述，非独立互证（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 41/100｜影响 30 · 紧迫 40 · 新颖 20 · 证据 60 · 新鲜 100 · 自选 0；航展常规装备抵达展示，信息量有限且无商业细节&lt;/p&gt;</description>
     </item>
     <item>
-      <title>中信证券，中资境外融资市场或加速结构重塑，信用定价主线亦将随产业发展重心的转移持续演变</title>
-      <link>https://news.10jqka.com.cn/20261128/c682325362.shtml</link>
-      <guid isPermaLink="true">https://news.10jqka.com.cn/20261128/c682325362.shtml</guid>
-      <pubDate>Sat, 28 Nov 2026 03:46:22 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
-      <description>据中信证券，中国产业发展步入动能切换的深水区，信用市场同步呈现鲜明对照：一边是地产及城投主体债务滚续受到舆情扰动，另一边是中资科创企业资本开支维持高位且离岸债券融资持续放量。产业投资重心的转移带动融资格局调整，并进一步映射至中资企业的境外债券市场，科技类融资正逐步接替传统基地类融…</description>
-    </item>
-    <item>
-      <title>零跑徐军：新能源车市趋于成熟 车企需加快规模扩张</title>
-      <link>https://www.caixin.com/2026-11-28/102509540.html</link>
-      <guid isPermaLink="true">https://www.caixin.com/2026-11-28/102509540.html</guid>
-      <pubDate>Sat, 28 Nov 2026 03:44:50 +0000</pubDate>
+      <title>犹豫的中间地带｜观展</title>
+      <link>https://mini.caixin.com/2026-11-29/102509745.html</link>
+      <guid isPermaLink="true">https://mini.caixin.com/2026-11-29/102509745.html</guid>
+      <pubDate>Sun, 29 Nov 2026 03:29:58 +0000</pubDate>
       <category>中文财经深度</category>
       <source url="https://caixin.com">财新 · 最新</source>
-      <description>零跑汽车持续扩大销量规模，2026年全年销量向百万辆迈进 2026年11月27日，2026广州国际车展，零跑汽车展台。图：视觉中国 【财新网】 随着新能源汽车支持政策逐步退坡、消费者认知和行业技术趋于成熟，车企建立竞争优势的时间窗口正在收窄，需加快规模扩张。11月27日，在广州车…</description>
+      <description>&lt;p&gt;雕塑家姜杰个展“99次犹豫”正在北京798马刺画廊展出，展期至12月12日。她把迟疑本身做成了作品，把迟疑的痕迹留在表面上，也把“看”这件事交还给眼睛 跨文明的艺术融合，从来不是件轻省的事。它不是各取一边、拼在一起就能成立；真正融合得好的作品，融合发生在内部——在两套看似不能兼容…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：雕塑家姜杰个展“99次犹豫”在北京798马刺画廊展出，展期至12月12日，摘要并附跨文明艺术融合的评论性文字。&lt;/p&gt;&lt;p&gt;事实：展览名称、地点、展期及艺术家姓名明确；其余为艺术评论表述。&lt;/p&gt;&lt;p&gt;推断：属文化艺术展讯，不涉及上市公司、政策或资产价格。&lt;/p&gt;&lt;p&gt;影响：限于艺术展览与画廊关注度，无经济传导依据。&lt;/p&gt;&lt;p&gt;验证：可核对马刺画廊官方展讯。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜马刺画廊｜公司｜中性｜短期｜置信 40/100：展览在该画廊举办，但摘要未披露经营或商业数据&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 45/100｜暂无独立互证；仅财新观展栏目一篇报道，无其他来源互证（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 29/100｜影响 10 · 紧迫 10 · 新颖 25 · 证据 45 · 新鲜 100 · 自选 0；文化艺术展讯，与财经市场关联度低&lt;/p&gt;</description>
     </item>
     <item>
-      <title>超191亿元，抢筹“易中天”</title>
-      <link>https://finance.sina.com.cn/stock/relnews/cn/2026-11-28/doc-inkaheph7409830.shtml</link>
-      <guid isPermaLink="true">https://finance.sina.com.cn/stock/relnews/cn/2026-11-28/doc-inkaheph7409830.shtml</guid>
-      <pubDate>Sat, 28 Nov 2026 03:43:12 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://sina.com.cn">新浪 · 股市滚动</source>
-      <description>本周（11月23日至27日），“易中天”成为A股资金关注焦点。Wind数据显示， 中际旭创 、 新易盛 、 天孚通信 包揽个股主力资金净流入额前三， 合计净流入超191亿元 ，周涨幅均超过30%。行业方面， 电子 、 通信 行业本周主力资金净流入额居前。 电子 、 通信 行业资金…</description>
-    </item>
-    <item>
-      <title>特朗普又连发深圳APEC照片：一周过去了，他还沉浸其中</title>
-      <link>https://news.10jqka.com.cn/20261128/c682325341.shtml</link>
-      <guid isPermaLink="true">https://news.10jqka.com.cn/20261128/c682325341.shtml</guid>
-      <pubDate>Sat, 28 Nov 2026 03:41:09 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
-      <description>当地时间11月27日，美国总统特朗普在社交平台连发数张深圳APEC会议的照片，包括其乘坐的专机、深圳的接机和欢迎仪式现场、中俄美元首会晤、晚宴现场等。其中一张照片上，“APEC中国年深圳进行时”的中文字样格外引人注目。（澎湃新闻）</description>
-    </item>
-    <item>
-      <title>华源证券：二级债基规模再创新高，债券配置占比回升</title>
-      <link>https://flash.jin10.com/detail/20261128114050243800</link>
-      <guid isPermaLink="true">https://flash.jin10.com/detail/20261128114050243800</guid>
-      <pubDate>Sat, 28 Nov 2026 03:40:50 +0000</pubDate>
+      <title>比亚迪AH股价目标、估值及经营展望</title>
+      <link>https://flash.jin10.com/detail/20261129112822534800</link>
+      <guid isPermaLink="true">https://flash.jin10.com/detail/20261129112822534800</guid>
+      <pubDate>Sun, 29 Nov 2026 03:28:22 +0000</pubDate>
       <category>中文财经快讯</category>
       <source url="https://jin10.com">金十数据 · 快讯</source>
-      <description>金十数据11月28日讯，华源证券表示，在“存款搬家”与“资产荒”并行的宏观背景下，25年以来二级债基规模持续高增，26年Q3末二级债基规模再创新高，债券配置和久期上升。二级债基规模增至2.37万亿元，较Q2末+2.4%；股票市值和占比回落，债券占比升至83.2%。债券端国债配置增…</description>
+      <description>&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：标题为“比亚迪AH股价目标、估值及经营展望”，摘要为空。&lt;/p&gt;&lt;p&gt;事实：仅知标题涉及比亚迪A股与H股的目标价、估值及经营展望，无正文内容。&lt;/p&gt;&lt;p&gt;推断：标题暗示存在机构观点或分析内容，但未提供任何具体数字、机构名称或结论，不能据此形成判断。&lt;/p&gt;&lt;p&gt;影响：无法评估，线索有限。&lt;/p&gt;&lt;p&gt;验证：需获取该快讯正文及原始机构报告。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜比亚迪｜公司｜不确定｜不明｜置信 15/100：标题涉及目标价与估值，但摘要为空，无任何可核验内容&lt;/p&gt;&lt;p&gt;证据与共识：线索有限｜强度 10/100｜无法判断；摘要为空，仅有标题，无正文可核验（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 48/100｜影响 35 · 紧迫 30 · 新颖 20 · 证据 10 · 新鲜 100 · 自选 100；标题涉及知名公司估值话题，但无实质内容&lt;/p&gt;&lt;p&gt;关注命中：自选股：比亚迪股份&lt;/p&gt;</description>
     </item>
     <item>
-      <title>棕榈油供应若趋紧，替代需求或推高豆油价格</title>
-      <link>https://flash.jin10.com/detail/20261128113255697800</link>
-      <guid isPermaLink="true">https://flash.jin10.com/detail/20261128113255697800</guid>
-      <pubDate>Sat, 28 Nov 2026 03:32:55 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://jin10.com">金十数据 · 快讯</source>
-    </item>
-    <item>
-      <title>深圳首座空铁联运城市候机楼现已启用</title>
-      <link>https://www.cls.cn/detail/2547192</link>
-      <guid isPermaLink="true">https://www.cls.cn/detail/2547192</guid>
-      <pubDate>Sat, 28 Nov 2026 03:29:57 +0000</pubDate>
+      <title>空军运-9抵达珠海 将参加航展地面静态展示</title>
+      <link>https://www.cls.cn/detail/2547360</link>
+      <guid isPermaLink="true">https://www.cls.cn/detail/2547360</guid>
+      <pubDate>Sun, 29 Nov 2026 03:27:09 +0000</pubDate>
       <category>中文财经快讯</category>
       <source url="https://cls.cn">财联社 · 电报</source>
-      <description>【深圳首座空铁联运城市候机楼现已启用】财联社11月28日电，据深视新闻，最近，深圳首座空铁联运城市候机楼——深圳北站城市候机楼旅客联程运输中心，正式投入运营。该候机楼依托广深港高铁、厦深铁路等干线高铁网络，直接辐射大湾区及广东省主要城市群，成为深圳机场航空网与大湾区轨道交通网深度…</description>
+      <description>&lt;p&gt;【空军运-9抵达珠海 将参加航展地面静态展示】财联社11月29日电，今天上午10时许，一架空军运-9飞机抵达珠海金湾机场。据了解，这架运输机将参加第16届中国航展地面静态展示。 (央视新闻)&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：财联社快讯称，据央视新闻，一架空军运-9飞机抵达珠海金湾机场，将参加第16届中国航展地面静态展示。&lt;/p&gt;&lt;p&gt;事实：与第1条为同一事件，来源同为央视新闻，财联社转述。&lt;/p&gt;&lt;p&gt;推断：属航展装备展示安排，无订单或技术细节。&lt;/p&gt;&lt;p&gt;影响：对航展关注度有正面作用，对具体企业业绩无明确传导。&lt;/p&gt;&lt;p&gt;验证：对照央视新闻原报道及航展官方信息。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜中国航展｜行业｜正面｜短期｜置信 55/100：运-9参展属航展静态展示安排，提升展会内容，但无商业订单信息&lt;/p&gt;&lt;p&gt;间接｜航空装备｜行业｜中性｜短期｜置信 30/100：仅展示安排，未披露采购或交付信息，对产业链无明确传导&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 60/100｜暂无独立互证；财联社快讯引述央视新闻，与第1条同源，不构成独立互证（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 41/100｜影响 30 · 紧迫 40 · 新颖 20 · 证据 60 · 新鲜 100 · 自选 0；与第1条重复的航展常规展示信息，无新增细节&lt;/p&gt;</description>
     </item>
     <item>
-      <title>伊朗袭击造成美驻巴林海军基地损失预计超4亿美元</title>
-      <link>https://finance.sina.com.cn/world/2026-11-28/doc-inkahepm2683229.shtml</link>
-      <guid isPermaLink="true">https://finance.sina.com.cn/world/2026-11-28/doc-inkahepm2683229.shtml</guid>
-      <pubDate>Sat, 28 Nov 2026 03:25:59 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://sina.com.cn">新浪 · 股市滚动</source>
-      <description>据报道，伊朗导弹与无人机袭击造成美国驻巴林海军基地损失预计超4亿美元，基地前景不明，五角大楼正考虑将波斯湾地区的美军转移至以色列和约旦。 巴林海军支援活动基地是美国第五舰队与美国海军中央司令部总部所在地，此前驻扎有8000余名军人、随军家属及文职承包商，如今仅剩下一小部分人员。…</description>
-    </item>
-    <item>
-      <title>人事观察｜将满63岁信长星当选江苏省委书记</title>
-      <link>https://china.caixin.com/2026-11-28/102509534.html</link>
-      <guid isPermaLink="true">https://china.caixin.com/2026-11-28/102509534.html</guid>
-      <pubDate>Sat, 28 Nov 2026 03:25:56 +0000</pubDate>
-      <category>中文财经深度</category>
-      <source url="https://caixin.com">财新 · 最新</source>
-      <description>13人组成新一届江苏省委常委，包括两名副省长及省军区政委、镇江市委书记等新人；其中11人年逾55岁 资料图：信长星。图：视觉中国 【财新网】 江苏是第六个完成本轮省级党委换届的省份。11月27日，在江苏省委十五届一次全会上，13人当选江苏省委常委。其中有四名新晋常委，分别是江苏省…</description>
-    </item>
-    <item>
-      <title>监管部门约谈15家电动自行车企业 要求妥善处理退车诉求</title>
-      <link>https://www.caixin.com/2026-11-28/102509530.html</link>
-      <guid isPermaLink="true">https://www.caixin.com/2026-11-28/102509530.html</guid>
-      <pubDate>Sat, 28 Nov 2026 03:20:27 +0000</pubDate>
-      <category>中文财经深度</category>
-      <source url="https://caixin.com">财新 · 最新</source>
-      <description>市场监管总局称，将坚持严管严治、一严到底，维护3C认证制度的严肃性和公信力 2026年8月16日，郑州，电动自行车销售一条街。图：视觉中国 【财新网】 电动自行车强制性产品认证（下称“3C认证”）证书大面积暂停后，部分消费者购车后无法正常上牌使用。 11月27日，市场监管总局集中…</description>
-    </item>
-    <item>
-      <title>波兰报告新增高致病性禽流感疫情</title>
-      <link>https://wallstreetcn.com/livenews/3207312</link>
-      <guid isPermaLink="true">https://wallstreetcn.com/livenews/3207312</guid>
-      <pubDate>Sat, 28 Nov 2026 03:20:17 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://wallstreetcn.com">华尔街见闻 · 要闻快讯</source>
-      <description>波兰兽医监察总局27日表示，新确认一起高致病性禽流感疫情。这是该国近期第二起禽流感疫情。 兽医监察总局说，新增疫情发生在波兰中西部大波兰省的一处家禽养殖场，25日经实验室检测确认，正依据该国及欧盟相关法规采取防疫措施，包括扑杀和无害化处理家禽、对涉疫场所清洁消毒以及划定防疫限制区…</description>
-    </item>
-    <item>
-      <title>广东重拳打击售电市场“桌下交易”</title>
-      <link>https://www.yicai.com/news/103458574.html</link>
-      <guid isPermaLink="true">https://www.yicai.com/news/103458574.html</guid>
-      <pubDate>Sat, 28 Nov 2026 03:16:43 +0000</pubDate>
+      <title>AI周报 | Anthropic上市四天跌破发行价；黄仁勋重返英伟达</title>
+      <link>https://www.yicai.com/news/103458765.html</link>
+      <guid isPermaLink="true">https://www.yicai.com/news/103458765.html</guid>
+      <pubDate>Sun, 29 Nov 2026 03:26:56 +0000</pubDate>
       <category>中文财经深度</category>
       <source url="https://yicai.com">第一财经 · 最新</source>
-      <description>11月27日，广东电力交易中心发布《关于广东电力市场2027年交易关键机制和参数的通知》（下称“通知”），对发电企业、售电公司和电力用户之间的“桌下交易”作出严格限制，明确要求经营主体“严守合规经营底线”。 根据通知，发电企业与售电公司若签订线下合同，并就线上合同电量约定相关结算…</description>
+      <description>&lt;p&gt;黄仁勋重返英伟达 11月23日，英伟达宣布即日起黄仁勋恢复担任公司总裁兼CEO及董事会成员职务。英伟达董事会一致投票决定恢复黄仁勋的职务，并对黄仁勋的坦诚及领导英伟达的能力表示满意。黄仁勋复职后也首次发声，称很荣幸回到英伟达，在一场新工业革命开端之际能领导这家世界上最具影响力的科…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：标题称Anthropic上市四天跌破发行价、黄仁勋重返英伟达；摘要仅详述黄仁勋复职，未提供Anthropic上市任何细节。&lt;/p&gt;&lt;p&gt;事实：英伟达11月23日宣布黄仁勋即日起恢复总裁兼CEO及董事会成员职务，董事会一致投票通过；黄仁勋称将回归领导公司。&lt;/p&gt;&lt;p&gt;推断：管理层动荡持续11天后暂告平息，但摘要未说明辞职原因，无法判断治理风险是否消除；Anthropic上市信息仅有标题，缺乏发行价、跌幅等数据。&lt;/p&gt;&lt;p&gt;影响：英伟达短期管理层不确定性下降，但事件原因不明使中期治理评估受限；Anthropic相关影响无法评估。&lt;/p&gt;&lt;p&gt;验证：需查阅英伟达官方公告及Anthropic上市交易数据，当前摘要未覆盖。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜英伟达｜公司｜中性｜短期｜置信 55/100：董事会恢复CEO职务可降低管理层真空，但辞职原因未披露，方向取决于后续治理披露&lt;/p&gt;&lt;p&gt;直接｜Anthropic｜公司｜不确定｜不明｜置信 20/100：仅标题提及上市跌破发行价，摘要无发行价、跌幅等可核验数据&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 45/100｜暂无独立互证；仅一个RSS来源，摘要为媒体转述英伟达公告内容，未附官方原文（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 63/100｜影响 60 · 紧迫 40 · 新颖 55 · 证据 45 · 新鲜 100 · 自选 80；涉及英伟达CEO复职与Anthropic上市表现，但摘要信息集中于前者，后者线索有限&lt;/p&gt;&lt;p&gt;关注命中：行业：人工智能&lt;/p&gt;</description>
     </item>
     <item>
-      <title>财联社11月28日电，沙特领导的联盟表示，其拦截并摧毁了也门胡塞武装向利雅得发射的巡航导弹。</title>
-      <link>https://www.cls.cn/detail/2547191</link>
-      <guid isPermaLink="true">https://www.cls.cn/detail/2547191</guid>
-      <pubDate>Sat, 28 Nov 2026 03:15:36 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://cls.cn">财联社 · 电报</source>
-    </item>
-    <item>
-      <title>沙特领导的联军：也门胡塞武装向利雅得发射的巡航导弹被拦截并摧毁。</title>
-      <link>https://flash.jin10.com/detail/20261128111342365800</link>
-      <guid isPermaLink="true">https://flash.jin10.com/detail/20261128111342365800</guid>
-      <pubDate>Sat, 28 Nov 2026 03:13:42 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://jin10.com">金十数据 · 快讯</source>
-    </item>
-    <item>
-      <title>德商银行：各央行利率预期分化或推动外汇波动率上升</title>
-      <link>https://flash.jin10.com/detail/20261128111123066800</link>
-      <guid isPermaLink="true">https://flash.jin10.com/detail/20261128111123066800</guid>
-      <pubDate>Sat, 28 Nov 2026 03:11:23 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://jin10.com">金十数据 · 快讯</source>
-      <description>金十数据11月28日讯，德国商业银行的Michael Pfister在一份报告中指出，最近几个月，市场已反映出主要央行加息的预期，这促成了今年外汇波动率偏低。但市场对央行利率决定的预期逐渐分化可能导致2027年波动率上升。</description>
-    </item>
-    <item>
-      <title>内蒙古百亿基金投向106个项目 带动项目总投资3792.25亿元</title>
-      <link>https://www.yicai.com/news/103458573.html</link>
-      <guid isPermaLink="true">https://www.yicai.com/news/103458573.html</guid>
-      <pubDate>Sat, 28 Nov 2026 03:10:16 +0000</pubDate>
+      <title>印尼中爪哇省发生洪灾 超千人受灾</title>
+      <link>https://www.yicai.com/news/103458779.html</link>
+      <guid isPermaLink="true">https://www.yicai.com/news/103458779.html</guid>
+      <pubDate>Sun, 29 Nov 2026 03:26:24 +0000</pubDate>
       <category>中文财经深度</category>
       <source url="https://yicai.com">第一财经 · 最新</source>
-      <description>据内蒙古日报，今年，内蒙古自治区发展和改革委员会会同3家政策性银行内蒙古分行组成联合工作组，加强谋划储备新型政策性金融工具项目。2026年内蒙古共获得投放基金197.22亿元，比2025年增长131%，为内蒙古重大项目提供了重要的资本金支持，为后续稳投资工作提供新支撑。今年，内蒙…</description>
+      <description>&lt;p&gt;据央视新闻，当地时间11月28日，印尼中爪哇省芝拉扎县水利局局长塔里奥表示，连日强降雨导致当地发生洪灾，数百户房屋被淹。截至28日12时，初步统计已有1530人受灾。塔里奥表示，当地救援部门正对河流决堤处采取临时封堵措施，并协调有关部门开展堤坝永久性修复工作，同时调配应急沙袋、食…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：央视新闻转述印尼中爪哇省芝拉扎县水利局局长表态。&lt;/p&gt;&lt;p&gt;事实：连日强降雨致当地洪灾，数百户房屋被淹，截至11月28日12时初步统计1530人受灾；救援部门对河流决堤处临时封堵，协调永久性修复堤坝，并调配沙袋、食品等物资。&lt;/p&gt;&lt;p&gt;推断：属局部自然灾害，受灾规模有限，短期影响集中于当地民生与基础设施修复。&lt;/p&gt;&lt;p&gt;影响：对区域农业、交通及保险可能有局部扰动，但摘要未提供经济损失或产业链信息。&lt;/p&gt;&lt;p&gt;验证：可对照印尼当地灾害管理机构通报及后续修复进展。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜印尼中爪哇省芝拉扎县｜国家/地区｜负面｜短期｜置信 70/100：洪灾直接造成房屋被淹与1530人受灾，救援与堤坝修复进行中&lt;/p&gt;&lt;p&gt;间接｜印尼｜国家/地区｜负面｜短期｜置信 40/100：局部洪灾对全国影响有限，需看后续灾情是否扩大&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 60/100｜暂无独立互证；仅一个RSS来源，内容为转述央视新闻对当地官员的表态（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 45/100｜影响 35 · 紧迫 55 · 新颖 20 · 证据 60 · 新鲜 100 · 自选 0；局部自然灾害，规模有限，但涉及人员受灾与堤坝修复需关注&lt;/p&gt;</description>
     </item>
     <item>
-      <title>内蒙古百亿基金投向106个项目 带动项目总投资3792.25亿元 | 据内蒙古日报，今年，内蒙古自治区发展和改革委员会会同3家政策性银行内蒙古分行组成联合工作...</title>
-      <link>https://www.yicai.com/brief/103458572.html</link>
-      <guid isPermaLink="true">https://www.yicai.com/brief/103458572.html</guid>
-      <pubDate>Sat, 28 Nov 2026 03:10:15 +0000</pubDate>
+      <title>印尼中爪哇省发生洪灾 超千人受灾 | 据央视新闻，当地时间11月28日，印尼中爪哇省芝拉扎县水利局局长塔里奥表示，连日强降雨导致当地发生洪灾，数百户房...</title>
+      <link>https://www.yicai.com/brief/103458778.html</link>
+      <guid isPermaLink="true">https://www.yicai.com/brief/103458778.html</guid>
+      <pubDate>Sun, 29 Nov 2026 03:26:23 +0000</pubDate>
       <category>中文财经快讯</category>
       <source url="https://yicai.com">第一财经 · 简报</source>
-      <description>据内蒙古日报，今年，内蒙古自治区发展和改革委员会会同3家政策性银行内蒙古分行组成联合工作组，加强谋划储备新型政策性金融工具项目。2026年内蒙古共获得投放基金197.22亿元，比2025年增长131%，为内蒙古重大项目提供了重要的资本金支持，为后续稳投资工作提供新支撑。今年，内蒙…</description>
+      <description>&lt;p&gt;据央视新闻，当地时间11月28日，印尼中爪哇省芝拉扎县水利局局长塔里奥表示，连日强降雨导致当地发生洪灾，数百户房屋被淹。截至28日12时，初步统计已有1530人受灾。塔里奥表示，当地救援部门正对河流决堤处采取临时封堵措施，并协调有关部门开展堤坝永久性修复工作，同时调配应急沙袋、食…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：与id 6为同一事件的不同RSS条目，标题与摘要内容一致。&lt;/p&gt;&lt;p&gt;事实：印尼中爪哇省芝拉扎县连日强降雨引发洪灾，数百户房屋被淹，截至11月28日12时1530人受灾；当地对河流决堤处临时封堵并协调永久修复，调配应急物资。&lt;/p&gt;&lt;p&gt;推断：两条为同一来源的重复推送，不构成独立互证。&lt;/p&gt;&lt;p&gt;影响：同id 6，局部民生与基础设施短期扰动。&lt;/p&gt;&lt;p&gt;验证：需以印尼官方灾害通报为准。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜印尼中爪哇省芝拉扎县｜国家/地区｜负面｜短期｜置信 70/100：洪灾直接导致房屋被淹与人员受灾，救援修复进行中&lt;/p&gt;&lt;p&gt;间接｜印尼｜国家/地区｜负面｜短期｜置信 40/100：局部灾害对全国影响有限，取决于灾情是否扩大&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 60/100｜暂无独立互证；与id 6内容重复，同属一个RSS来源转述央视新闻，非独立来源（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 42/100｜影响 30 · 紧迫 50 · 新颖 10 · 证据 60 · 新鲜 100 · 自选 0；与id 6重复，信息增量低&lt;/p&gt;</description>
     </item>
     <item>
-      <title>瓦楞原纸期货及期权将于12月18日上市</title>
-      <link>https://news.10jqka.com.cn/20261128/c682325210.shtml</link>
-      <guid isPermaLink="true">https://news.10jqka.com.cn/20261128/c682325210.shtml</guid>
-      <pubDate>Sat, 28 Nov 2026 03:09:42 +0000</pubDate>
+      <title>据泰晤士报：Netflix、亚马逊Prime Video及其他流媒体服务将被纳入英国BBC许可费规则的适用范围。</title>
+      <link>https://flash.jin10.com/detail/20261129112614037800</link>
+      <guid isPermaLink="true">https://flash.jin10.com/detail/20261129112614037800</guid>
+      <pubDate>Sun, 29 Nov 2026 03:26:14 +0000</pubDate>
       <category>中文财经快讯</category>
-      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
-      <description>记者从上期所获悉，瓦楞原纸期货及期权将于12月18日上市。瓦楞原纸期货和期权上市后，上期所的浆纸衍生品体系将进一步完善。上期所正在做好各项准备工作，确保瓦楞原纸期货和期权平稳推出和稳健运行。我国是全球最大的瓦楞原纸生产国和消费国，产量和消费量均占全球30%以上。上市瓦楞原纸期货和…</description>
+      <source url="https://jin10.com">金十数据 · 快讯</source>
+      <description>&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：标题称据泰晤士报，Netflix、亚马逊Prime Video及其他流媒体服务将被纳入英国BBC许可费规则适用范围；摘要为空。&lt;/p&gt;&lt;p&gt;事实：仅有标题转述，无具体规则内容、时间表或官方确认。&lt;/p&gt;&lt;p&gt;推断：若属实，可能改变英国流媒体监管与付费框架，但标题未说明纳入方式与范围，无法判断实际影响。&lt;/p&gt;&lt;p&gt;影响：对Netflix、亚马逊Prime Video及BBC的监管与成本结构可能有潜在影响，但缺乏细节。&lt;/p&gt;&lt;p&gt;验证：需查阅英国政府或BBC官方声明及泰晤士报原文，当前线索有限。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;间接｜Netflix｜公司｜不确定｜不明｜置信 25/100：标题称其被纳入BBC许可费规则适用范围，但无规则细节，传导路径不明&lt;/p&gt;&lt;p&gt;间接｜亚马逊Prime Video｜公司｜不确定｜不明｜置信 25/100：同上，仅标题提及，缺乏具体纳入方式与时间&lt;/p&gt;&lt;p&gt;直接｜英国BBC｜机构｜不确定｜不明｜置信 30/100：许可费规则适用范围若扩大，可能影响BBC收入与监管框架，但细节缺失&lt;/p&gt;&lt;p&gt;证据与共识：线索有限｜强度 25/100｜无法判断；摘要为空，仅标题转述泰晤士报，无官方材料或具体规则内容（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 42/100｜影响 45 · 紧迫 30 · 新颖 50 · 证据 25 · 新鲜 100 · 自选 0；涉及英国流媒体监管框架潜在变化，但信息仅限标题，可核验度低&lt;/p&gt;</description>
     </item>
     <item>
-      <title>日本静冈一野猪闯入店铺 伤七人后被捕杀</title>
-      <link>https://www.zaobao.com.sg/news/world/story20261128-10071253</link>
-      <guid isPermaLink="true">https://www.zaobao.com.sg/news/world/story20261128-10071253</guid>
-      <pubDate>Sat, 28 Nov 2026 03:08:33 +0000</pubDate>
+      <title>一财社论：合力稳市，支持经济新动能成长</title>
+      <link>https://www.yicai.com/news/103458777.html</link>
+      <guid isPermaLink="true">https://www.yicai.com/news/103458777.html</guid>
+      <pubDate>Sun, 29 Nov 2026 03:25:23 +0000</pubDate>
+      <category>中文财经深度</category>
+      <source url="https://yicai.com">第一财经 · 最新</source>
+      <description>&lt;p&gt;11月27日国常会对资本市场作出重要定调。首次明确“资本市场事关经济发展大局”，将资本市场稳定健康发展直接与经济高质量发展挂钩。同时，首次使用“国家队”表述，并首次在国常会上明确表态“提供充足流动性保障”，释放出坚决的稳市决心与信心。 当前，国内正处在新旧动能加速转换的关键期。据…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：一财社论称11月27日国常会对资本市场定调，首次明确“资本市场事关经济发展大局”、首次使用“国家队”表述、首次在国常会表态“提供充足流动性保障”；并引国家统计局11月16日介绍新动能成长情况。&lt;/p&gt;&lt;p&gt;事实：上述表述来自社论转述，摘要未附国常会原文；新动能贡献提升为统计局发言人表述。&lt;/p&gt;&lt;p&gt;推断：政策信号偏稳市，但社论属评论性文本，具体政策工具与力度未在摘要中说明。&lt;/p&gt;&lt;p&gt;影响：短期或提振市场预期，中期效果取决于后续政策落地与经济新动能实际表现。&lt;/p&gt;&lt;p&gt;验证：需对照国常会官方通稿与统计局原始数据。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜中国资本市场｜行业｜正面｜短期｜置信 50/100：国常会定调稳市与流动性保障若属实，可改善短期市场预期，但需官方通稿确认&lt;/p&gt;&lt;p&gt;间接｜中国经济新动能｜行业｜正面｜中期｜置信 40/100：统计局称新动能贡献提升，但社论指出发展需要过程，传导存在时滞&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 45/100｜暂无独立互证；为一财社论，属评论性文本，转述国常会与统计局内容但未附原文（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 53/100｜影响 65 · 紧迫 45 · 新颖 50 · 证据 45 · 新鲜 100 · 自选 0；涉及国常会资本市场定调与流动性表述，政策信号重要，但来源为社论需核验&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>2027见闻历，财经人的桌面必备“神历”</title>
+      <link>https://wallstreetcn.com/articles/3782813</link>
+      <guid isPermaLink="true">https://wallstreetcn.com/articles/3782813</guid>
+      <pubDate>Sun, 29 Nov 2026 03:21:50 +0000</pubDate>
+      <category>中文财经深度</category>
+      <source url="https://wallstreetcn.com">华尔街见闻 · 要闻文章</source>
+      <description>&lt;p&gt;风险提示及免责条款 市场有风险，投资需谨慎。本文不构成个人投资建议，也未考虑到个别用户特殊的投资目标、财务状况或需要。用户应考虑本文中的任何意见、观点或结论是否符合其特定状况。据此投资，责任自负。&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：标题为“2027见闻历，财经人的桌面必备‘神历’”，摘要仅为风险提示与免责条款；&lt;/p&gt;&lt;p&gt;事实：该条目是见闻历产品推广内容，摘要未提供任何市场、公司或政策信息；&lt;/p&gt;&lt;p&gt;推断：属于商业推广/内容营销，不构成可分析的新闻事件；&lt;/p&gt;&lt;p&gt;影响：对市场、行业或资产无可识别的实质影响；&lt;/p&gt;&lt;p&gt;验证：需查看原文是否含产品价格、销售数据等，但当前摘要无此类信息，线索有限。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;未从当前标题与摘要识别出可核对的财经影响对象。&lt;/p&gt;&lt;p&gt;证据与共识：线索有限｜强度 10/100｜无法判断；摘要仅为通用风险提示，无实质新闻事实（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 19/100｜影响 5 · 紧迫 5 · 新颖 5 · 证据 10 · 新鲜 100 · 自选 0；产品推广内容，缺乏可核验的新闻事实&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>韩国央行半导体报告称，受益于今年半导体行情，韩国企业附加值较过往趋势多出约576万亿韩元，这笔超额收入的拉动效应将滞后显</title>
+      <link>https://flash.jin10.com/detail/20261129111647941800</link>
+      <guid isPermaLink="true">https://flash.jin10.com/detail/20261129111647941800</guid>
+      <pubDate>Sun, 29 Nov 2026 03:16:47 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://jin10.com">金十数据 · 快讯</source>
+      <description>&lt;p&gt;韩国央行半导体报告称，受益于今年半导体行情，韩国企业附加值较过往趋势多出约576万亿韩元，这笔超额收入的拉动效应将滞后显现，自明年起支撑内需。&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：韩国央行半导体报告称，受益于今年半导体行情，韩国企业附加值较过往趋势多出约576万亿韩元，超额收入拉动效应将滞后显现，自明年起支撑内需；&lt;/p&gt;&lt;p&gt;事实：上述为韩国央行报告结论，属机构研究判断；&lt;/p&gt;&lt;p&gt;推断：若报告成立，半导体景气对韩国经济的传导将从企业利润延伸至内需，时点偏中期；&lt;/p&gt;&lt;p&gt;影响：对韩国半导体产业及内需相关领域构成中期正面预期，但576万亿韩元口径与测算方法未在摘要中说明；&lt;/p&gt;&lt;p&gt;验证：需查阅韩国央行报告原文的测算口径与分项数据，当前线索有限。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜韩国半导体产业｜行业｜正面｜中期｜置信 60/100：央行报告称半导体行情带来超额附加值，传导至内需需时间&lt;/p&gt;&lt;p&gt;间接｜韩国｜国家/地区｜正面｜中期｜置信 55/100：超额收入滞后拉动内需，属宏观层面传导判断&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 55/100｜暂无独立互证；仅一条RSS转述韩国央行报告，未见报告原文或其他来源互证（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 64/100｜影响 55 · 紧迫 30 · 新颖 50 · 证据 55 · 新鲜 100 · 自选 100；机构研究结论具中期参考价值，但为滞后传导判断，紧迫性低&lt;/p&gt;&lt;p&gt;关注命中：行业：半导体、主题：中国政策&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>科学家与企业家深度对接会——算力专场在沪举行</title>
+      <link>https://finance.sina.com.cn/stock/csjzbj/2026-11-29/doc-inkakint0695944.shtml</link>
+      <guid isPermaLink="true">https://finance.sina.com.cn/stock/csjzbj/2026-11-29/doc-inkakint0695944.shtml</guid>
+      <pubDate>Sun, 29 Nov 2026 03:15:01 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://sina.com.cn">新浪 · 股市滚动</source>
+      <description>&lt;p&gt;百名科学家与百名产业代表面对面，推动算力创新从实验室走向生产线 11 月 28 日，由中国科技发展基金会指导，上海市长宁区科学技术委员会、 中国平安 支持，中国科技发展基金会青年科学家产学研创新联合体、半导体行业观察、瑾觉咨询联合主办的“科学家与企业家深度对接会——算力专场”，在…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：11月28日“科学家与企业家深度对接会——算力专场”在上海长宁举行，汇聚百名科学家与百名产业代表，围绕算力产业链技术突破、成果转化与产业协同交流，中国平安为支持方之一；&lt;/p&gt;&lt;p&gt;事实：上述为活动举办信息，属会议/产业对接类报道；&lt;/p&gt;&lt;p&gt;推断：反映算力产学研对接活跃，但摘要未披露具体合作项目、投资金额或落地成果；&lt;/p&gt;&lt;p&gt;影响：对算力产业链属一般性正面信号，实质影响有限；&lt;/p&gt;&lt;p&gt;验证：需关注后续是否有具体签约、项目落地或企业公告，当前线索有限。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;间接｜算力产业链｜行业｜正面｜长期｜置信 35/100：产学研对接会有助技术转化，但无具体项目或金额披露&lt;/p&gt;&lt;p&gt;间接｜中国平安｜公司｜中性｜不明｜置信 25/100：仅作为活动支持方出现，无业务或财务层面信息&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 35/100｜暂无独立互证；单一RSS活动报道，无其他来源或官方材料互证（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 50/100｜影响 30 · 紧迫 15 · 新颖 30 · 证据 35 · 新鲜 100 · 自选 100；常规产业对接活动报道，缺乏可量化的实质信息&lt;/p&gt;&lt;p&gt;关注命中：自选股：中国平安、行业：人工智能、行业：半导体&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>韩国中小企业中央会29日发布的《12月中小企业景气展望调查》显示，12月中小企业景气展望指数为79.8，较11月下降1.</title>
+      <link>https://flash.jin10.com/detail/20261129111214438800</link>
+      <guid isPermaLink="true">https://flash.jin10.com/detail/20261129111214438800</guid>
+      <pubDate>Sun, 29 Nov 2026 03:12:14 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://jin10.com">金十数据 · 快讯</source>
+      <description>&lt;p&gt;韩国中小企业中央会29日发布的《12月中小企业景气展望调查》显示，12月中小企业景气展望指数为79.8，较11月下降1.7个百分点。&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：韩国中小企业中央会29日发布《12月中小企业景气展望调查》，12月景气展望指数79.8，较11月下降1.7个百分点；&lt;/p&gt;&lt;p&gt;事实：上述为行业协会调查数据，指数低于100通常表示展望偏悲观；&lt;/p&gt;&lt;p&gt;推断：韩国中小企业对12月景气的预期环比走弱，与半导体大企业景气形成分化；&lt;/p&gt;&lt;p&gt;影响：对韩国中小企业相关行业构成短期偏负面信号，但单一指数不足以判断整体经济走向；&lt;/p&gt;&lt;p&gt;验证：需对照该调查历史区间与分项数据，当前线索有限。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜韩国中小企业｜行业｜负面｜短期｜置信 55/100：景气展望指数环比下降1.7点，显示预期走弱&lt;/p&gt;&lt;p&gt;间接｜韩国｜国家/地区｜不确定｜短期｜置信 35/100：中小企业预期走弱，但需结合其他宏观指标判断整体影响&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 50/100｜暂无独立互证；仅一条RSS转述行业协会调查，未见原始报告互证（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 56/100｜影响 40 · 紧迫 40 · 新颖 35 · 证据 50 · 新鲜 100 · 自选 80；月度景气调查属常规数据，环比变化有限&lt;/p&gt;&lt;p&gt;关注命中：行业：半导体&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>金科股份控股股东被证监会立案调查</title>
+      <link>https://finance.sina.com.cn/stock/marketresearch/2026-11-29/doc-inkakinn4314121.shtml</link>
+      <guid isPermaLink="true">https://finance.sina.com.cn/stock/marketresearch/2026-11-29/doc-inkakinn4314121.shtml</guid>
+      <pubDate>Sun, 29 Nov 2026 03:07:01 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://sina.com.cn">新浪 · 股市滚动</source>
+      <description>&lt;p&gt;登录新浪财经APP 搜索【信披】查看更多考评等级 炒股就看 金麒麟分析师研报 ，权威，专业，及时，全面，助您挖掘潜力主题机会！ 立案公告没有说明涉嫌违规的是哪一次披露，经济观察报尝试联系京渝星筑、京渝星璨及天娇绿苑，电话均无人接听，邮件也未获回复。 作者：田国宝 2026年11月…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：新浪财经滚动新闻引述经济观察报报道，金科股份公告控股股东京渝星筑、京渝星璨于11月20日收到证监会《立案告知书》，涉嫌信息披露违法违规；公告未说明具体违规披露事项，记者联系相关方未获回复。&lt;/p&gt;&lt;p&gt;事实：公司公告层面确认控股股东被立案，具体事由未披露。&lt;/p&gt;&lt;p&gt;推断：控股股东层面立案可能涉及历史信息披露问题，但违规主体、事项与对公司经营的影响均不明确，不能推断公司本身被处罚。&lt;/p&gt;&lt;p&gt;影响：可能加大公司治理与再融资环境的不确定性，短期情绪面偏负面，实际影响取决于后续调查结论。&lt;/p&gt;&lt;p&gt;验证：需跟踪金科股份后续公告、证监会立案调查进展及是否涉及上市公司主体。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜金科股份（000656.SZ）｜公司｜负面｜短期｜置信 55/100：控股股东被证监会立案，若调查延伸或影响公司治理与融资环境则传导至公司&lt;/p&gt;&lt;p&gt;直接｜京渝星筑、京渝星璨｜公司｜负面｜不明｜置信 60/100：作为被立案主体，面临监管调查程序&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 55/100｜暂无独立互证；仅一个RSS来源引述公司公告及记者采访，未见其他独立来源（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 64/100｜影响 60 · 紧迫 55 · 新颖 50 · 证据 55 · 新鲜 100 · 自选 65；上市公司控股股东被立案属治理类重要事件，但具体事由未明&lt;/p&gt;&lt;p&gt;关注命中：主题：中国政策&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>八国外长促巴勒斯坦明年首季举行大选</title>
+      <link>https://www.zaobao.com.sg/news/world/story20261129-10074736</link>
+      <guid isPermaLink="true">https://www.zaobao.com.sg/news/world/story20261129-10074736</guid>
+      <pubDate>Sun, 29 Nov 2026 03:02:08 +0000</pubDate>
       <category>政治与政策</category>
       <source url="https://zaobao.com">联合早报 · 国际</source>
-      <description>日本静冈县一家店铺遭野猪闯入，造成七人受伤。 日本共同社报道，据当地警方和消防部门报告，当地时间星期五（11月27日），静冈县静冈市一家店铺报警称，一头野猪撞破玻璃闯入店内，有人被咬伤。 事件共造成店内和市内道路七人受伤，但都暂无生命危险。这头野猪已于星期五（28日）上午被捕杀。…</description>
+      <description>&lt;p&gt;澳大利亚、法国和英国等八国外长发表联合声明，呼吁巴勒斯坦自治政府在2027年第一季度举行立法委员会及总统选举。 路透社报道，法国外交部星期六（11月28日）发布的联合声明显示，澳洲、比利时、加拿大、法国、卢森堡、挪威、波兰和英国外长，对巴勒斯坦总统阿巴斯推迟选举的决定表示遗憾。…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：据路透社报道，法国外交部11月28日发布八国外长联合声明，呼吁巴勒斯坦自治政府在2027年第一季度举行立法委员会及总统选举，并对阿巴斯推迟选举表示遗憾。&lt;/p&gt;&lt;p&gt;事实：八国发表联合声明表达对选举推迟的遗憾并提出时间要求；阿巴斯此前以以色列措施及加沙安全局势为由推迟选举。&lt;/p&gt;&lt;p&gt;推断：声明反映部分西方国家对巴勒斯坦治理进程的施压，但无强制约束力，选举能否按期举行取决于当地安全与政治条件。&lt;/p&gt;&lt;p&gt;影响：对巴以局势属外交层面信号，短期实质改变有限。&lt;/p&gt;&lt;p&gt;验证：需跟踪巴勒斯坦官方回应及后续选举安排公告。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜巴勒斯坦自治政府｜国家/地区｜不确定｜中期｜置信 50/100：外部呼吁选举，实际安排取决于当地安全与政治条件&lt;/p&gt;&lt;p&gt;间接｜以色列｜国家/地区｜不确定｜不明｜置信 35/100：巴方以以色列措施为由推迟选举，局势互动影响进程&lt;/p&gt;&lt;p&gt;证据与共识：报道引述多方｜强度 60/100｜报道内一致；单一RSS引述路透社对法国外交部联合声明的报道，内容内部一致但无第二独立来源（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 46/100｜影响 45 · 紧迫 30 · 新颖 40 · 证据 60 · 新鲜 100 · 自选 0；外交声明类事件，短期实质影响有限&lt;/p&gt;</description>
     </item>
     <item>
-      <title>公私募顶流密集解除“限购令”，陈光明专户解封、董承非重启募集，顶流大佬相继“开门迎客”</title>
-      <link>https://finance.sina.com.cn/money/fund/2026-11-28/doc-inkaheph7383826.shtml</link>
-      <guid isPermaLink="true">https://finance.sina.com.cn/money/fund/2026-11-28/doc-inkaheph7383826.shtml</guid>
-      <pubDate>Sat, 28 Nov 2026 03:06:41 +0000</pubDate>
+      <title>前OpenAI研究员看好Anthropic市值登顶 预测大量“天外黄金”将冲击金价</title>
+      <link>https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakinf0023987.shtml</link>
+      <guid isPermaLink="true">https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakinf0023987.shtml</guid>
+      <pubDate>Sun, 29 Nov 2026 02:59:03 +0000</pubDate>
       <category>中文财经快讯</category>
       <source url="https://sina.com.cn">新浪 · 股市滚动</source>
-      <description>来源：时代财经 A股市场震荡之际，基金圈频频传来积极信号。近日， 陈光明、杨东、董承非 等此前“封盘”已久的投资大佬，相继解封申购。 与此同时，11月以来，多只权益基金已悄然 解除“限购令” ，恢复申购或大额申购业务，以吸纳更多增量资金。其中，不乏华商基金张明昕、华安基金桑翔宇、…</description>
+      <description>&lt;p&gt;一位投资人认为，文艺复兴画作的价值将会暴涨。 这位投资人就是利奥波德·阿申布伦纳，前OpenAI研究员。今年7月AI股大跌期间，他旗下对冲基金濒临崩盘，而当时他正和妻子举行婚礼；他的妻子是Anthropic首席执行官达里奥·阿莫代伊的办公室主任。 阿申布伦纳在长达167页的投资人…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：新浪财经滚动新闻称前OpenAI研究员利奥波德·阿申布伦纳在167页投资人信中预测Anthropic市值登顶、英伟达走下坡路、黄金不再吃香而艺术品取而代之，并提及大量机器人转移产业。&lt;/p&gt;&lt;p&gt;事实：该投资人发表上述个人观点，其身份及与Anthropic高管的家庭关系被提及。&lt;/p&gt;&lt;p&gt;推断：属个人投资观点与叙事，非可验证的市场事实，不能据此推断相关资产价格走向。&lt;/p&gt;&lt;p&gt;影响：可能影响部分投资者情绪，但缺乏基本面依据。&lt;/p&gt;&lt;p&gt;验证：需看Anthropic、英伟达等实际经营与估值数据，以及该信件原文。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;间接｜Anthropic｜公司｜不确定｜长期｜置信 25/100：仅为个人预测，无经营或融资事实支撑&lt;/p&gt;&lt;p&gt;间接｜英伟达｜公司｜不确定｜长期｜置信 20/100：仅为个人看空观点，不构成事实依据&lt;/p&gt;&lt;p&gt;间接｜黄金｜资产｜不确定｜长期｜置信 20/100：个人预测金价受冲击，缺乏可验证依据&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 25/100｜暂无独立互证；仅一个RSS转述个人投资人信件观点，属预测性言论（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 46/100｜影响 30 · 紧迫 15 · 新颖 45 · 证据 25 · 新鲜 100 · 自选 80；话题性强但为个人预测，信息价值有限&lt;/p&gt;&lt;p&gt;关注命中：行业：人工智能&lt;/p&gt;</description>
     </item>
     <item>
-      <title>全球大救市，独缺美联储</title>
-      <link>https://wallstreetcn.com/articles/3786891</link>
-      <guid isPermaLink="true">https://wallstreetcn.com/articles/3786891</guid>
-      <pubDate>Sat, 28 Nov 2026 03:06:36 +0000</pubDate>
+      <title>美国大洛杉矶地区发生5级地震及数十次余震 | 据央视新闻，美国加利福尼亚州大洛杉矶地区28日发生5级地震及数十次余震，目前尚无重大建筑物损失及人员伤亡...</title>
+      <link>https://www.yicai.com/brief/103458775.html</link>
+      <guid isPermaLink="true">https://www.yicai.com/brief/103458775.html</guid>
+      <pubDate>Sun, 29 Nov 2026 02:54:54 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://yicai.com">第一财经 · 简报</source>
+      <description>&lt;p&gt;据央视新闻，美国加利福尼亚州大洛杉矶地区28日发生5级地震及数十次余震，目前尚无重大建筑物损失及人员伤亡报告。据美国地质调查局消息，当地时间9时30分左右，洛杉矶海岸附近发生5级地震，震中位于洛杉矶县海滨城市曼哈顿比奇西南约5公里处。据当地媒体报道，这是过去12年来大洛杉矶地区发…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：据央视新闻引述美国地质调查局消息，当地时间28日9时30分左右洛杉矶海岸附近发生5级地震，震中位于曼哈顿比奇西南约5公里，随后数十次余震，目前无重大建筑损失及人员伤亡报告，为过去12年该地区最强地震。&lt;/p&gt;&lt;p&gt;事实：地震发生及震级、位置、无重大损失报告。&lt;/p&gt;&lt;p&gt;推断：5级地震通常造成有限破坏，但余震与后续评估仍可能更新损失情况。&lt;/p&gt;&lt;p&gt;影响：短期对当地保险与基础设施关注度上升，暂无重大经济冲击证据。&lt;/p&gt;&lt;p&gt;验证：需跟踪美国地质调查局余震数据及当地官方损失评估。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜美国加利福尼亚州大洛杉矶地区｜国家/地区｜中性｜短期｜置信 50/100：地震已发生但暂无重大损失报告，影响待评估&lt;/p&gt;&lt;p&gt;间接｜财产保险行业｜行业｜不确定｜短期｜置信 30/100：若后续损失评估上调，可能影响理赔，目前无证据&lt;/p&gt;&lt;p&gt;证据与共识：报道引述多方｜强度 65/100｜报道内一致；单一RSS引述央视新闻及美国地质调查局信息，内部一致（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 48/100｜影响 40 · 紧迫 50 · 新颖 35 · 证据 65 · 新鲜 100 · 自选 0；自然灾害事件，目前损失有限&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>赣江至赣南1000千伏交流输变电工程开工建设 总投资超72亿元 | 据“江西发布”消息，11月28日，江西新型电网建设重点项目——赣江至赣南1000千伏交流输变...</title>
+      <link>https://www.yicai.com/brief/103458773.html</link>
+      <guid isPermaLink="true">https://www.yicai.com/brief/103458773.html</guid>
+      <pubDate>Sun, 29 Nov 2026 02:50:18 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://yicai.com">第一财经 · 简报</source>
+      <description>&lt;p&gt;据“江西发布”消息，11月28日，江西新型电网建设重点项目——赣江至赣南1000千伏交流输变电工程开工建设。作为“十五五”期间华中区域首个核准并开工的特高压交流线路工程，该工程是华中特高压交流“日”字形环网向南延伸的重要一纵，也是“目”字形环网升级的首个落地项目。工程项目核准总投…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：据“江西发布”消息，11月28日赣江至赣南1000千伏交流输变电工程开工，为“十五五”期间华中区域首个核准并开工的特高压交流线路工程，核准总投资72.18亿元，计划2028年底建成投运，投运后江西电网向赣州地区最大输电能力由320万千瓦提升至650万千瓦。&lt;/p&gt;&lt;p&gt;事实：工程开工、投资额、工期与输电能力提升目标明确。&lt;/p&gt;&lt;p&gt;推断：属电网基础设施投资，利好特高压设备与建设相关产业链，但具体受益主体未在文中披露。&lt;/p&gt;&lt;p&gt;影响：中期拉动输变电设备需求，支撑赣南地区供电能力。&lt;/p&gt;&lt;p&gt;验证：需跟踪工程招标、设备采购及投产进度公告。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜江西电网｜机构｜正面｜中期｜置信 60/100：输电能力翻倍，提升区域供电保障&lt;/p&gt;&lt;p&gt;间接｜特高压输变电设备行业｜行业｜正面｜中期｜置信 50/100：72亿元级工程开工带动设备与建设需求，具体受益方未披露&lt;/p&gt;&lt;p&gt;直接｜江西省赣州地区｜国家/地区｜正面｜长期｜置信 55/100：2028年投运后供电能力提升，支撑产业用电&lt;/p&gt;&lt;p&gt;证据与共识：官方材料｜强度 70/100｜报道内一致；引述“江西发布”官方消息，数据具体（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 50/100｜影响 50 · 紧迫 30 · 新颖 45 · 证据 70 · 新鲜 100 · 自选 0；特高压重点工程开工，投资规模明确但属常规基建进展&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>新加坡与沙特拟达成储油协议，谁将获得更大收益？</title>
+      <link>https://flash.jin10.com/detail/20261129104626202800</link>
+      <guid isPermaLink="true">https://flash.jin10.com/detail/20261129104626202800</guid>
+      <pubDate>Sun, 29 Nov 2026 02:46:26 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://jin10.com">金十数据 · 快讯</source>
+      <description>&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：JIN10标题称新加坡与沙特拟达成储油协议并设问谁将获得更大收益，摘要为空。&lt;/p&gt;&lt;p&gt;事实：仅知存在该标题所述拟议协议，无协议内容、时间、规模与官方确认信息。&lt;/p&gt;&lt;p&gt;推断：线索有限，无法判断协议条款、收益分配及是否落地；标题设问本身不构成事实。&lt;/p&gt;&lt;p&gt;影响：若达成，可能涉及两国能源储存与贸易合作，但当前无法量化。&lt;/p&gt;&lt;p&gt;验证：需新加坡或沙特官方声明及协议文本。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜新加坡｜国家/地区｜不确定｜不明｜置信 25/100：标题提及拟达成储油协议，但无条款细节，影响方向无法判断&lt;/p&gt;&lt;p&gt;直接｜沙特｜国家/地区｜不确定｜不明｜置信 25/100：同上，协议收益分配与落地情况均未披露&lt;/p&gt;&lt;p&gt;证据与共识：线索有限｜强度 15/100｜无法判断；仅有标题且摘要为空，无协议内容与来源细节（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 48/100｜影响 35 · 紧迫 30 · 新颖 40 · 证据 15 · 新鲜 100 · 自选 80；标题涉及两国能源合作但缺乏实质信息，难以评估&lt;/p&gt;&lt;p&gt;关注命中：行业：能源&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>超强厄尔尼诺影响正加强 农业农村部等多部门部署应对</title>
+      <link>https://news.10jqka.com.cn/20261129/c682328335.shtml</link>
+      <guid isPermaLink="true">https://news.10jqka.com.cn/20261129/c682328335.shtml</guid>
+      <pubDate>Sun, 29 Nov 2026 02:43:31 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
+      <description>&lt;p&gt;世界气象组织近期发布报告指出，厄尔尼诺事件自8月以来持续增强，预计将在12月达到有记录以来最强水平，影响将持续至2027年。据气象部门消息，已发展为有监测记录以来最强的厄尔尼诺事件，将对我国今冬明春气候产生明显影响。为应对未来在农业生产、气候变化等可能受到的影响，近期各部门出台针…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：THS_NEWS称世界气象组织报告指厄尔尼诺自8月持续增强、预计12月达记录最强并影响至2027年，气象部门称已发展为有监测记录以来最强事件，农业农村部发布应对措施并部署冬小麦冬前田间管理。&lt;/p&gt;&lt;p&gt;事实：上述气象判断与部门部署来自单一RSS摘要转述。&lt;/p&gt;&lt;p&gt;推断：若超强厄尔尼诺持续，今冬明春农业气象风险上升，可能影响粮食生产与农产品供给预期；但摘要未给出具体产量影响数据。&lt;/p&gt;&lt;p&gt;影响：短期关注冬小麦田间管理与防灾措施执行，中期关注农产品价格与农业保险需求。&lt;/p&gt;&lt;p&gt;验证：需核对世界气象组织报告原文与农业农村部文件。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜中国农业｜行业｜负面｜中期｜置信 55/100：超强厄尔尼诺可能影响冬小麦等作物生长，传导取决于实际天气与应对措施效果&lt;/p&gt;&lt;p&gt;直接｜农业农村部｜机构｜中性｜短期｜置信 50/100：已发布应对措施，政策效果需观察执行情况&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 45/100｜暂无独立互证；仅一个RSS来源转述气象报告与部门部署，未附原文（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 52/100｜影响 60 · 紧迫 55 · 新颖 45 · 证据 45 · 新鲜 100 · 自选 0；超强厄尔尼诺影响粮食生产具公共重要性，但信息为转述且缺量化细节&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>“一带一路”能源合作伙伴关系合作网络智库和“人工智能+能源”工作组正式成立 | 据国家能源局消息，11月26日，“一带一路”能源合作伙伴关系合作网络智...</title>
+      <link>https://www.yicai.com/brief/103458770.html</link>
+      <guid isPermaLink="true">https://www.yicai.com/brief/103458770.html</guid>
+      <pubDate>Sun, 29 Nov 2026 02:43:29 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://yicai.com">第一财经 · 简报</source>
+      <description>&lt;p&gt;据国家能源局消息，11月26日，“一带一路”能源合作伙伴关系合作网络智库和“人工智能+能源”工作组正式成立。国家能源局局长王宏志向智库工作组组长单位中国人民大学、“人工智能+能源”工作组组长单位清华大学授牌。&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：YICAI_BRIEF援引国家能源局消息，11月26日“一带一路”能源合作伙伴关系合作网络智库和“人工智能+能源”工作组正式成立，国家能源局局长向中国人民大学、清华大学两个组长单位授牌。&lt;/p&gt;&lt;p&gt;事实：成立时间、工作组名称与组长单位来自单一RSS摘要。&lt;/p&gt;&lt;p&gt;推断：该机制或推动能源领域AI应用研究与跨境合作，但摘要未披露具体任务、资金与项目安排。&lt;/p&gt;&lt;p&gt;影响：短期为机制性事件，对具体产业影响有限；中期关注后续项目落地。&lt;/p&gt;&lt;p&gt;验证：需国家能源局官网通稿与工作组章程。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜国家能源局｜机构｜中性｜中期｜置信 45/100：牵头成立工作组，后续政策与项目安排决定实际影响&lt;/p&gt;&lt;p&gt;间接｜人工智能+能源｜行业｜正面｜长期｜置信 35/100：机制成立或促进AI在能源领域应用，但尚无具体项目支撑&lt;/p&gt;&lt;p&gt;证据与共识：官方材料｜强度 55/100｜报道内一致；摘要明确援引国家能源局消息，属官方口径转述，但未附原文（当前输入 1 个 RSS 来源）。跨源线索：另有 1 个不同发布方标题表述相近；不等于已确认独立采编。&lt;/p&gt;&lt;p&gt;每日优先级：总分 58/100｜影响 40 · 紧迫 25 · 新颖 45 · 证据 55 · 新鲜 100 · 自选 100；机制性成立事件，象征意义大于短期实质影响&lt;/p&gt;&lt;p&gt;关注命中：行业：人工智能、行业：能源&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>赣江至赣南1000千伏交流输变电工程开工建设，总投资超72亿元</title>
+      <link>https://wallstreetcn.com/livenews/3207394</link>
+      <guid isPermaLink="true">https://wallstreetcn.com/livenews/3207394</guid>
+      <pubDate>Sun, 29 Nov 2026 02:42:28 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://wallstreetcn.com">华尔街见闻 · 要闻快讯</source>
+      <description>&lt;p&gt;据江西发布，11月28日，江西新型电网建设重点项目——赣江至赣南1000千伏交流输变电工程开工建设。作为“十五五”时期华中区域首个核准并开工的特高压交流线路工程，该工程是华中特高压交流“日”字形环网向南延伸的重要一纵，也是“目”字形环网升级的首个落地项目。工程项目核准总投资72.…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：WSCN_LIVE援引江西发布，11月28日赣江至赣南1000千伏交流输变电工程开工，为“十五五”华中区域首个核准开工特高压交流线路，核准总投资72.18亿元，计划2028年底投运，投运后江西电网向赣州最大输电能力由320万千瓦提升至650万千瓦。&lt;/p&gt;&lt;p&gt;事实：上述开工时间、投资额、工期与输电能力数据来自单一RSS摘要。&lt;/p&gt;&lt;p&gt;推断：工程属电网基建投资，将带动特高压设备与施工需求，并增强赣南供电能力以支撑腾格里直流电力消纳；但摘要未披露设备招标与承建方。&lt;/p&gt;&lt;p&gt;影响：短期利好相关电力设备与施工环节订单预期，中期关注2028年投运进度。&lt;/p&gt;&lt;p&gt;验证：需江西省发改委核准文件与电网公司公告。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜江西电网｜机构｜正面｜中期｜置信 55/100：输电能力翻倍提升供电保障，但效益需待2028年投运后体现&lt;/p&gt;&lt;p&gt;间接｜特高压设备与施工｜行业｜正面｜短期｜置信 45/100：72.18亿元投资或带来设备与施工需求，具体受益方未披露&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 50/100｜暂无独立互证；仅一个RSS来源转述江西发布，未附核准文件（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 47/100｜影响 50 · 紧迫 35 · 新颖 40 · 证据 50 · 新鲜 100 · 自选 0；具体特高压工程开工，投资规模明确但属常规基建信息&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Malaysia’s Anwar Urges Loke to Resume Transport Duties: The Star｜中文：马来西亚总理安瓦尔敦促陆兆福恢复交通部长职务：《星报》</title>
+      <link>https://www.bloomberg.com/news/articles/2026-11-29/malaysia-s-anwar-urges-loke-to-resume-transport-duties-the-star</link>
+      <guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-11-29/malaysia-s-anwar-urges-loke-to-resume-transport-duties-the-star</guid>
+      <pubDate>Sun, 29 Nov 2026 02:39:57 +0000</pubDate>
+      <category>政治与政策</category>
+      <source url="https://bloomberg.com">彭博社 · 政治</source>
+      <description>&lt;p&gt;中文：据《星报》报道，马来西亚总理安瓦尔·易卜拉欣表示，他正在敦促安东尼·陆恢复其交通部长的职务，此前安东尼·陆已在几周前提出辞呈
+原文：Malaysian Prime Minister Anwar Ibrahim said he is urging Anthony Loke t…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：BLOOMBERG_POLITICS 转引《星报》报道，马来西亚总理安瓦尔敦促安东尼·陆恢复交通部长职务，此前数周陆已提出辞呈。&lt;/p&gt;&lt;p&gt;事实：安瓦尔表示正在敦促陆复职；陆数周前递交辞呈；消息源为《星报》，经彭博政治栏目转引。&lt;/p&gt;&lt;p&gt;推断：交通部长职位出现空缺或处于过渡状态，总理公开表态意在稳定交通部门人事；但辞呈是否已被接受、陆是否同意复职均未说明。&lt;/p&gt;&lt;p&gt;影响：马来西亚交通政策与港口、航空、陆路运输监管的连续性可能受短期人事不确定性影响；若复职落定则不确定性消退。&lt;/p&gt;&lt;p&gt;验证：需查马来西亚总理办公室或交通部官方声明、辞呈处理进展及陆本人回应。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜马来西亚交通部｜政策/宏观｜不确定｜短期｜置信 55/100：部长去留未定，直接影响交通监管与政策推进节奏&lt;/p&gt;&lt;p&gt;间接｜马来西亚｜国家/地区｜中性｜短期｜置信 40/100：内阁人事稳定性影响投资者对政策连续性的预期，但传导有限&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 45/100｜暂无独立互证；当前仅一个 RSS 来源，且为彭博转引《星报》单一媒体，未提供官方材料（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 45/100｜影响 45 · 紧迫 50 · 新颖 40 · 证据 45 · 新鲜 90 · 自选 0；内阁级人事动向具一定政策意义，但属转引单一报道且细节缺失&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>国家数据局局长刘烈宏赴黑龙江省调研数字中国建设工作 | 11月25至26日，国家数据局党组书记、局长刘烈宏带队赴黑龙江省哈尔滨市，调研哈尔滨工程大学、北...</title>
+      <link>https://www.yicai.com/brief/103458768.html</link>
+      <guid isPermaLink="true">https://www.yicai.com/brief/103458768.html</guid>
+      <pubDate>Sun, 29 Nov 2026 02:38:08 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://yicai.com">第一财经 · 简报</source>
+      <description>&lt;p&gt;11月25至26日，国家数据局党组书记、局长刘烈宏带队赴黑龙江省哈尔滨市，调研哈尔滨工程大学、北大荒信息有限公司、哈尔滨工业大学人工智能研究院、哈尔滨工业大学生物信息技术研究院、黑龙江省数字政府运营中心、中国农科院哈尔滨兽医研究所、平房区智慧城市运营中心、中国移动（哈尔滨）万卡智…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：国家数据局党组书记、局长刘烈宏于11月25至26日带队赴哈尔滨调研，走访高校、企业、研究机构、数字政府运营中心及智算中心等单位。&lt;/p&gt;&lt;p&gt;事实：调研时间为11月25至26日；地点为黑龙江省哈尔滨市；调研对象包括哈尔滨工程大学、北大荒信息有限公司、哈工大人工智能研究院、哈工大生物信息技术研究院、黑龙江省数字政府运营中心、中国农科院哈尔滨兽医研究所、平房区智慧城市运营中心、中国移动（哈尔滨）万卡智算中心；主题为数字中国建设、数据要素市场化配置改革及数据要素赋能高质量发展。&lt;/p&gt;&lt;p&gt;推断：国家数据局在地方层面推进数据要素改革与算力基础设施落地，调研覆盖农业、政务、AI 与智算，显示政策关注点横跨数据供给与算力底座；但具体政策举措与资金安排未披露。&lt;/p&gt;&lt;p&gt;影响：对数据要素、政务数字化与智算基础设施相关领域释放政策推进信号，属方向性信息而非具体项目落地。&lt;/p&gt;&lt;p&gt;验证：需查国家数据局官网通稿、后续政策文件或试点名单。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜国家数据局｜政策/宏观｜正面｜中期｜置信 60/100：主管部门实地调研通常预示数据要素改革与算力政策的持续推进&lt;/p&gt;&lt;p&gt;间接｜数据要素与智算基础设施行业｜行业｜正面｜中期｜置信 45/100：调研覆盖智算中心与数据企业，但未披露具体支持措施，传导需政策文件确认&lt;/p&gt;&lt;p&gt;间接｜中国移动｜公司｜中性｜不明｜置信 30/100：其哈尔滨万卡智算中心为调研点之一，但无涉及该公司的具体政策或经营信息&lt;/p&gt;&lt;p&gt;证据与共识：官方材料｜强度 70/100｜报道内一致；内容为国家数据局负责人带队调研的活动通报式描述，信息内部一致，但无独立第二来源（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 62/100｜影响 55 · 紧迫 35 · 新颖 40 · 证据 70 · 新鲜 90 · 自选 80；属部委常规调研通报，政策方向明确但缺乏具体新举措&lt;/p&gt;&lt;p&gt;关注命中：行业：人工智能&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>“一带一路”能源合作伙伴关系合作网络智库和“人工智能+能源”工作组正式成立</title>
+      <link>https://wallstreetcn.com/livenews/3207393</link>
+      <guid isPermaLink="true">https://wallstreetcn.com/livenews/3207393</guid>
+      <pubDate>Sun, 29 Nov 2026 02:36:25 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://wallstreetcn.com">华尔街见闻 · 要闻快讯</source>
+      <description>&lt;p&gt;11月26日，“一带一路”能源合作伙伴关系合作网络智库和“人工智能+能源”工作组正式成立。为顺应全球能源治理体系和技术变革趋势，回应成员国务实合作诉求，“一带一路”能源合作伙伴关系秘书处发起成立智库和“人工智能+能源”工作组，旨在通过加强智库交流和“人工智能+能源”技术联合研究，…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：标题与摘要称“一带一路”能源合作伙伴关系合作网络智库和“人工智能+能源”工作组于11月26日正式成立；&lt;/p&gt;&lt;p&gt;事实：该消息由WSCN_LIVE发布，摘要说明秘书处发起成立两个工作组，目的是加强智库交流和“人工智能+能源”技术联合研究，助力成员国提升能源治理能力并促进能源技术创新；&lt;/p&gt;&lt;p&gt;推断：这属于能源领域多边合作机制的组织建设，可能推动成员国在能源治理与AI能源应用方面的交流，但摘要未给出参与国名单、资金安排或具体项目；&lt;/p&gt;&lt;p&gt;影响：对能源行业和AI能源技术应用方向有中长期机制性影响，短期实质影响有限；&lt;/p&gt;&lt;p&gt;验证：可查“一带一路”能源合作伙伴关系秘书处官方发布及后续工作组名单与议程。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜“一带一路”能源合作伙伴关系｜机构｜中性｜长期｜置信 60/100：秘书处发起成立工作组，属机制建设，但摘要未披露具体项目与资金&lt;/p&gt;&lt;p&gt;间接｜能源行业｜行业｜中性｜长期｜置信 45/100：若工作组推动AI与能源技术联合研究，可能影响成员国能源技术合作方向，传导依赖后续落地&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 55/100｜暂无独立互证；当前仅一个RSS来源转述成立消息，未提供官方文件链接（当前输入 1 个 RSS 来源）。跨源线索：另有 1 个不同发布方标题表述相近；不等于已确认独立采编。&lt;/p&gt;&lt;p&gt;每日优先级：总分 58/100｜影响 45 · 紧迫 20 · 新颖 50 · 证据 55 · 新鲜 90 · 自选 100；属多边能源合作机制新设工作组，有一定新意但短期紧迫性低&lt;/p&gt;&lt;p&gt;关注命中：行业：人工智能、行业：能源&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>从暴涨到“腰斩”，韩国股市散户发财梦碎</title>
+      <link>https://finance.sina.com.cn/stock/marketresearch/2026-11-29/doc-inkakinn8748453.shtml</link>
+      <guid isPermaLink="true">https://finance.sina.com.cn/stock/marketresearch/2026-11-29/doc-inkakinn8748453.shtml</guid>
+      <pubDate>Sun, 29 Nov 2026 02:35:02 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://sina.com.cn">新浪 · 股市滚动</source>
+      <description>&lt;p&gt;炒股就看 金麒麟分析师研报 ，权威，专业，及时，全面，助您挖掘潜力主题机会！ 在这轮大起大落中，股市中的投资者，无论是被动套牢，还是止损离场，曾经的账面财富都已如泡沫幻灭。 作者：蔡越坤 “现在的市场非常艰难，大家一定要努力挺过去。”11月25日，韩国首尔经济电视台股票市场分析人…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：标题称韩国股市“从暴涨到腰斩”、散户发财梦碎，摘要引述首尔经济电视台分析人士金雅贤在直播中哽咽及“市场尚未出现明确反转迹象”的表态；&lt;/p&gt;&lt;p&gt;事实：报道描述韩国股市经历大起大落，投资者被动套牢或止损离场，账面财富幻灭，并提及11月25日美股暴跌背景；&lt;/p&gt;&lt;p&gt;推断：报道呈现的是市场情绪与散户亏损叙事，未给出具体指数点位、跌幅数据或监管应对，难以据此判断市场走势；&lt;/p&gt;&lt;p&gt;影响：可能反映韩国散户投资情绪受挫，但缺乏量化数据支撑，对具体资产影响不确定；&lt;/p&gt;&lt;p&gt;验证：需核对韩国主要股指同期实际涨跌幅、成交与散户持仓数据及监管表态。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜韩国股市｜资产｜负面｜短期｜置信 50/100：报道描述散户亏损与市场未现反转迹象，但未提供具体指数数据&lt;/p&gt;&lt;p&gt;间接｜韩国个人投资者｜机构｜负面｜短期｜置信 45/100：报道称投资者套牢或止损离场，属情绪面描述，缺乏量化验证&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 40/100｜暂无独立互证；仅一个RSS来源的叙事性报道，含媒体人士引述但无数据与多方独立印证（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 42/100｜影响 45 · 紧迫 40 · 新颖 30 · 证据 40 · 新鲜 90 · 自选 0；市场大跌与散户情绪属常见叙事，缺乏新增量化信息&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>国家数据局局长刘烈宏赴黑龙江省调研数字中国建设工作</title>
+      <link>https://news.10jqka.com.cn/20261129/c682328304.shtml</link>
+      <guid isPermaLink="true">https://news.10jqka.com.cn/20261129/c682328304.shtml</guid>
+      <pubDate>Sun, 29 Nov 2026 02:32:40 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
+      <description>&lt;p&gt;11月25至26日，国家数据局党组书记、局长刘烈宏带队赴黑龙江省哈尔滨市，调研哈尔滨工程大学、北大荒信息有限公司、哈尔滨工业大学人工智能研究院、哈尔滨工业大学生物信息技术研究院、黑龙江省数字政府运营中心、中国农科院哈尔滨兽医研究所、平房区智慧城市运营中心、中国移动（哈尔滨）万卡智…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：标题称国家数据局局长刘烈宏赴黑龙江省调研数字中国建设工作，摘要列出11月25至26日调研哈尔滨工程大学、北大荒信息有限公司、哈工大人工智能研究院、黑龙江省数字政府运营中心、中国移动（哈尔滨）万卡智算中心等单位；&lt;/p&gt;&lt;p&gt;事实：调研内容为数字中国建设和数据要素市场化配置改革推进情况，并听取数据要素赋能经济社会高质量发展的意见建议，来源标注为国家数据局；&lt;/p&gt;&lt;p&gt;推断：调研覆盖高校、农业信息化、人工智能、数字政府与算力基础设施，显示数据要素改革与算力建设是政策关注方向，但摘要未披露具体政策决定或项目安排；&lt;/p&gt;&lt;p&gt;影响：对数据要素、数字政府与算力基础设施相关领域有中期政策信号意义，短期无直接落地措施；&lt;/p&gt;&lt;p&gt;验证：可查国家数据局官方通稿及后续黑龙江省数据要素改革配套文件。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜国家数据局｜机构｜中性｜中期｜置信 65/100：局长带队调研数据要素市场化配置改革，属政策推进信号&lt;/p&gt;&lt;p&gt;间接｜数据要素与算力基础设施｜行业｜正面｜中期｜置信 50/100：调研涉及万卡智算中心与数字政府，若后续出台配套政策可能形成传导，但当前仅为调研&lt;/p&gt;&lt;p&gt;间接｜中国移动｜公司｜中性｜不明｜置信 35/100：调研点包括中国移动（哈尔滨）万卡智算中心，但摘要未涉及公司层面具体事项&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 60/100｜暂无独立互证；来源标注为国家数据局，属官方口径转述，但当前仅一个RSS条目（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 57/100｜影响 50 · 紧迫 25 · 新颖 35 · 证据 60 · 新鲜 90 · 自选 80；属部委常规调研，涉及数据要素与算力方向但无具体政策发布&lt;/p&gt;&lt;p&gt;关注命中：行业：人工智能&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI泡沫若拿“1998年剧本”：AI债先崩，AI股还有很大下跌空间？</title>
+      <link>https://wallstreetcn.com/articles/3786925</link>
+      <guid isPermaLink="true">https://wallstreetcn.com/articles/3786925</guid>
+      <pubDate>Sun, 29 Nov 2026 02:31:20 +0000</pubDate>
       <category>中文财经深度</category>
       <source url="https://wallstreetcn.com">华尔街见闻 · 要闻文章</source>
-      <description>全球主要市场本周掀起一场密集的政策救市行动，从华盛顿到首尔，各市场财政部门、监管机构与国家基金轮番出手护盘。然而，分析人士警告，这些干预措施虽能短暂提振市场，却无法从根本上扭转方向，真正具备无限弹药的救市者——美联储，目前仍处于缄默期。 在美国，特朗普政府向英伟达董事会施压，推动…</description>
+      <description>&lt;p&gt;美银在最新年度展望报告中警告，当前AI市场与1990年代末互联网泡沫的相似程度已从“有趣”升级为“惊人”，而历史上每一次重大技术浪潮最终都以大规模资产泡沫收场。 美银信贷团队指出， 超大规模云计算企业（hyperscaler）的自由现金流预计将在2026年接近于零，2027年转为…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：美银年度展望报告称AI市场与1990年代末互联网泡沫相似度上升，并给出超大规模云计算企业自由现金流预测及数据中心表外融资债务规模；&lt;/p&gt;&lt;p&gt;事实：美银信贷团队预计hyperscaler自由现金流2026年接近零、2027年转为负1310亿美元，约2150亿美元数据中心表外项目融资债务已积聚，风险可能经保险和养老基金传导回公共市场；&lt;/p&gt;&lt;p&gt;推断：这是卖方机构基于假设情景的风险警示，将AI资本开支、外部融资依赖与表外债务联系起来，指向信用市场先于股票市场承压的可能性；&lt;/p&gt;&lt;p&gt;影响：若融资需求上升而现金流恶化，AI相关债券利差、数据中心项目融资成本及保险养老基金敞口可能受关注，AI股估值对利率与信用条件更敏感；&lt;/p&gt;&lt;p&gt;验证：需跟踪hyperscaler实际资本开支与自由现金流、数据中心ABS/表外融资发行规模及保险养老基金持仓披露，并核对美银报告原文假设。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜超大规模云计算企业｜行业｜负面｜中期｜置信 55/100：若自由现金流如报告预测转负，外部融资依赖上升将推高其信用风险关注度&lt;/p&gt;&lt;p&gt;间接｜AI相关股票｜资产｜负面｜中期｜置信 45/100：信用条件收紧与泡沫类比情绪可能压制估值，但传导依赖融资环境实际变化&lt;/p&gt;&lt;p&gt;间接｜保险与养老基金｜机构｜不确定｜长期｜置信 40/100：表外数据中心债务若经其持有，风险暴露取决于实际持仓与债务违约情况&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 55/100｜暂无独立互证；当前仅一个RSS来源转述美银报告观点，未提供其他独立机构互证（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 67/100｜影响 70 · 紧迫 40 · 新颖 60 · 证据 55 · 新鲜 90 · 自选 80；涉及AI信用风险的系统性警示，但属展望预测而非已发生事件&lt;/p&gt;&lt;p&gt;关注命中：行业：人工智能&lt;/p&gt;</description>
     </item>
     <item>
-      <title>内蒙古百亿元基金投向106个项目 带动项目总投资3792.25亿元</title>
-      <link>https://www.cls.cn/detail/2547189</link>
-      <guid isPermaLink="true">https://www.cls.cn/detail/2547189</guid>
-      <pubDate>Sat, 28 Nov 2026 03:04:55 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://cls.cn">财联社 · 电报</source>
-      <description>【内蒙古百亿元基金投向106个项目 带动项目总投资3792.25亿元】财联社11月28日电，据内蒙古日报，今年，内蒙古自治区发展和改革委员会会同3家政策性银行内蒙古分行组成联合工作组，加强谋划储备新型政策性金融工具项目。2026年内蒙古共获得投放基金197.22亿元，比2025年…</description>
-    </item>
-    <item>
-      <title>华为已成为中国人工智能发展的核心力量</title>
-      <link>https://finance.sina.com.cn/tech/2026-11-28/doc-inkahepm2670754.shtml</link>
-      <guid isPermaLink="true">https://finance.sina.com.cn/tech/2026-11-28/doc-inkahepm2670754.shtml</guid>
-      <pubDate>Sat, 28 Nov 2026 03:02:56 +0000</pubDate>
+      <title>湘财股份换股吸收合并大智慧，突然终止</title>
+      <link>https://finance.sina.com.cn/stock/marketresearch/2026-11-29/doc-inkakinh6784520.shtml</link>
+      <guid isPermaLink="true">https://finance.sina.com.cn/stock/marketresearch/2026-11-29/doc-inkakinh6784520.shtml</guid>
+      <pubDate>Sun, 29 Nov 2026 02:30:47 +0000</pubDate>
       <category>中文财经快讯</category>
       <source url="https://sina.com.cn">新浪 · 股市滚动</source>
-      <description>在中国深圳的华为总部，一条富丽堂皇的走廊金光闪闪，天花板鎏金，墙上绘有精美壁画。这条走廊以那位曾力图让这家中国科技巨头一蹶不振的美国总统命名。 华为高管将其称作“特朗普走廊”，以此直指特朗普第一任期内发起的行动：把华为逐出全球无线网络市场，切断其获取先进芯片的渠道。 这个命名体现…</description>
+      <description>&lt;p&gt;登录新浪财经APP 搜索【信披】查看更多考评等级 炒股就看 金麒麟分析师研报 ，权威，专业，及时，全面，助您挖掘潜力主题机会！ 原标题：这单换股吸并重组，突然终止 11月27日， 湘财股份 、 大智慧 双双发布公告称，湘财股份撤回公司换股吸收合并上海大智慧股份有限公司并募集配套资…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：湘财股份与大智慧双双公告撤回换股吸收合并及募集配套资金申请，上交所终止审核；&lt;/p&gt;&lt;p&gt;事实：11月27日两家公司发布撤回公告，上交所官网同日显示终止该重组项目审核，报道称这意味着“券商+金融信息服务商”资产整合正式终止；&lt;/p&gt;&lt;p&gt;推断：交易终止的具体原因摘要未完整披露，仅能确认程序层面撤回与审核终止，对两家公司后续战略与股价影响需看各自公告说明；&lt;/p&gt;&lt;p&gt;影响：两家公司此前市场预期中的整合协同落空，可能影响投资者对双方资本运作节奏的预期；&lt;/p&gt;&lt;p&gt;验证：需查阅两家公司公告中披露的撤回原因、后续是否重启或调整方案，以及上交所终止审核文件。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜湘财股份｜公司｜不确定｜短期｜置信 60/100：作为吸并方，交易终止直接影响其外延扩张预期，但摘要未给出撤回原因&lt;/p&gt;&lt;p&gt;直接｜大智慧｜公司｜不确定｜短期｜置信 60/100：作为被吸并方，整合终止影响其股权与业务安排预期，具体影响取决于公告原因&lt;/p&gt;&lt;p&gt;间接｜证券行业｜行业｜中性｜中期｜置信 35/100：单笔券业资产整合终止对行业整合趋势的指示性有限，需观察后续案例&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 65/100｜报道内一致；报道引述两家公司公告及上交所官网信息，属可核验的公开披露，但仅一个RSS来源（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 54/100｜影响 55 · 紧迫 60 · 新颖 50 · 证据 65 · 新鲜 90 · 自选 0；涉及上市公司重大重组终止，事件明确但影响范围限于两家公司&lt;/p&gt;</description>
     </item>
     <item>
-      <title>China Import Logistics Fell 0.6% in January-October, Xinhua Says｜中文：新华社称，1-10月中国进口物流下降0.6%</title>
-      <link>https://www.bloomberg.com/news/articles/2026-11-28/china-import-logistics-fell-0-6-in-january-october-xinhua-says</link>
-      <guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-11-28/china-import-logistics-fell-0-6-in-january-october-xinhua-says</guid>
-      <pubDate>Sat, 28 Nov 2026 03:01:44 +0000</pubDate>
-      <category>全球市场与要闻</category>
-      <source url="https://bloomberg.com">彭博社 · 市场</source>
-      <description>中文：据新华社援引中国物流联合会数据报道，今年前 10 个月，中国进口物流需求进一步萎缩，延续了 1-2 月 9.6% 增速的放缓趋势
-原文：China’s import logistics demand contracted further in the first 10 mo…</description>
-    </item>
-    <item>
-      <title>国内多家金店金饰价格集体上涨，最高报1093元/克</title>
-      <link>https://news.10jqka.com.cn/20261128/c682325140.shtml</link>
-      <guid isPermaLink="true">https://news.10jqka.com.cn/20261128/c682325140.shtml</guid>
-      <pubDate>Sat, 28 Nov 2026 03:00:28 +0000</pubDate>
+      <title>美国大洛杉矶地区发生5级地震及数十次余震</title>
+      <link>https://news.10jqka.com.cn/20261129/c682328290.shtml</link>
+      <guid isPermaLink="true">https://news.10jqka.com.cn/20261129/c682328290.shtml</guid>
+      <pubDate>Sun, 29 Nov 2026 02:30:08 +0000</pubDate>
       <category>中文财经快讯</category>
       <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
-      <description>据同花顺iFinD数据，今日国内黄金饰品价格对比显示，黄金珠宝品牌公布的境内足金首饰价格较昨日集体上涨，最高报1093元/克。</description>
+      <description>&lt;p&gt;美国加利福尼亚州大洛杉矶地区28日发生5级地震及数十次余震，目前尚无重大建筑物损失及人员伤亡报告。据美国地质调查局消息，当地时间9时30分左右，洛杉矶海岸附近发生5级地震，震中位于洛杉矶县海滨城市曼哈顿比奇西南约5公里处。据当地媒体报道，这是过去12年来大洛杉矶地区发生的最强地震…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：美国加州大洛杉矶地区28日发生5级地震及数十次余震，暂无重大建筑损失及人员伤亡报告；&lt;/p&gt;&lt;p&gt;事实：美国地质调查局称当地时间9时30分左右洛杉矶海岸附近发生5级地震，震中位于曼哈顿比奇西南约5公里，为过去12年该地区最强地震，洛杉矶消防局称目前无重大损失；&lt;/p&gt;&lt;p&gt;推断：地震震级中等且初步损失有限，对金融市场和供应链的直接冲击可能性较低，但余震与后续评估仍需观察；&lt;/p&gt;&lt;p&gt;影响：短期可能影响当地保险理赔关注度与基础设施检查，暂无证据显示对更广经济金融层面有实质影响；&lt;/p&gt;&lt;p&gt;验证：需跟踪美国地质调查局余震数据、当地官方损失评估及保险业初步理赔信息。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜美国加州大洛杉矶地区｜国家/地区｜负面｜短期｜置信 50/100：地震及余震直接影响当地，但初步无重大损失报告，负面程度有限&lt;/p&gt;&lt;p&gt;间接｜财产保险行业｜行业｜不确定｜短期｜置信 30/100：若后续理赔上升可能影响保险赔付，但目前无重大损失报告，传导不确定&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 70/100｜报道内一致；报道引述美国地质调查局与洛杉矶消防局信息，属官方来源转述，但仅一个RSS来源（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 59/100｜影响 35 · 紧迫 55 · 新颖 40 · 证据 70 · 新鲜 90 · 自选 80；自然灾害事件明确但初步损失有限，市场影响偏弱&lt;/p&gt;&lt;p&gt;关注命中：行业：银行保险&lt;/p&gt;</description>
     </item>
     <item>
-      <title>据日经新闻：日本防卫省前一天发布了《防卫AI愿景》，包括新设一个统一管理AI所需数据的机构，将AI应用于自卫队执行任务。</title>
-      <link>https://flash.jin10.com/detail/20261128110015878800</link>
-      <guid isPermaLink="true">https://flash.jin10.com/detail/20261128110015878800</guid>
-      <pubDate>Sat, 28 Nov 2026 03:00:15 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://jin10.com">金十数据 · 快讯</source>
-    </item>
-    <item>
-      <title>阿根廷发生5.0级地震</title>
-      <link>https://www.yicai.com/news/103458571.html</link>
-      <guid isPermaLink="true">https://www.yicai.com/news/103458571.html</guid>
-      <pubDate>Sat, 28 Nov 2026 02:54:41 +0000</pubDate>
+      <title>万亿薪酬再遭反对！全球最大主权财富基金“叫板”马斯克</title>
+      <link>https://www.gelonghui.com/p/7586213</link>
+      <guid isPermaLink="true">https://www.gelonghui.com/p/7586213</guid>
+      <pubDate>Sun, 29 Nov 2026 02:29:12 +0000</pubDate>
       <category>中文财经深度</category>
-      <source url="https://yicai.com">第一财经 · 最新</source>
-      <description>中国地震台网正式测定：11月28日10时25分在阿根廷（南纬24.25度，西经67.15度）发生5.0级地震，震源深度170千米。</description>
+      <source url="https://gelonghui.com">格隆汇 · 推荐</source>
+      <description>&lt;p&gt;真正的悬念在“合并” 全球最大主权财富基金又一次把矛头对准了马斯克的万亿薪酬包。 周六，管理着2.2万亿美元资产的挪威银行投资管理公司（NBIM）在官网披露投票意向，明确将在12月3日的特斯拉年度股东大会上，对马斯克2025年薪酬方案投下反对票。 这已是这家北欧投资机构连续第二年…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：挪威银行投资管理公司（NBIM）披露将在12月3日特斯拉年度股东大会对马斯克2025年薪酬方案投反对票；&lt;/p&gt;&lt;p&gt;事实：管理2.2万亿美元资产的NBIM连续第二年在同一议题上与特斯拉董事会立场相反，该投票为不具约束力的薪酬咨询投票，无法推翻去年股东大会已通过的相关安排；&lt;/p&gt;&lt;p&gt;推断：主权财富基金的表态更多是治理层面的信号，对投票结果法律效力有限，但可能影响其他机构投资者立场与舆论；&lt;/p&gt;&lt;p&gt;影响：短期关注特斯拉股东大会投票结果与治理争议，对股价的实质影响取决于投票约束力与其他大股东态度；&lt;/p&gt;&lt;p&gt;验证：需跟踪特斯拉股东大会实际投票结果、NBIM完整投票声明及其他主要机构投资者披露。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜特斯拉｜公司｜不确定｜短期｜置信 55/100：薪酬方案投票属治理事件，不具约束力，影响取决于其他股东立场与市场解读&lt;/p&gt;&lt;p&gt;直接｜挪威银行投资管理公司｜机构｜中性｜短期｜置信 50/100：其投票意向已公开，属治理表态，对自身资产配置的直接影响有限&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 60/100｜暂无独立互证；报道引述NBIM官网披露的投票意向，属可核验公开信息，但仅一个RSS来源（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 48/100｜影响 45 · 紧迫 50 · 新颖 40 · 证据 60 · 新鲜 90 · 自选 0；治理争议具话题性，但投票不具约束力，实质影响有限&lt;/p&gt;</description>
     </item>
     <item>
-      <title>阿根廷发生5.0级地震 | 中国地震台网正式测定：11月28日10时25分在阿根廷（南纬24.25度，西经67.15度）发生5.0级地震，震源深度170千米。</title>
-      <link>https://www.yicai.com/brief/103458570.html</link>
-      <guid isPermaLink="true">https://www.yicai.com/brief/103458570.html</guid>
-      <pubDate>Sat, 28 Nov 2026 02:54:40 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://yicai.com">第一财经 · 简报</source>
-      <description>中国地震台网正式测定：11月28日10时25分在阿根廷（南纬24.25度，西经67.15度）发生5.0级地震，震源深度170千米。</description>
-    </item>
-    <item>
-      <title>今年前10个月全国社会物流总额超310万亿元</title>
-      <link>https://wallstreetcn.com/livenews/3207311</link>
-      <guid isPermaLink="true">https://wallstreetcn.com/livenews/3207311</guid>
-      <pubDate>Sat, 28 Nov 2026 02:54:30 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://wallstreetcn.com">华尔街见闻 · 要闻快讯</source>
-      <description>中国物流与采购联合会今天（28日）发布今年前10个月物流运行数据。今年1—10月，我国物流运行延续稳中有进、质效提升的发展态势。 今年1—10月，全国社会物流总额312.4万亿元，同比增长4.8%。其中，工业品物流需求基本盘稳固，1—10月工业品物流总额同比增长5.3%。从结构看…</description>
-    </item>
-    <item>
-      <title>歼-35A飞抵珠海 将首次真机进馆展出 | 据央视新闻，今天上午，歼-35A飞抵珠海，它将在第十六届中国国际航空航天博览会上，首次以真机形式亮相1号馆，面向...</title>
-      <link>https://www.yicai.com/brief/103458568.html</link>
-      <guid isPermaLink="true">https://www.yicai.com/brief/103458568.html</guid>
-      <pubDate>Sat, 28 Nov 2026 02:53:53 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://yicai.com">第一财经 · 简报</source>
-      <description>据央视新闻，今天上午，歼-35A飞抵珠海，它将在第十六届中国国际航空航天博览会上，首次以真机形式亮相1号馆，面向全球观众近距离静态展示。</description>
-    </item>
-    <item>
-      <title>科勒殷拓杨战：S基金是“接棒”不是“接盘”｜投资人说</title>
-      <link>https://www.yicai.com/video/103458477.html</link>
-      <guid isPermaLink="true">https://www.yicai.com/video/103458477.html</guid>
-      <pubDate>Sat, 28 Nov 2026 02:51:07 +0000</pubDate>
-      <category>中文财经深度</category>
-      <source url="https://yicai.com">第一财经 · 最新</source>
-      <description>嘉宾简介： 杨 战 ｜科勒殷拓 投资合伙人 兼北京办公室总经理 负责项目发掘及投资工作， 2016年加入科勒资本前，曾担任贝莱德私募股权投资业务（BlackRock Private Equity Partners）董事。先后就职于瑞士再保险私募股权投资业务（Swiss Re Pr…</description>
-    </item>
-    <item>
-      <title>国常会稳市引爆A股；黄仁勋闪电复职｜一周热点回顾</title>
-      <link>https://www.yicai.com/news/103458565.html</link>
-      <guid isPermaLink="true">https://www.yicai.com/news/103458565.html</guid>
-      <pubDate>Sat, 28 Nov 2026 02:50:55 +0000</pubDate>
-      <category>中文财经深度</category>
-      <source url="https://yicai.com">第一财经 · 最新</source>
-      <description>国常会稳市，A股暴力反弹 27日午间新华社消息，当天召开的国务院常务会议研究持续深化资本市场投融资综合改革工作。午后A股“暴力反弹”，截至收盘沪指涨3.73%，深证成指涨7.24%，创业板指、科创50等均涨超10%；沪深京三市成交额达到2.02万亿元。 会议指出，资本市场事关经济…</description>
-    </item>
-    <item>
-      <title>周三前半夜金价还在3426美元附近挣扎，周五已重返3600上方。反弹看得见，背后的行为却没那么容易看清，这场发生在假期前</title>
-      <link>https://xnews.jin10.com/details/236263</link>
-      <guid isPermaLink="true">https://xnews.jin10.com/details/236263</guid>
-      <pubDate>Sat, 28 Nov 2026 02:50:18 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://jin10.com">金十数据 · 快讯</source>
-      <description>周三前半夜金价还在3426美元附近挣扎，周五已重返3600上方。反弹看得见，背后的行为却没那么容易看清，这场发生在假期前后的反击，究竟该怎么看？</description>
-    </item>
-    <item>
-      <title>歼-35A飞抵珠海 将首次真机进馆展出</title>
-      <link>https://wallstreetcn.com/livenews/3207310</link>
-      <guid isPermaLink="true">https://wallstreetcn.com/livenews/3207310</guid>
-      <pubDate>Sat, 28 Nov 2026 02:50:15 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://wallstreetcn.com">华尔街见闻 · 要闻快讯</source>
-      <description>今天（28日）上午，歼-35A飞抵珠海，它将在第十六届中国国际航空航天博览会上，首次以真机形式亮相1号馆，面向全球观众近距离静态展示。 歼-35A是航空工业集团自主研制的新一代中型隐身多用途战斗机，采用总体、气动、隐身一体化设计，为单座、双发、翼身融合布局，配备双后掠外倾垂尾、全…</description>
-    </item>
-    <item>
-      <title>中国地震台网正式测定：11月28日10时25分在阿根廷（南纬24.25度，西经67.15度）发生5.0级地震，震源深度1</title>
-      <link>https://flash.jin10.com/detail/20261128104915425800</link>
-      <guid isPermaLink="true">https://flash.jin10.com/detail/20261128104915425800</guid>
-      <pubDate>Sat, 28 Nov 2026 02:49:15 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://jin10.com">金十数据 · 快讯</source>
-      <description>中国地震台网正式测定：11月28日10时25分在阿根廷（南纬24.25度，西经67.15度）发生5.0级地震，震源深度170千米。</description>
-    </item>
-    <item>
-      <title>财联社11月28日电，中国地震台网正式测定：11月28日10时25分在阿根廷（南纬24.25度，西经67.15度）发生5</title>
-      <link>https://www.cls.cn/detail/2547185</link>
-      <guid isPermaLink="true">https://www.cls.cn/detail/2547185</guid>
-      <pubDate>Sat, 28 Nov 2026 02:47:51 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://cls.cn">财联社 · 电报</source>
-      <description>财联社11月28日电，中国地震台网正式测定：11月28日10时25分在阿根廷（南纬24.25度，西经67.15度）发生5.0级地震，震源深度170千米。</description>
-    </item>
-    <item>
-      <title>江西袁河航道提升工程石洲枢纽改建工程开工</title>
-      <link>https://news.10jqka.com.cn/20261128/c682325015.shtml</link>
-      <guid isPermaLink="true">https://news.10jqka.com.cn/20261128/c682325015.shtml</guid>
-      <pubDate>Sat, 28 Nov 2026 02:45:46 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
-      <description>据江西发布，11月27日，袁河航道提升工程石洲枢纽改建工程正式开工，标志着项目三大航运枢纽进入同步施工阶段。袁河航道提升工程是江西省有史以来一次性投资最大的水运工程项目，项目概算总投资137.59亿元，规划航道总长103.5公里。核心船闸建成后可通行2000吨级货船，并兼顾300…</description>
-    </item>
-    <item>
-      <title>不用重复拍片化验 京津冀打通省级卫健信息平台</title>
-      <link>https://news.10jqka.com.cn/20261128/c682325012.shtml</link>
-      <guid isPermaLink="true">https://news.10jqka.com.cn/20261128/c682325012.shtml</guid>
-      <pubDate>Sat, 28 Nov 2026 02:45:29 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
-      <description>近日，京津冀首次打通省级卫生健康信息平台，三地首批共800多家医院可以相互调阅检查、检验报告和医学影像，这是京津冀协同发展在医疗数字化领域的新突破。（央视新闻）</description>
-    </item>
-    <item>
-      <title>特朗普官员计划在新一届国会就职前召开特别会议 加快推进总统项目</title>
-      <link>https://finance.sina.com.cn/world/2026-11-28/doc-inkafyfq5122941.shtml</link>
-      <guid isPermaLink="true">https://finance.sina.com.cn/world/2026-11-28/doc-inkafyfq5122941.shtml</guid>
-      <pubDate>Sat, 28 Nov 2026 02:42:57 +0000</pubDate>
+      <title>603228，加码投资高端PCB</title>
+      <link>https://finance.sina.com.cn/stock/marketresearch/2026-11-29/doc-inkakinh6783443.shtml</link>
+      <guid isPermaLink="true">https://finance.sina.com.cn/stock/marketresearch/2026-11-29/doc-inkakinh6783443.shtml</guid>
+      <pubDate>Sun, 29 Nov 2026 02:29:07 +0000</pubDate>
       <category>中文财经快讯</category>
       <source url="https://sina.com.cn">新浪 · 股市滚动</source>
-      <description>据报道，美国一个关键联邦审查委员会的主席将在12月31日召集特别会议，加急审批特朗普的多项建设规划。几天后，民主党就将掌控国会，并在该委员会获得席位。 据发给委员会成员的一封周五邮件、以及媒体获悉的信息，白宫官员、国家首都规划委员会主席马克·保莱塔将于下月召开本次特别会议，同时安…</description>
+      <description>&lt;p&gt;炒股就看 金麒麟分析师研报 ，权威，专业，及时，全面，助您挖掘潜力主题机会！ 11月27日晚间， 景旺电子 （603228）公告，公司拟投资26.80亿元，建设高阶mSAP精密线路板项目，主要面向800G、1.6T和3.2T光模块等应用市场，项目预计建设期为24个月。 景旺电子表…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：景旺电子（603228）公告拟投资26.80亿元建设高阶mSAP精密线路板项目，面向800G、1.6T和3.2T光模块等应用市场，建设期24个月；&lt;/p&gt;&lt;p&gt;事实：公司11月27日晚间公告该投资，称旨在顺应AI算力产业增长、扩充mSAP先进制程产能、深化与全球头部客户协同；&lt;/p&gt;&lt;p&gt;推断：这是公司层面的产能扩张计划，反映高端PCB需求预期，但项目尚处建设期，达产进度、客户订单与盈利贡献存在不确定性；&lt;/p&gt;&lt;p&gt;影响：中期可能提升公司在高端PCB领域的产能与客户绑定，同时资本开支增加对现金流形成压力；&lt;/p&gt;&lt;p&gt;验证：需跟踪项目环评与建设进度、mSAP产能爬坡、光模块客户订单及公司后续资本开支披露。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜景旺电子（603228）｜公司｜双向｜中期｜置信 60/100：扩产顺应高端PCB需求但增加资本开支，达产与订单兑现决定实际影响&lt;/p&gt;&lt;p&gt;间接｜高端PCB行业｜行业｜正面｜中期｜置信 45/100：若AI算力带动光模块需求，mSAP产能扩张可能强化行业高端供给能力&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 65/100｜报道内一致；报道引述公司公告内容，属可核验披露，但仅一个RSS来源（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 61/100｜影响 50 · 紧迫 40 · 新颖 45 · 证据 65 · 新鲜 90 · 自选 80；公司扩产公告明确，但属常规资本开支披露，影响限于公司及细分行业&lt;/p&gt;&lt;p&gt;关注命中：行业：人工智能&lt;/p&gt;</description>
     </item>
     <item>
-      <title>AI威胁日益加剧！大规模网络故障席卷西方，OpenAI视为比编程更大市场</title>
-      <link>https://wallstreetcn.com/articles/3786889</link>
-      <guid isPermaLink="true">https://wallstreetcn.com/articles/3786889</guid>
-      <pubDate>Sat, 28 Nov 2026 02:42:31 +0000</pubDate>
-      <category>中文财经深度</category>
-      <source url="https://wallstreetcn.com">华尔街见闻 · 要闻文章</source>
-      <description>一连串高规格网络事件与系统中断正密集冲击欧美核心公共部门与商业机构，暴露出老旧数字基础设施在人工智能时代面临的严峻脆弱性，并直接催生了人工智能巨头对网络安全商业化的激烈争夺。 11月27日，据英国《金融时报》报道， 英国政府周五被迫将其大部分社会福利系统下线 ，成为横跨美欧关键基…</description>
-    </item>
-    <item>
-      <title>加拿大首份林业战略将美国关税列为关键挑战</title>
-      <link>https://wallstreetcn.com/livenews/3207309</link>
-      <guid isPermaLink="true">https://wallstreetcn.com/livenews/3207309</guid>
-      <pubDate>Sat, 28 Nov 2026 02:41:21 +0000</pubDate>
+      <title>汽车行业竞争加剧 驱动硬核技术迭代升级</title>
+      <link>https://news.10jqka.com.cn/20261129/c682328276.shtml</link>
+      <guid isPermaLink="true">https://news.10jqka.com.cn/20261129/c682328276.shtml</guid>
+      <pubDate>Sun, 29 Nov 2026 02:24:08 +0000</pubDate>
       <category>中文财经快讯</category>
-      <source url="https://wallstreetcn.com">华尔街见闻 · 要闻快讯</source>
-      <description>加拿大能源与自然资源部长蒂姆·霍奇森11月27日宣布，该国发布首份联邦林业战略。该战略将美国关税列为关键挑战。 据加能源与自然资源部发布的公报，该战略旨在通过投资、合作与创新推动林业转型。具体举措包括：联邦政府承诺在6年内投入20亿加元（约合14亿美元），帮助林业企业实现现代化、…</description>
+      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
+      <description>&lt;p&gt;本届广州国际车展，大家围观的不只是新车，更是实打实的硬技术。展台之上，应急浮水技术从成熟车型移植到新款轿车，精密调整整车配重；整车被拆开，底部构造和用料直接摊开，全域千伏平台让理论充电时间缩短到5分钟；三十余项全新技术产品组成“科技公园”，覆盖能源、安全、架构、智能化等五大维度。…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：RSS称广州国际车展展示应急浮水、全域千伏平台、5分钟理论充电等硬技术，车企以技术升级应对竞争；&lt;/p&gt;&lt;p&gt;事实：报道描述车展技术展品增多，覆盖能源、安全、架构、智能化等维度；&lt;/p&gt;&lt;p&gt;推断：行业竞争从价格与车型转向底层平台与技术展示，技术迭代可能加速；&lt;/p&gt;&lt;p&gt;影响：对整车与相关技术供应链形成中性偏正面的创新压力，但报道未给出具体公司或量化数据；&lt;/p&gt;&lt;p&gt;验证：需核对车展官方发布及车企技术参数。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜汽车行业｜行业｜中性｜中期｜置信 55/100：报道显示竞争加剧推动技术升级，但未指明具体受益或受损主体&lt;/p&gt;&lt;p&gt;间接｜新能源汽车技术供应链｜行业｜不确定｜中期｜置信 45/100：全域千伏平台等技术若落地，可能带动相关零部件与充电设施需求，但报道未提供细节&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 45/100｜暂无独立互证；当前仅一个RSS来源，属展会观察性报道，无独立数据互证（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 58/100｜影响 45 · 紧迫 30 · 新颖 50 · 证据 45 · 新鲜 90 · 自选 100；行业技术趋势报道，时效性一般且缺乏具体公司信息&lt;/p&gt;&lt;p&gt;关注命中：行业：新能源汽车、行业：能源、行业：消费&lt;/p&gt;</description>
     </item>
     <item>
-      <title>机构：预估2027年存储器产值增速放缓</title>
-      <link>https://www.yicai.com/news/103458567.html</link>
-      <guid isPermaLink="true">https://www.yicai.com/news/103458567.html</guid>
-      <pubDate>Sat, 28 Nov 2026 02:38:58 +0000</pubDate>
+      <title>美国南加州外海发生5级地震，一架客机紧急中止降落</title>
+      <link>https://news.10jqka.com.cn/20261129/c682328260.shtml</link>
+      <guid isPermaLink="true">https://news.10jqka.com.cn/20261129/c682328260.shtml</guid>
+      <pubDate>Sun, 29 Nov 2026 02:17:58 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
+      <description>&lt;p&gt;美国加利福尼亚州南部外海当地时间28日发生5级地震，洛杉矶地区震感明显，机场部分玻璃窗被震碎，一架即将着陆的客机紧急中止降落。 据法新社报道，美国地质调查局说，地震发生于星期六（11月28日），震中位于洛杉矶附近的曼哈顿海滩市外海，随后发生多次余震。 地震导致汽车警报器响起，洛杉…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：RSS称美国南加州外海发生5级地震，洛杉矶震感明显，机场玻璃破碎，一架客机中止降落，炼油厂启动安全程序冒烟；&lt;/p&gt;&lt;p&gt;事实：报道引述美国地质调查局，称震中位于曼哈顿海滩市外海，随后多次余震，暂无人员受伤或重大损失报告；&lt;/p&gt;&lt;p&gt;推断：地震对当地机场运行和炼油厂造成短时扰动，但初步损失有限；&lt;/p&gt;&lt;p&gt;影响：对洛杉矶地区交通与能源设施构成短期扰动，若余震或设施检查扩大可能延长影响；&lt;/p&gt;&lt;p&gt;验证：需核对美国地质调查局震情、机场运行通告及炼油厂运营方声明。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜洛杉矶国际机场｜机构｜负面｜短期｜置信 55/100：报道称机场玻璃破碎且客机中止降落，可能造成短时运行扰动&lt;/p&gt;&lt;p&gt;间接｜炼油厂｜行业｜不确定｜短期｜置信 40/100：报道称炼油厂启动自动安全防护程序冒烟，是否影响产能未说明&lt;/p&gt;&lt;p&gt;直接｜美国南加州｜国家/地区｜负面｜短期｜置信 50/100：地震及余震对当地设施造成短时扰动，但暂无重大损失报告&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 55/100｜暂无独立互证；当前仅一个RSS来源，引述美国地质调查局与州长办公室信息，但无独立第二来源（当前输入 1 个 RSS 来源）。跨源线索：另有 1 个不同发布方标题表述相近；不等于已确认独立采编。&lt;/p&gt;&lt;p&gt;每日优先级：总分 63/100｜影响 50 · 紧迫 70 · 新颖 40 · 证据 55 · 新鲜 90 · 自选 80；突发地震事件，时效性高但初步损失有限&lt;/p&gt;&lt;p&gt;关注命中：行业：能源&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>下周美国将公布非农数据、黄仁勋将出席听证会</title>
+      <link>https://www.gelonghui.com/p/7586205</link>
+      <guid isPermaLink="true">https://www.gelonghui.com/p/7586205</guid>
+      <pubDate>Sun, 29 Nov 2026 02:15:29 +0000</pubDate>
       <category>中文财经深度</category>
-      <source url="https://yicai.com">第一财经 · 最新</source>
-      <description>据TrendForce集邦咨询最新存储器产业研究，由于部分云端服务供应商（CSP）下修2027年存储器订单，预计NAND Flash产业在供给续增的情况下，将进入价格下行循环，全年产值因此较先前预估下调至约4193亿美元。DRAM市场尽管得以延续供不应求态势，但价格涨幅将逐季收敛…</description>
+      <source url="https://gelonghui.com">格隆汇 · 推荐</source>
+      <description>&lt;p&gt;美股反弹能否延续？ 下周，美国11月非农就业报告和多家AI相关企业的财报将成为检验美股反弹能否延续的重要因素。 北京时间12月4日晚间，美国将公布11月非农就业报告，这是美联储12月议息会议前最重要的经济数据之一。美联储在10月暂停加息，但近期美国经济数据整体表现强劲，通胀仍明显…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：RSS称下周美国将公布11月非农就业报告，黄仁勋将出席美国参议院银行委员会听证会；&lt;/p&gt;&lt;p&gt;事实：报道称非农是美联储12月议息会议前重要数据，市场普遍预计12月加息25个基点，并称黄仁勋听证议题涉及美国相关事项；&lt;/p&gt;&lt;p&gt;推断：非农数据与AI企业财报将影响美股反弹延续性，黄仁勋听证会可能涉及出口管制或金融监管议题；&lt;/p&gt;&lt;p&gt;影响：对美股、AI板块及英伟达构成短期事件驱动的不确定性；&lt;/p&gt;&lt;p&gt;验证：需核对美国劳工统计局发布日期、参议院银行委员会听证公告及市场预期来源。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜美股｜资产｜不确定｜短期｜置信 55/100：非农数据与AI财报是报道所称检验反弹延续的关键因素&lt;/p&gt;&lt;p&gt;直接｜英伟达｜公司｜不确定｜短期｜置信 50/100：黄仁勋出席参议院银行委员会听证会，议题细节未明，可能带来政策不确定性&lt;/p&gt;&lt;p&gt;间接｜美联储｜机构｜中性｜短期｜置信 50/100：非农数据是12月议息会议前重要参考，但报道中的加息预期为市场预计而非官方&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 45/100｜暂无独立互证；当前仅一个RSS来源，市场预期与听证议题细节未提供独立来源（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 66/100｜影响 60 · 紧迫 60 · 新颖 40 · 证据 45 · 新鲜 90 · 自选 100；涉及非农数据与英伟达听证会，属短期市场关注事件&lt;/p&gt;&lt;p&gt;关注命中：行业：人工智能、主题：美联储与美元利率&lt;/p&gt;</description>
     </item>
     <item>
-      <title>机构：预估2027年存储器产值增速放缓 | 据TrendForce集邦咨询最新存储器产业研究，由于部分云端服务供应商（CSP）下修2027年存储器订单，预计NAND Flash...</title>
-      <link>https://www.yicai.com/brief/103458566.html</link>
-      <guid isPermaLink="true">https://www.yicai.com/brief/103458566.html</guid>
-      <pubDate>Sat, 28 Nov 2026 02:38:56 +0000</pubDate>
+      <title>韩国加密货币账户突破1100万</title>
+      <link>https://news.10jqka.com.cn/20261129/c682328248.shtml</link>
+      <guid isPermaLink="true">https://news.10jqka.com.cn/20261129/c682328248.shtml</guid>
+      <pubDate>Sun, 29 Nov 2026 02:13:12 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
+      <description>&lt;p&gt;韩国五大韩元交易加密货币交易所提交给最大在野党国民力量党议员Park Sung-hoon的数据显示，截至7月末，账户数量达1163万个。业内人士表示，虽然韩国加密货币市场规模不小，但本国区块链技术实力与产业基础设施仍相对薄弱。（新浪财经）&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：RSS称韩国五大韩元交易加密货币交易所账户截至7月末达1163万个，数据由在野党议员Park Sung-hoon披露，业内人士称韩国区块链技术与产业基础设施相对薄弱；&lt;/p&gt;&lt;p&gt;事实：报道引述新浪财经，给出账户数量及业内人士评价；&lt;/p&gt;&lt;p&gt;推断：韩国加密货币参与度高，但产业基础设施短板可能制约本地区块链发展；&lt;/p&gt;&lt;p&gt;影响：对韩国加密交易平台与区块链产业构成中性信息，账户数增长反映需求但不等同于资金规模；&lt;/p&gt;&lt;p&gt;验证：需核对议员披露的原始数据及交易所口径。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜韩国加密货币交易所｜行业｜中性｜中期｜置信 50/100：账户数突破1100万显示参与度，但报道未提供交易量或资金规模&lt;/p&gt;&lt;p&gt;间接｜韩国区块链产业｜行业｜不确定｜长期｜置信 40/100：业内人士称基础设施相对薄弱，可能制约长期发展，但属评论性判断&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 45/100｜暂无独立互证；当前仅一个RSS来源，引述议员数据与业内人士评论，无独立互证（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 50/100｜影响 40 · 紧迫 25 · 新颖 45 · 证据 45 · 新鲜 90 · 自选 65；数据反映韩国加密市场参与度，但时效与市场影响有限&lt;/p&gt;&lt;p&gt;关注命中：主题：加密资产&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>生态环境部部长黄润秋赴山西省、陕西省调研生态环境保护工作</title>
+      <link>https://news.10jqka.com.cn/20261129/c682328247.shtml</link>
+      <guid isPermaLink="true">https://news.10jqka.com.cn/20261129/c682328247.shtml</guid>
+      <pubDate>Sun, 29 Nov 2026 02:12:46 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
+      <description>&lt;p&gt;11月24日至26日，生态环境部部长黄润秋赴山西省、陕西省调研生态环境保护工作。严厉打击监测机构弄虚作假是规范环境监测行业秩序、提升监测数据质量的重要举措。黄润秋先后来到山西博枫检测技术有限公司、陕西国联质通环境检测技术有限公司、榆林市银盾机动车检测有限公司等检验检测机构，实地查…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：生态环境部部长黄润秋11月24日至26日赴山西、陕西调研，走访多家检验检测机构，强调严厉打击监测机构弄虚作假。&lt;/p&gt;&lt;p&gt;事实：调研涉及山西博枫检测、陕西国联质通、榆林银盾机动车检测等机构，查看采样记录、原始数据台账和检测报告，询问人员资质与数据质控。&lt;/p&gt;&lt;p&gt;推断：环境监测数据质量监管可能趋严，检验检测行业合规成本或上升。&lt;/p&gt;&lt;p&gt;影响：对第三方环境检测与机动车检测机构的合规要求可能加强。&lt;/p&gt;&lt;p&gt;验证：需关注生态环境部后续是否发布专项检查或处罚通报。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;间接｜第三方环境检验检测行业｜行业｜不确定｜中期｜置信 55/100：部长调研强调打假，若后续转为专项执法则合规压力上升，但当前仅为调研表态&lt;/p&gt;&lt;p&gt;间接｜机动车检测行业｜行业｜不确定｜中期｜置信 45/100：调研涉及机动车检测机构，监管关注点可能延伸至该领域&lt;/p&gt;&lt;p&gt;证据与共识：官方材料｜强度 70/100｜报道内一致；来源标注为生态环境部，属官方发布信息（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 44/100｜影响 45 · 紧迫 30 · 新颖 25 · 证据 70 · 新鲜 90 · 自选 0；属常规部委调研，政策信号明确但尚无具体措施落地&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>俄罗斯副外长格鲁什科表示，爱沙尼亚关闭对俄边境表明，恐俄症已走到何等荒唐的地步。</title>
+      <link>https://flash.jin10.com/detail/20261129101045633800</link>
+      <guid isPermaLink="true">https://flash.jin10.com/detail/20261129101045633800</guid>
+      <pubDate>Sun, 29 Nov 2026 02:10:45 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://jin10.com">金十数据 · 快讯</source>
+      <description>&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：俄罗斯副外长格鲁什科就爱沙尼亚关闭对俄边境发表评论。&lt;/p&gt;&lt;p&gt;事实：格鲁什科称爱沙尼亚关闭对俄边境表明恐俄症已到荒唐地步；摘要为空，无更多细节。&lt;/p&gt;&lt;p&gt;推断：俄与波罗的海国家边境紧张态势延续，双边关系可能进一步恶化。&lt;/p&gt;&lt;p&gt;影响：俄欧边境通行与相关贸易物流或受扰。&lt;/p&gt;&lt;p&gt;验证：线索有限，需核实爱沙尼亚关闭边境的具体时间与范围。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;间接｜俄罗斯｜国家/地区｜负面｜中期｜置信 50/100：边境关闭与外交表态反映双边关系紧张&lt;/p&gt;&lt;p&gt;直接｜爱沙尼亚｜国家/地区｜负面｜短期｜置信 55/100：关闭对俄边境直接影响双边人员与货物通行&lt;/p&gt;&lt;p&gt;证据与共识：线索有限｜强度 30/100｜无法判断；摘要为空，仅一句官员表态，缺乏事件背景与细节（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 35/100｜影响 35 · 紧迫 30 · 新颖 20 · 证据 30 · 新鲜 90 · 自选 0；单句外交表态，信息量有限&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>三部门部署开展2026年全国“宪法宣传周”活动</title>
+      <link>https://news.10jqka.com.cn/20261129/c682328234.shtml</link>
+      <guid isPermaLink="true">https://news.10jqka.com.cn/20261129/c682328234.shtml</guid>
+      <pubDate>Sun, 29 Nov 2026 02:09:38 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
+      <description>&lt;p&gt;今年12月4日是第十三个国家宪法日。日前，中央宣传部、司法部、全国普法办联合印发通知，以“推动习近平法治思想深入人心，大力弘扬宪法精神，助力建设更高水平的法治中国、平安中国”为主题，在全国组织开展2026年“宪法宣传周”活动。今年“宪法宣传周”活动的重点宣传内容是：习近平法治思想…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：中央宣传部、司法部、全国普法办联合部署2026年全国宪法宣传周活动。&lt;/p&gt;&lt;p&gt;事实：12月4日为第十三个国家宪法日，活动主题为弘扬宪法精神、建设法治中国，重点宣传习近平法治思想、党的二十届五中全会精神及十五五规划法治部署。&lt;/p&gt;&lt;p&gt;推断：属年度例行普法活动，对市场无直接经济影响。&lt;/p&gt;&lt;p&gt;影响：法治宣传氛围强化，无直接产业传导。&lt;/p&gt;&lt;p&gt;验证：可关注三部门通知全文及各地落实安排。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;未从当前标题与摘要识别出可核对的财经影响对象。&lt;/p&gt;&lt;p&gt;证据与共识：官方材料｜强度 65/100｜报道内一致；三部门联合印发通知，属官方部署信息（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 50/100｜影响 25 · 紧迫 20 · 新颖 10 · 证据 65 · 新鲜 90 · 自选 100；年度例行活动，政策与市场影响有限&lt;/p&gt;&lt;p&gt;关注命中：自选股：中国平安&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>西班牙提前举行议会选举 聚焦多重社会问题</title>
+      <link>https://news.10jqka.com.cn/20261129/c682328230.shtml</link>
+      <guid isPermaLink="true">https://news.10jqka.com.cn/20261129/c682328230.shtml</guid>
+      <pubDate>Sun, 29 Nov 2026 02:08:37 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
+      <description>&lt;p&gt;西班牙定于11月29日提前举行议会选举。根据惯例，在众议院获得多数席位的政党或政党联盟的领袖将被提名为新首相，并获得组阁授权。西班牙极右翼政党势力是否会通过这次选举进入中央政府，成为外界的关注焦点之一。 据西班牙方面消息，在本次选举中，住房负担能力、移民问题、经济问题等成为选民关…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：西班牙11月29日提前举行议会选举，极右翼呼声党支持率升至约18%。&lt;/p&gt;&lt;p&gt;事实：选前民调显示人民党约31%微弱领先，执政工人社会党约30%，呼声党约18%；选民关注住房、移民、经济问题。&lt;/p&gt;&lt;p&gt;推断：选举结果可能影响西班牙组阁格局与欧盟内部政治走向，极右翼是否入阁受关注。&lt;/p&gt;&lt;p&gt;影响：西班牙政策连续性与欧元区政治风险预期或受扰动。&lt;/p&gt;&lt;p&gt;验证：需等待官方计票结果与组阁谈判进展。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜西班牙｜国家/地区｜不确定｜短期｜置信 60/100：选举结果决定组阁方向与政策连续性&lt;/p&gt;&lt;p&gt;间接｜欧元区｜国家/地区｜不确定｜中期｜置信 40/100：若极右翼入阁可能影响欧盟财政与移民政策协调&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 50/100｜报道内一致；单一RSS引述选前民调，结果尚未公布（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 52/100｜影响 55 · 紧迫 70 · 新颖 40 · 证据 50 · 新鲜 90 · 自选 0；选举当日举行，结果短期揭晓，具时效性&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>688121，退市！</title>
+      <link>https://finance.sina.com.cn/stock/marketresearch/2026-11-29/doc-inkakinn4284751.shtml</link>
+      <guid isPermaLink="true">https://finance.sina.com.cn/stock/marketresearch/2026-11-29/doc-inkakinn4284751.shtml</guid>
+      <pubDate>Sun, 29 Nov 2026 02:08:10 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://sina.com.cn">新浪 · 股市滚动</source>
+      <description>&lt;p&gt;炒股就看 金麒麟分析师研报 ，权威，专业，及时，全面，助您挖掘潜力主题机会！ 来源：中国基金报 【导读】*ST卓然将于12月4日终止上市暨摘牌 中国基金报记者 李智 11月27日晚间，*ST卓然发布公告称，公司收到上交所出具的《关于上海卓然工程技术股份有限公司股票终止上市的决定》…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：新浪滚动转载中国基金报报道，*ST卓然（688121）收到上交所终止上市决定，因连续20个交易日收盘市值低于3亿元，将于12月4日终止上市暨摘牌。&lt;/p&gt;&lt;p&gt;事实：公司公告称收到上交所《关于上海卓然工程技术股份有限公司股票终止上市的决定》；截至2026年10月28日连续20个交易日每日收盘市值均低于3亿元，触及科创板退市规则。&lt;/p&gt;&lt;p&gt;推断：该股已进入退市执行阶段，流动性及估值将受退市安排约束；对科创板小市值公司退市风险形成个案警示。&lt;/p&gt;&lt;p&gt;影响：直接影响*ST卓然及其股东，间接影响科创板低市值标的的风险定价情绪。&lt;/p&gt;&lt;p&gt;验证：以上交所退市决定公告及公司后续摘牌公告为准。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜*ST卓然（688121）｜公司｜负面｜短期｜置信 90/100：交易所已作出终止上市决定，12月4日摘牌，股票流动性与交易资格受限&lt;/p&gt;&lt;p&gt;间接｜科创板低市值公司｜行业｜负面｜中期｜置信 45/100：个案退市可能强化市场对市值退市规则的关注，但传导程度取决于后续同类案例&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 70/100｜暂无独立互证；当前仅一个RSS来源转载中国基金报，报道引述公司公告及交易所决定，未见第二家独立来源（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 56/100｜影响 60 · 紧迫 70 · 新颖 40 · 证据 70 · 新鲜 90 · 自选 0；退市决定属确定性事件且临近摘牌日，但为个案、规则内常规处置&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>塞内加尔总统：塞中合作助力改善农村供水条件</title>
+      <link>https://news.10jqka.com.cn/20261129/c682328217.shtml</link>
+      <guid isPermaLink="true">https://news.10jqka.com.cn/20261129/c682328217.shtml</guid>
+      <pubDate>Sun, 29 Nov 2026 02:06:38 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
+      <description>&lt;p&gt;塞内加尔总统法耶28日在该国东部坦巴昆达大区出席中国企业承建的农村供水设施投运仪式时表示，塞中合作有助于改善该国农村地区供水条件。此次正式移交塞方运营的供水设施是塞内加尔乡村打井工程二期项目的一部分。该项目由中地海外集团塞内加尔公司承建，中国进出口银行提供融资支持，总投资约1亿美…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：塞内加尔总统法耶出席中国企业承建农村供水设施投运仪式，称塞中合作有助改善农村供水。&lt;/p&gt;&lt;p&gt;事实：设施为塞内加尔乡村打井工程二期项目一部分，由中地海外集团塞内加尔公司承建，中国进出口银行提供融资，总投资约1亿美元，今年1月开工，含新建改造85眼水井、89座水塔、约1450公里管网，覆盖13个大区，预计惠及约100万人。&lt;/p&gt;&lt;p&gt;推断：属中非基础设施与民生合作项目落地，体现中国工程承包与政策性金融在塞内加尔的参与。&lt;/p&gt;&lt;p&gt;影响：对承建方中地海外及融资方中国进出口银行有项目层面正向意义，对塞内加尔农村供水条件形成改善预期。&lt;/p&gt;&lt;p&gt;验证：以塞内加尔官方表态、项目移交文件及承建方披露为准。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜中地海外集团｜公司｜正面｜中期｜置信 60/100：作为项目承建方，设施投运提升其海外工程履约记录与后续项目机会&lt;/p&gt;&lt;p&gt;直接｜中国进出口银行｜机构｜中性｜长期｜置信 45/100：提供融资支持，项目投运关系贷款履约与还款来源，但报道未披露融资条款&lt;/p&gt;&lt;p&gt;直接｜塞内加尔农村供水｜国家/地区｜正面｜长期｜置信 65/100：项目覆盖13个大区、预计惠及约100万人，改善供水条件&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 60/100｜暂无独立互证；当前仅一个RSS来源引述塞内加尔总统表态及项目信息，未见其他独立来源（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 42/100｜影响 45 · 紧迫 20 · 新颖 35 · 证据 60 · 新鲜 90 · 自选 0；属中非合作常规项目落地，影响偏中长期且非市场即时事件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>中国物流与采购联合会：物流行业平台化转型意愿较为明显 | 据央视新闻，中国物流与采购联合会今天（29日）发布《2026物流平台与运力发展报告》。根据报告...</title>
+      <link>https://www.yicai.com/brief/103458763.html</link>
+      <guid isPermaLink="true">https://www.yicai.com/brief/103458763.html</guid>
+      <pubDate>Sun, 29 Nov 2026 02:03:55 +0000</pubDate>
       <category>中文财经快讯</category>
       <source url="https://yicai.com">第一财经 · 简报</source>
-      <description>据TrendForce集邦咨询最新存储器产业研究，由于部分云端服务供应商（CSP）下修2027年存储器订单，预计NAND Flash产业在供给续增的情况下，将进入价格下行循环，全年产值因此较先前预估下调至约4193亿美元。DRAM市场尽管得以延续供不应求态势，但价格涨幅将逐季收敛…</description>
+      <description>&lt;p&gt;据央视新闻，中国物流与采购联合会今天（29日）发布《2026物流平台与运力发展报告》。根据报告，物流行业平台化转型意愿较为明显，网络货运平台在运力筛选、在途监控、服务管控等数字化能力方面的优势渐显，在高价值电子产品运输方面的核心竞争力逐渐增强。据中国物流与采购联合会平台与运力分会…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：中国物流与采购联合会发布《2026物流平台与运力发展报告》，据央视新闻报道。&lt;/p&gt;&lt;p&gt;事实：报告称物流行业平台化转型意愿明显，网络货运平台在运力筛选、在途监控、服务管控等数字化能力优势渐显，在高价值电子产品运输方面竞争力增强；调查显示60.34%的传统物流企业有意愿转型或拓展物流平台业务，比例较上年显著上升。&lt;/p&gt;&lt;p&gt;推断：行业数字化、平台化趋势延续，网络货运平台渗透率有提升空间。&lt;/p&gt;&lt;p&gt;影响：对网络货运平台及物流数字化服务商形成需求侧正向预期，传统物流企业面临转型压力。&lt;/p&gt;&lt;p&gt;验证：以中物联报告原文及后续行业统计数据为准。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜网络货运平台｜行业｜正面｜中期｜置信 55/100：报告显示六成传统物流企业有转型意愿，平台化需求上升&lt;/p&gt;&lt;p&gt;直接｜传统物流企业｜行业｜双向｜中期｜置信 50/100：转型意愿上升带来业务拓展机会，同时面临平台化竞争与投入压力&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 55/100｜暂无独立互证；当前仅一个RSS来源转述央视新闻对中物联报告的报道，报告原文未在输入中提供（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 43/100｜影响 45 · 紧迫 25 · 新颖 40 · 证据 55 · 新鲜 90 · 自选 0；行业趋势性报告，数据具参考性但非突发重大事件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>国信策略：跨年行情正在开启</title>
+      <link>https://finance.sina.com.cn/stock/marketresearch/2026-11-29/doc-inkakinn8731109.shtml</link>
+      <guid isPermaLink="true">https://finance.sina.com.cn/stock/marketresearch/2026-11-29/doc-inkakinn8731109.shtml</guid>
+      <pubDate>Sun, 29 Nov 2026 02:03:51 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://sina.com.cn">新浪 · 股市滚动</source>
+      <description>&lt;p&gt;炒股就看 金麒麟分析师研报 ，权威，专业，及时，全面，助您挖掘潜力主题机会！ 来源：Strategy研而有信 原标题：跨年行情正在开启（国信策略 吴信坤、余培仪、陆嘉瑞） 核心结论：①资本市场稳市政策加力提振市场信心，A股预期得到极大扭转，当前反弹有望演变为跨年行情。②跨年行情启…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：国信证券策略团队发布报告称跨年行情正在开启。&lt;/p&gt;&lt;p&gt;事实：报告核心结论包括资本市场稳市政策加力提振信心、A股预期扭转、当前反弹有望演变为跨年行情；认为行情诱因是政策催化、基本面改善、流动性转松；称前期调整已深、科技筹码已实质性出清，结构上优先重视（摘要截断）。&lt;/p&gt;&lt;p&gt;推断：属券商策略观点，含对后市的方向性判断，非已发生事实。&lt;/p&gt;&lt;p&gt;影响：可能影响部分投资者情绪与结构偏好，但不构成确定性市场结果。&lt;/p&gt;&lt;p&gt;验证：需跟踪后续政策落地、基本面与流动性数据是否兑现其假设。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜A股市场｜资产｜正面｜短期｜置信 35/100：券商策略观点偏乐观，可能影响情绪，但行情兑现取决于政策与流动性条件&lt;/p&gt;&lt;p&gt;间接｜科技板块｜行业｜不确定｜短期｜置信 30/100：报告称科技筹码出清并建议重视，属观点性判断，实际走势待验证&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 35/100｜暂无独立互证；当前仅一个RSS来源转载单一券商策略报告，属观点而非事实，且摘要截断（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 39/100｜影响 40 · 紧迫 35 · 新颖 30 · 证据 35 · 新鲜 90 · 自选 0；券商策略观点常见，方向性判断缺乏独立数据互证&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>伊朗曾使用“星链”为打击美军提供支持 | 据新华社，美国《华盛顿邮报》28日援引多名美国太空探索技术公司内部人士的话报道称，伊朗曾于3月初使用“星链...</title>
+      <link>https://www.yicai.com/brief/103458761.html</link>
+      <guid isPermaLink="true">https://www.yicai.com/brief/103458761.html</guid>
+      <pubDate>Sun, 29 Nov 2026 02:03:10 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://yicai.com">第一财经 · 简报</source>
+      <description>&lt;p&gt;据新华社，美国《华盛顿邮报》28日援引多名美国太空探索技术公司内部人士的话报道称，伊朗曾于3月初使用“星链”卫星通信系统辅助其对美军的军事打击。报道称，太空探索技术公司首席执行官埃隆·马斯克于3月初得知其卫星互联网服务遭到“两起未经授权的使用”。他的团队认为，伊朗当时“正在利用‘…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：新华社转引美国《华盛顿邮报》报道，称伊朗曾于3月初使用“星链”辅助对美军军事打击。&lt;/p&gt;&lt;p&gt;事实：报道援引多名美国太空探索技术公司内部人士称，马斯克3月初得知其卫星互联网服务遭“两起未经授权使用”，团队认为伊朗正利用“星链”支持针对美军的军事行动；报道还称3月1日伊朗无人机打击科威特美军基地，打击后数小时内相关情况（摘要截断）。&lt;/p&gt;&lt;p&gt;推断：若属实，涉及卫星通信服务被军事化使用及出口管制与合规问题；但目前为媒体引述匿名内部人士，未经官方证实。&lt;/p&gt;&lt;p&gt;影响：可能引发对卫星互联网服务合规与地缘风险的讨论，对相关公司声誉与监管环境构成潜在不确定性。&lt;/p&gt;&lt;p&gt;验证：需美国官方、太空探索技术公司或伊朗方面正式回应及独立调查。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜太空探索技术公司（SpaceX）｜公司｜负面｜中期｜置信 40/100：报道称其服务遭未经授权使用，若属实将带来合规与声誉风险，但公司未公开确认&lt;/p&gt;&lt;p&gt;间接｜卫星互联网行业｜行业｜不确定｜长期｜置信 30/100：事件可能强化对卫星通信服务出口管制与军事化使用的监管关注&lt;/p&gt;&lt;p&gt;证据与共识：报道引述多方｜强度 30/100｜暂无独立互证；新华社转引华盛顿邮报，后者援引多名匿名内部人士，属二手转述且无官方确认（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 50/100｜影响 65 · 紧迫 40 · 新颖 60 · 证据 30 · 新鲜 90 · 自选 0；涉及地缘军事与卫星通信合规，敏感度高但来源为匿名引述、未经证实&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>中国物流与采购联合会：物流行业平台化转型意愿较为明显</title>
+      <link>https://www.cls.cn/detail/2547338</link>
+      <guid isPermaLink="true">https://www.cls.cn/detail/2547338</guid>
+      <pubDate>Sun, 29 Nov 2026 02:01:55 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://cls.cn">财联社 · 电报</source>
+      <description>&lt;p&gt;【中国物流与采购联合会：物流行业平台化转型意愿较为明显】财联社11月29日电，中国物流与采购联合会今天（29日）发布《2026物流平台与运力发展报告》。根据报告，物流行业平台化转型意愿较为明显，网络货运平台在运力筛选、在途监控、服务管控等数字化能力方面的优势渐显，在高价值电子产品…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：中国物流与采购联合会11月29日发布《2026物流平台与运力发展报告》，财联社报道。&lt;/p&gt;&lt;p&gt;事实：报告称物流行业平台化转型意愿较为明显，网络货运平台在运力筛选、在途监控、服务管控等数字化能力优势渐显，在高价值电子产品运输方面核心竞争力逐渐增强；分会调查显示60.34%的传统物流企业有意愿转型或拓展物流平台业务，比例较上期上升（摘要截断）。&lt;/p&gt;&lt;p&gt;推断：行业数字化、平台化渗透率可能继续提升，传统物流企业向网络货运平台转型的意愿增强。&lt;/p&gt;&lt;p&gt;影响：对物流行业及网络货运平台相关企业构成中期结构性影响，但报告未点名具体公司。&lt;/p&gt;&lt;p&gt;验证：需查阅中国物流与采购联合会报告原文及调查样本口径，确认60.34%的统计范围与同比变化。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜物流行业｜行业｜正面｜中期｜置信 60/100：报告显示六成传统物流企业有转型意愿，若落地将推动行业平台化与数字化投入&lt;/p&gt;&lt;p&gt;直接｜网络货运平台｜行业｜正面｜中期｜置信 55/100：报告称平台在运力筛选、在途监控等数字化能力优势渐显，需求可能向平台集中&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 55/100｜暂无独立互证；当前仅财联社一条RSS转述行业协会报告，未见报告原文或其他独立来源（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 44/100｜影响 45 · 紧迫 30 · 新颖 40 · 证据 55 · 新鲜 90 · 自选 0；属行业趋势性调查数据，非突发事件，影响偏中期&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>悉尼邦迪海滩枪击案夺枪英雄 获澳洲最高平民英勇勋章</title>
+      <link>https://www.zaobao.com.sg/news/world/story20261129-10074494</link>
+      <guid isPermaLink="true">https://www.zaobao.com.sg/news/world/story20261129-10074494</guid>
+      <pubDate>Sun, 29 Nov 2026 02:01:42 +0000</pubDate>
+      <category>政治与政策</category>
+      <source url="https://zaobao.com">联合早报 · 国际</source>
+      <description>&lt;p&gt;澳大利亚悉尼 邦迪海滩去年12月发生大规模枪击事件 ，一名男子挺身而出， 夺下枪手的武器，挽救多人性命 。他星期天获颁澳洲最高平民英勇勋章，以表彰他的英勇行为。 路透社报道，澳洲总督莫斯廷星期天（11月29日）宣布，上述男子艾哈迈德（Ahmed Al-Ahmed）获颁英勇十字勋章…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：联合早报报道，澳大利亚总督莫斯廷11月29日宣布，悉尼邦迪海滩枪击案中夺枪救人的艾哈迈德获颁英勇十字勋章。&lt;/p&gt;&lt;p&gt;事实：去年12月两名枪手在邦迪海滩向犹太节庆活动民众开枪，造成15人死亡；艾哈迈德夺下枪手武器挽救多人性命，成为澳洲第六名获英勇十字勋章者；报道提及事件具反犹性质（摘要截断）。&lt;/p&gt;&lt;p&gt;推断：此为对个人英勇行为的表彰，属社会与公共安全议题，不直接涉及市场传导。&lt;/p&gt;&lt;p&gt;影响：对澳大利亚社会情绪与公共安全讨论有象征意义，对资产价格无明确传导路径。&lt;/p&gt;&lt;p&gt;验证：可核对澳大利亚总督府授勋公告及路透社原始报道。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;间接｜澳大利亚｜国家/地区｜中性｜不明｜置信 40/100：授勋属社会事件，对经济与市场无明确传导路径&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 60/100｜暂无独立互证；当前仅联合早报一条RSS，内容引述路透社与总督宣布，但未提供多来源互证（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 39/100｜影响 35 · 紧迫 20 · 新颖 30 · 证据 60 · 新鲜 90 · 自选 0；授勋为后续社会新闻，非新增冲突事件，时效与新颖度较低&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>宝马新世代双车落地，采用统一售价模式</title>
+      <link>https://www.yicai.com/news/103458752.html</link>
+      <guid isPermaLink="true">https://www.yicai.com/news/103458752.html</guid>
+      <pubDate>Sun, 29 Nov 2026 02:00:56 +0000</pubDate>
+      <category>中文财经深度</category>
+      <source url="https://yicai.com">第一财经 · 最新</source>
+      <description>&lt;p&gt;近日，宝马新世代第二款车型纯电轿车BMW i3在广州车展上市并开启订购，提供i3 30L、40L、50L三款车型，售价区间24.99万~31.99万元，最高CLTC续航达1028公里，将于2027年1月起陆续交付。 两天前的11月25日，新世代首款车型iX3已正式上市并启动客户交…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：第一财经报道，宝马新世代第二款车型纯电轿车BMW i3在广州车展上市并开启订购，售价24.99万~31.99万元，最高CLTC续航1028公里，2027年1月起交付；首款iX3已于11月25日上市交付，全国统一起售价26.99万元。&lt;/p&gt;&lt;p&gt;事实：两款车基于Neue-Klasse平台，搭载800V高压架构（摘要截断）；报道称iX3定价被视为宝马向主流价位段明显下探；两款车采用统一售价模式。&lt;/p&gt;&lt;p&gt;推断：宝马在华电动化产品价格下探并统一售价，可能加剧主流纯电市场竞争，压缩同级车型定价空间。&lt;/p&gt;&lt;p&gt;影响：对宝马及国内新能源车企的中期竞争格局有影响，但摘要未给出销量目标与产能数据。&lt;/p&gt;&lt;p&gt;验证：需核对宝马官方定价与交付公告、乘联会或第三方销量数据。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜宝马｜公司｜双向｜中期｜置信 60/100：价格下探与统一售价或提升竞争力，但也可能压缩单车利润，取决于实际销量&lt;/p&gt;&lt;p&gt;间接｜新能源汽车行业｜行业｜负面｜中期｜置信 45/100：主流价位段新增强势竞品，可能加剧同级纯电车型价格竞争&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 55/100｜暂无独立互证；当前仅第一财经一条RSS，价格与交付信息未获官方材料或其他来源互证（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 62/100｜影响 50 · 紧迫 35 · 新颖 45 · 证据 55 · 新鲜 90 · 自选 100；涉及主流价位新车定价策略，对竞争格局有中期意义，但非突发&lt;/p&gt;&lt;p&gt;关注命中：行业：新能源汽车、行业：能源&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>002717，终止上市！</title>
+      <link>https://finance.sina.com.cn/wm/2026-11-29/doc-inkakinn4279666.shtml</link>
+      <guid isPermaLink="true">https://finance.sina.com.cn/wm/2026-11-29/doc-inkakinn4279666.shtml</guid>
+      <pubDate>Sun, 29 Nov 2026 02:00:14 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://sina.com.cn">新浪 · 股市滚动</source>
+      <description>&lt;p&gt;又有A股上市公司即将退市。 11月27日晚， *ST岭南 （维权） （002717）发布公告，公司当天收到深交所下发的《关于岭南生态文旅股份有限公司股票及可转换公司债券终止上市的决定》， 深交所决定公司股票及“ 岭南转债 ”终止上市。 公告显示，*ST岭南在2026年9月7日至2…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：新浪滚动报道，*ST岭南（002717）11月27日晚公告收到深交所终止上市决定，股票及岭南转债终止上市。&lt;/p&gt;&lt;p&gt;事实：公司在2026年9月7日至10月12日连续二十个交易日每日收盘价均低于1元，触及交易类强制退市情形，依据《股票上市规则（2026年修订）》第9.2条（摘要截断）。&lt;/p&gt;&lt;p&gt;推断：属面值退市，退市程序进入执行阶段，转债同步终止。&lt;/p&gt;&lt;p&gt;影响：对该公司股东与转债持有人构成直接负面，对市场属个案退市风险提示。&lt;/p&gt;&lt;p&gt;验证：可核对深交所终止上市决定公告与公司公告原文。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜*ST岭南（002717）｜公司｜负面｜短期｜置信 85/100：深交所已决定终止股票及转债上市，退市为确定性事件&lt;/p&gt;&lt;p&gt;直接｜岭南转债｜资产｜负面｜短期｜置信 80/100：转债随股票同步终止上市，流动性与兑付安排受影响&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 75/100｜暂无独立互证；当前仅新浪滚动一条RSS转述公司公告，未附公告原文，但退市决定属可核验的官方事项（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 54/100｜影响 55 · 紧迫 60 · 新颖 35 · 证据 75 · 新鲜 90 · 自选 0；退市为确定性事件但属个案，时效性较强、新颖度一般&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>伊朗曾使用“星链”为打击美军提供支持</title>
+      <link>https://www.cls.cn/detail/2547337</link>
+      <guid isPermaLink="true">https://www.cls.cn/detail/2547337</guid>
+      <pubDate>Sun, 29 Nov 2026 02:00:06 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://cls.cn">财联社 · 电报</source>
+      <description>&lt;p&gt;【伊朗曾使用“星链”为打击美军提供支持】财联社11月29日电，美国《华盛顿邮报》28日援引多名美国太空探索技术公司内部人士的话报道称，伊朗曾于3月初使用“星链”卫星通信系统辅助其对美军的军事打击。报道称，太空探索技术公司首席执行官埃隆·马斯克于3月初得知其卫星互联网服务遭到“两起…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：财联社11月29日转述《华盛顿邮报》28日报道，称其援引多名SpaceX内部人士说法，伊朗曾于3月初使用星链辅助对美军军事打击。&lt;/p&gt;&lt;p&gt;事实：报道称马斯克3月初得知星链服务遭两起未经授权使用，团队认为伊朗正利用星链支持针对美军的军事行动；报道提及3月1日伊朗无人机打击科威特美军基地（摘要截断）。&lt;/p&gt;&lt;p&gt;推断：若属实，涉及卫星互联网服务被军事化使用与出口管制、合规问题，可能引发监管关注；但消息源为匿名内部人士，属报道引述多方。&lt;/p&gt;&lt;p&gt;影响：对SpaceX及星链相关监管环境有潜在影响，但事实基础尚不稳固。&lt;/p&gt;&lt;p&gt;验证：需等待SpaceX、美国官方或伊朗方面回应，以及独立信源核实。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜SpaceX｜公司｜不确定｜中期｜置信 40/100：若未经授权使用属实，可能引发合规与出口管制审查，但当前仅为匿名信源报道&lt;/p&gt;&lt;p&gt;间接｜卫星互联网行业｜行业｜不确定｜长期｜置信 30/100：事件可能推动卫星通信服务军事化使用的监管讨论，传导路径尚不明确&lt;/p&gt;&lt;p&gt;证据与共识：报道引述多方｜强度 35/100｜暂无独立互证；财联社转述华盛顿邮报报道，后者依赖多名匿名SpaceX内部人士，无官方确认或其他独立来源（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 49/100｜影响 60 · 紧迫 40 · 新颖 65 · 证据 35 · 新鲜 90 · 自选 0；涉及星链军事化使用指控，敏感度高但证据基础薄弱&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

@@ -4,37 +4,37 @@
     <title>004 新闻订阅（连通性测试）</title>
     <link>https://github.com/k-macao/04-kindle</link>
     <atom:link href="https://raw.githubusercontent.com/k-macao/04-kindle/main/site/news-test.xml" rel="self" type="application/rss+xml"/>
-    <description>每天 07:00（北京时间）从 RSSHub 抓取并合并的财经、政治与哲学思想新闻，英文条目附中文译文，本次 3 条。 本期 AI 线索分析未生成（分析接口调用失败），只保留原文与中文译文。</description>
+    <description>每天 07:00（北京时间）从 RSSHub 抓取并合并的财经、政治与哲学思想新闻，英文条目附中文译文，本次 3 条。 AI 已按资产影响、证据、新鲜度与自选相关性将 3 条每日精选置顶。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 04:48:19 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 03:46:27 +0000</lastBuildDate>
     <generator>04-kindle tools/build_feed.py</generator>
     <ttl>60</ttl>
     <item>
-      <title>前10个月黑龙江省货物贸易进出口总值同比增长9.7%</title>
-      <link>https://flash.jin10.com/detail/20261128123553459800</link>
-      <guid isPermaLink="true">https://flash.jin10.com/detail/20261128123553459800</guid>
-      <pubDate>Sat, 28 Nov 2026 04:35:53 +0000</pubDate>
+      <title>【精选01·74】A股重要调整 明起实施 | 据央视新闻，日前，为加强融资融券逆周期调节，促进融资融券业务健康平稳发展，经中国证监会批准，沪深北交易所发布《关于调整融...</title>
+      <link>https://www.yicai.com/brief/103458757.html</link>
+      <guid isPermaLink="true">https://www.yicai.com/brief/103458757.html</guid>
+      <pubDate>Sun, 29 Nov 2026 01:44:18 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://yicai.com">第一财经 · 简报</source>
+      <description>&lt;p&gt;据央视新闻，日前，为加强融资融券逆周期调节，促进融资融券业务健康平稳发展，经中国证监会批准，沪深北交易所发布《关于调整融资保证金比例等相关安排的通知》，将融资保…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：第一财经简报转述央视新闻，沪深北交易所经证监会批准发布融资保证金比例调整通知。&lt;/p&gt;&lt;p&gt;事实：融资保证金比例下限从100%降至80%，自11月30日起实施；报道称理论上可带来增量资金近4000亿元。&lt;/p&gt;&lt;p&gt;推断：这是融资融券逆周期调节的放松举措，理论上提高融资买入杠杆空间；但4000亿元为报道引述的测算值，实际增量取决于投资者意愿与市场环境。&lt;/p&gt;&lt;p&gt;影响：可能边际改善A股两融资金供给与券商两融业务活跃度，但不构成确定性资金流入。&lt;/p&gt;&lt;p&gt;验证：核对沪深北交易所及证监会官方通知原文、实施日期与测算口径。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜A股市场｜行业｜正面｜短期｜置信 65/100：融资保证金比例下限下调直接放宽两融杠杆空间，但实际资金流入取决于投资者参与意愿&lt;/p&gt;&lt;p&gt;直接｜证券公司｜行业｜正面｜中期｜置信 55/100：两融业务规模若扩张可带动券商利息收入，传导依赖实际融资余额变化&lt;/p&gt;&lt;p&gt;直接｜中国证监会｜机构｜中性｜短期｜置信 70/100：作为批准与监管主体，政策意图为逆周期调节，方向性影响需看后续配套&lt;/p&gt;&lt;p&gt;证据与共识：报道引述多方｜强度 70/100｜报道内一致；第一财经简报转述央视新闻，属媒体引述官方媒体信息，尚未见交易所原文（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：精选第 1 名｜总分 74/100｜影响 75 · 紧迫 80 · 新颖 60 · 证据 70 · 新鲜 90 · 自选 65；涉及全市场两融杠杆规则且次日实施，时效性强&lt;/p&gt;&lt;p&gt;关注命中：主题：中国政策&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>【精选02·70】伊朗海军：三艘违规油轮在关闭识别和导航系统后，进入霍尔木兹海峡东部的禁航区；其中一艘因触及水雷起火并失去动力，另外两艘同</title>
+      <link>https://flash.jin10.com/detail/20261129111938983800</link>
+      <guid isPermaLink="true">https://flash.jin10.com/detail/20261129111938983800</guid>
+      <pubDate>Sun, 29 Nov 2026 03:19:38 +0000</pubDate>
       <category>中文财经快讯</category>
       <source url="https://jin10.com">金十数据 · 快讯</source>
-      <description>金十数据11月28日讯，据哈尔滨海关统计，2026年前10个月，黑龙江省货物贸易进出口总值2830.1亿元，比去年同期增长9.7%。其中，出口877.3亿元，增…</description>
+      <description>&lt;p&gt;伊朗海军：三艘违规油轮在关闭识别和导航系统后，进入霍尔木兹海峡东部的禁航区；其中一艘因触及水雷起火并失去动力，另外两艘同行油轮随即改变航向，返回波斯湾方向。&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：伊朗海军称三艘油轮关闭识别和导航系统后进入霍尔木兹海峡东部禁航区，其中一艘触雷起火失去动力，另两艘改向返回波斯湾；&lt;/p&gt;&lt;p&gt;事实：上述为伊朗海军单方面表述，涉及霍尔木兹海峡航运安全事件；&lt;/p&gt;&lt;p&gt;推断：若属实，海峡航运风险上升，可能影响油轮通行与保险成本，但事件细节与责任方尚无独立来源证实；&lt;/p&gt;&lt;p&gt;影响：短期或推升航运风险溢价与地区紧张情绪，具体幅度取决于后续核实与是否影响正常航道通行；&lt;/p&gt;&lt;p&gt;验证：需等待航运机构、船东、第三方海事监测或相关国家官方确认，当前线索有限。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜霍尔木兹海峡航运｜行业｜负面｜短期｜置信 55/100：禁航区与触雷事件若属实将提高该航道通行风险与保险成本&lt;/p&gt;&lt;p&gt;间接｜原油运输｜行业｜不确定｜短期｜置信 40/100：海峡为重要原油运输通道，风险事件可能影响运输预期，但当前无运量或价格数据&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 45/100｜暂无独立互证；仅伊朗海军单方面表述，经单一RSS转述，无其他来源交叉验证（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：精选第 2 名｜总分 70/100｜影响 65 · 紧迫 70 · 新颖 60 · 证据 45 · 新鲜 100 · 自选 80；涉及重要航道安全事件，但来源单一且细节待核实&lt;/p&gt;&lt;p&gt;关注命中：行业：能源&lt;/p&gt;</description>
     </item>
     <item>
-      <title>全球股市情绪改善金银大涨 市场认为黄金进入超卖区域</title>
-      <link>https://www.cls.cn/detail/2547201</link>
-      <guid isPermaLink="true">https://www.cls.cn/detail/2547201</guid>
-      <pubDate>Sat, 28 Nov 2026 04:32:40 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://cls.cn">财联社 · 电报</source>
-      <description>【全球股市情绪改善金银大涨 市场认为黄金进入超卖区域】财联社11月28日电，受美元走软、黄金实物需求回升以及全球股市情绪改善等因素影响，国际黄金和白银期价27日…</description>
-    </item>
-    <item>
-      <title>南京发布鸿蒙智能体三年行动计划：2028年营收破千亿，集聚企业超100家</title>
-      <link>https://www.cls.cn/detail/2547200</link>
-      <guid isPermaLink="true">https://www.cls.cn/detail/2547200</guid>
-      <pubDate>Sat, 28 Nov 2026 04:26:27 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://cls.cn">财联社 · 电报</source>
-      <description>【南京发布鸿蒙智能体三年行动计划：2028年营收破千亿，集聚企业超100家】《科创板日报》28日讯，南京市今日发布《开源鸿蒙智能体发展行动计划（2026—202…</description>
+      <title>【精选03·70】黄仁勋周二接受美国国会质询 晶片走私及国安疑虑成焦点</title>
+      <link>https://www.zaobao.com.sg/news/world/story20261129-10074598</link>
+      <guid isPermaLink="true">https://www.zaobao.com.sg/news/world/story20261129-10074598</guid>
+      <pubDate>Sun, 29 Nov 2026 02:26:15 +0000</pubDate>
+      <category>政治与政策</category>
+      <source url="https://zaobao.com">联合早报 · 国际</source>
+      <description>&lt;p&gt;美国晶片巨头英伟达总裁黄仁勋星期二将接受美国国会多个委员会质询，共和与民主两党议员均要求彻查事件，并加强先进人工智能（AI）晶片出口管制。 法新社报道，黄仁勋定…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：RSS称黄仁勋将于12月1日接受美国众议院三个委员会闭门质询，议题涉及晶片走私与国安疑虑；&lt;/p&gt;&lt;p&gt;事实：报道引述法新社，三个委员会主席发表联合声明，称英伟达内部调查及让黄仁勋复职不能消除国安疑问；&lt;/p&gt;&lt;p&gt;推断：美国国会正把英伟达产品流向与出口管制执行问题作为监督重点，可能推动更严的AI晶片出口管制讨论；&lt;/p&gt;&lt;p&gt;影响：对英伟达及AI晶片供应链构成政策与合规不确定性，短期情绪偏负面，但具体政策结果未定；&lt;/p&gt;&lt;p&gt;验证：需核对三个委员会官方声明、听证安排及英伟达回应。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜英伟达｜公司｜负面｜短期｜置信 65/100：国会质询直接涉及该公司产品走私与出口管制，若推动收紧管制将影响其合规与市场预期&lt;/p&gt;&lt;p&gt;直接｜美国国会｜机构｜中性｜中期｜置信 60/100：三个委员会主导质询，后续可能影响出口管制立法或监督方向&lt;/p&gt;&lt;p&gt;间接｜AI晶片出口管制｜政策/宏观｜不确定｜中期｜置信 55/100：质询可能强化管制讨论，但报道未给出具体政策变动&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 55/100｜暂无独立互证；当前仅一个RSS来源，内容引述法新社及委员会联合声明，未提供独立第二来源（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：精选第 3 名｜总分 70/100｜影响 70 · 紧迫 65 · 新颖 55 · 证据 55 · 新鲜 90 · 自选 80；涉及英伟达与美对华晶片出口管制，属高关注议题且听证临近&lt;/p&gt;&lt;p&gt;关注命中：行业：人工智能&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
