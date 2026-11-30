@@ -1,26 +1,19 @@
 {
   "schema": 2,
-  "generated": "2026-11-27T17:07:44Z",
+  "generated": "2026-11-30T09:42:13Z",
   "doc": "stocks.txt",
   "epub": "stocks.epub",
   "title": "同花顺行情面板",
-  "data_time": "2026-11-27T10:30:57Z",
+  "data_time": "2026-11-30T09:26:11Z",
   "data_time_kind": "exact",
-  "data_hash": "b652360fbc4ede7f",
+  "data_hash": "cd23203d9386c44f",
   "demo": false,
-  "view": {
-    "mode": "brief",
-    "reason": "周末休市",
-    "as_of": "2026-11-27",
-    "sector_rows": 5,
-    "themes": []
-  },
   "counts": {
     "indices": 13,
     "sectors": 91,
     "market": 5584,
     "hk": 23,
-    "limit_up": 0,
+    "limit_up": 20,
     "rrg": 91,
     "cross": 0,
     "volume_price": 91
