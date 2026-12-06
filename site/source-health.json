@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-05T04:10:24+00:00",
+  "checked": "2026-12-06T03:45:28+00:00",
   "providers": [
     "direct",
     "rsshub",
@@ -8,13 +8,14 @@
     "bridge"
   ],
   "summary": {
-    "ok": 24,
+    "ok": 25,
     "total": 25,
-    "items": 176,
+    "items": 180,
     "by_provider": {
       "direct": 2,
-      "rsshub": 14,
-      "mirror": 7,
+      "rsshub": 15,
+      "mirror": 6,
+      "bridge": 1,
       "native": 1
     }
   },
@@ -42,7 +43,7 @@
       "group": "flash",
       "ok": true,
       "provider": "rsshub",
-      "count": 10,
+      "count": 11,
       "error": "",
       "attempts": [
         {
@@ -65,7 +66,7 @@
       "group": "flash",
       "ok": true,
       "provider": "direct",
-      "count": 8,
+      "count": 10,
       "error": "",
       "attempts": [
         {
@@ -81,8 +82,8 @@
       "name": "华尔街见闻 · A 股快讯",
       "group": "flash",
       "ok": true,
-      "provider": "rsshub",
-      "count": 4,
+      "provider": "mirror",
+      "count": 5,
       "error": "",
       "attempts": [
         {
@@ -94,6 +95,12 @@
         {
           "provider": "rsshub",
           "label": "https://rsshub.rss.tips",
+          "ok": false,
+          "error": "The read operation timed out"
+        },
+        {
+          "provider": "mirror",
+          "label": "https://rsshub.isrss.com",
           "ok": true,
           "error": ""
         }
@@ -105,7 +112,7 @@
       "group": "flash",
       "ok": true,
       "provider": "rsshub",
-      "count": 6,
+      "count": 9,
       "error": "",
       "attempts": [
         {
@@ -137,10 +144,10 @@
       "key": "SINA_ROLL",
       "name": "新浪 · 股市滚动",
       "group": "flash",
-      "ok": false,
-      "provider": "",
-      "count": 0,
-      "error": "rsshub/https://rsshub.rss.tips: The read operation timed out；mirror/https://rsshub.isrss.com: The read operation timed out；mirror/https://rsshub.cups.moe: The read operation timed out",
+      "ok": true,
+      "provider": "bridge",
+      "count": 10,
+      "error": "",
       "attempts": [
         {
           "provider": "rsshub",
@@ -169,26 +176,8 @@
         {
           "provider": "bridge",
           "label": "RSS-Bridge rss-bridge.org/bridge01",
-          "ok": false,
-          "error": "HTTP Error 500: Internal Server Error"
-        },
-        {
-          "provider": "bridge",
-          "label": "RSS-Bridge rss-bridge.org/bridge01",
-          "ok": false,
-          "error": "HTTP Error 500: Internal Server Error"
-        },
-        {
-          "provider": "bridge",
-          "label": "RSS-Bridge rss-bridge.flossboxin.org.in",
-          "ok": false,
-          "error": "<urlopen error [Errno 101] Network is unreachable>"
-        },
-        {
-          "provider": "bridge",
-          "label": "RSS-Bridge rss-bridge.flossboxin.org.in",
-          "ok": false,
-          "error": "<urlopen error [Errno 101] Network is unreachable>"
+          "ok": true,
+          "error": ""
         }
       ]
     },
@@ -198,7 +187,7 @@
       "group": "depth",
       "ok": true,
       "provider": "rsshub",
-      "count": 10,
+      "count": 12,
       "error": "",
       "attempts": [
         {
@@ -232,7 +221,7 @@
       "group": "depth",
       "ok": true,
       "provider": "rsshub",
-      "count": 11,
+      "count": 12,
       "error": "",
       "attempts": [
         {
@@ -248,19 +237,13 @@
       "name": "格隆汇 · 日热文",
       "group": "depth",
       "ok": true,
-      "provider": "mirror",
+      "provider": "rsshub",
       "count": 2,
       "error": "",
       "attempts": [
         {
           "provider": "rsshub",
           "label": "https://rsshub.rss.tips",
-          "ok": false,
-          "error": "The read operation timed out"
-        },
-        {
-          "provider": "mirror",
-          "label": "https://rsshub.isrss.com",
           "ok": true,
           "error": ""
         }
@@ -289,7 +272,7 @@
       "group": "depth",
       "ok": true,
       "provider": "rsshub",
-      "count": 1,
+      "count": 3,
       "error": "",
       "attempts": [
         {
@@ -305,19 +288,13 @@
       "name": "华尔街见闻 · 港股快讯",
       "group": "flash",
       "ok": true,
-      "provider": "mirror",
-      "count": 10,
+      "provider": "rsshub",
+      "count": 2,
       "error": "",
       "attempts": [
         {
           "provider": "rsshub",
           "label": "https://rsshub.rss.tips",
-          "ok": false,
-          "error": "The read operation timed out"
-        },
-        {
-          "provider": "mirror",
-          "label": "https://rsshub.isrss.com",
           "ok": true,
           "error": ""
         }
@@ -329,7 +306,7 @@
       "group": "global",
       "ok": true,
       "provider": "native",
-      "count": 5,
+      "count": 4,
       "error": "",
       "attempts": [
         {
@@ -386,7 +363,7 @@
       "group": "global",
       "ok": true,
       "provider": "rsshub",
-      "count": 12,
+      "count": 6,
       "error": "",
       "attempts": [
         {
@@ -460,7 +437,7 @@
       "group": "politics",
       "ok": true,
       "provider": "rsshub",
-      "count": 12,
+      "count": 9,
       "error": "",
       "attempts": [
         {
@@ -530,7 +507,7 @@
           "provider": "rsshub",
           "label": "https://rsshub.rss.tips",
           "ok": false,
-          "error": "The read operation timed out"
+          "error": "HTTP Error 502: Bad Gateway"
         },
         {
           "provider": "mirror",
