@@ -4,19 +4,88 @@
     <title>方程式新闻</title>
     <link>https://eqn.news/</link>
     <atom:link href="https://raw.githubusercontent.com/k-macao/04-kindle/main/site/eqn-news.xml" rel="self" type="application/rss+xml"/>
-    <description>每天 07:00（北京时间）从 RSSHub 抓取并合并的财经、政治与哲学思想新闻，英文条目附中文译文，本次 1 条。</description>
+    <description>每天 07:00（北京时间）从 RSSHub 抓取并合并的财经、政治与哲学思想新闻，英文条目附中文译文，本次 9 条。 本期 AI 线索分析未生成（分析接口调用失败），只保留原文与中文译文。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 07 Dec 2026 04:19:37 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 08:16:54 +0000</lastBuildDate>
     <generator>04-kindle tools/build_feed.py</generator>
     <ttl>60</ttl>
     <item>
-      <title>【方程式新闻】**ETH：关于BN254曲线的安全警告**</title>
-      <link>https://eqn.news/main/20660</link>
-      <guid isPermaLink="true">https://eqn.news/main/20660</guid>
-      <pubDate>Sun, 06 Dec 2026 14:13:06 +0000</pubDate>
+      <title>【方程式新闻】Binance 将支持 Fusionist (ACE) BEP20 合约置换</title>
+      <link>https://eqn.news/main/21171</link>
+      <guid isPermaLink="true">https://eqn.news/main/21171</guid>
+      <pubDate>Tue, 08 Dec 2026 07:00:04 +0000</pubDate>
       <category>全球市场与要闻</category>
       <source url="https://eqn.news">方程式新闻 · 加密快讯</source>
-      <description>&lt;p&gt;**ETH：关于BN254曲线的安全警告** **[摘要 AI]：** **- BN254曲线被判定为不安全；Tornado Cash用户被敦促在未来几周内提取资金（每笔存款一笔交易）——BN254椭圆曲线是Tornado Cash、RAILGUN、Privacy Pools以及各类rollup和桥中SNARK证明的基础，现已被归类为不安全，即便面对经典攻击者也是如此。以太坊L1及原生ETH持仓不受影响。用户应将存款提取至自己控制的钱包…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：EQN 发布标题为「ETH：关于BN254曲线的安全警告」的 RSS，摘要称 BN254 曲线被判定为不安全，Tornado Cash 用户被敦促在未来几周内提取资金，并称以太坊 L1 及原生 ETH 持仓不受影响。&lt;/p&gt;&lt;p&gt;事实：该 RSS 声称 BN254 被归类为不安全（即便面对经典攻击者），并点名 Tornado Cash、RAILGUN、Privacy Pools 及部分 rollup 和桥的 SNARK 证明依赖该曲线；同时声称 L1 与原生 ETH 不受影响。&lt;/p&gt;&lt;p&gt;推断：若该警告属实，受影响面主要是使用 BN254 的隐私协议与部分 rollup/桥的证明系统，而非以太坊主网共识层；但 RSS 未给出判定来源、技术细节或官方确认，无法据此认定范围与严重性。&lt;/p&gt;&lt;p&gt;影响：可能引发相关协议用户提取资金与协议方评估迁移，短期情绪面偏负面；对 ETH 主网本身的传导不明确。&lt;/p&gt;&lt;p&gt;验证：需核对以太坊基金会或客户端团队、相关协议官方公告及密码学社区对 BN254 安全性的公开评估；当前仅有单一 RSS 转述。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;间接｜以太坊（ETH）｜资产｜不确定｜短期｜置信 35/100：RSS 称 L1 与原生 ETH 不受影响，但市场情绪可能受隐私协议风险事件波及，传导路径未证实&lt;/p&gt;&lt;p&gt;直接｜Tornado Cash 等使用 BN254 的隐私协议｜行业｜负面｜短期｜置信 45/100：RSS 直接点名其 SNARK 证明依赖被判定不安全的曲线并敦促提款，但判定来源未核实&lt;/p&gt;&lt;p&gt;直接｜使用 BN254 的 rollup 与跨链桥｜行业｜不确定｜中期｜置信 30/100：RSS 泛称各类 rollup 和桥依赖该曲线，未列具体项目，实际暴露程度取决于各项目证明系统设计&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 30/100｜暂无独立互证；仅一条 EQN RSS，摘要为 AI 生成转述，未引用官方公告或技术报告原文（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 66/100｜影响 70 · 紧迫 65 · 新颖 60 · 证据 30 · 新鲜 65 · 自选 100；涉及广泛使用的密码学基础设施安全判定，但来源单一且缺乏技术细节，需谨慎对待&lt;/p&gt;&lt;p&gt;关注命中：行业：人工智能、主题：加密资产&lt;/p&gt;</description>
+      <description>Binance 将支持 Fusionist (ACE) BEP20 合约置换 AI 摘要 • 因 Fusionist 安全事件，ACE 将在 BNB Smart Chain (BEP20) 网络进行 1:1 合约置换，Binance 将支持此次置换。 • 11-22 18:08 (UTC) 起已暂停旧 BEP20 网络 ACE 充提，旧 ACE (BEP20) 代币此后不再支持充值或提现。 • 新 ACE (BEP20) 合约地址为 0…</description>
+    </item>
+    <item>
+      <title>【方程式新闻】Binance将于2026年12月22日下架GLMR、GNS、HEI、MOVR</title>
+      <link>https://eqn.news/main/21086</link>
+      <guid isPermaLink="true">https://eqn.news/main/21086</guid>
+      <pubDate>Tue, 08 Dec 2026 03:00:13 +0000</pubDate>
+      <category>全球市场与要闻</category>
+      <source url="https://eqn.news">方程式新闻 · 加密快讯</source>
+      <description>Binance将于2026年12月22日下架GLMR、GNS、HEI、MOVR AI 摘要 • 12-22 03:00 (UTC) 下架 GLMR、GNS、HEI、MOVR 的全部现货交易对，所有挂单自动移除，相关现货交易机器人服务同时终止。 • 现货跟单将于 12-15 03:00 (UTC) 下架上述交易对，届时未处理资产将按市价强制卖出，无法卖出的转入现货账户。 • 合约 12-14 09:00 (UTC) 平仓并自动结算后下架，…</description>
+    </item>
+    <item>
+      <title>【方程式新闻】Anthropic和OpenAI的AI模型于10月发现椭圆曲线加密存在弱点，促使近期加强安全防护：纽约时报</title>
+      <link>https://eqn.news/main/21052</link>
+      <guid isPermaLink="true">https://eqn.news/main/21052</guid>
+      <pubDate>Mon, 07 Dec 2026 23:43:48 +0000</pubDate>
+      <category>全球市场与要闻</category>
+      <source url="https://eqn.news">方程式新闻 · 加密快讯</source>
+      <description>Anthropic和OpenAI的AI模型于10月发现椭圆曲线加密存在弱点，促使近期加强安全防护：纽约时报 AI 信息总览 Anthropic在10月测试未发布模型时发现了椭圆曲线密码的数学弱点。据《纽约时报》12月7日报道，OpenAI于11月基本复现了这一结果。（纽约时报、Anthropic） 完整内容：https://eqn.news/main/21052 AI 生成，仅供参考</description>
+    </item>
+    <item>
+      <title>【方程式新闻】包括贝莱德、Coinbase 和富达在内的比特币安全联盟支持开发者提出的后量子签名方案：X</title>
+      <link>https://eqn.news/main/20961</link>
+      <guid isPermaLink="true">https://eqn.news/main/20961</guid>
+      <pubDate>Mon, 07 Dec 2026 15:11:20 +0000</pubDate>
+      <category>全球市场与要闻</category>
+      <source url="https://eqn.news">方程式新闻 · 加密快讯</source>
+      <description>包括贝莱德、Coinbase 和富达在内的比特币安全联盟支持开发者提出的后量子签名方案：X AI 信息总览 比特币安全联盟于7月23日成立，创始成员包括贝莱德、Coinbase和富达数字资产。九家成员承诺三年内为比特币安全投入1500万美元。（Strategy） 完整内容：https://eqn.news/main/20961 AI 生成，仅供参考</description>
+    </item>
+    <item>
+      <title>【方程式新闻】特斯拉因未能就估值达成一致而终止与SpaceX的合并谈判</title>
+      <link>https://eqn.news/main/20929</link>
+      <guid isPermaLink="true">https://eqn.news/main/20929</guid>
+      <pubDate>Mon, 07 Dec 2026 11:46:43 +0000</pubDate>
+      <category>全球市场与要闻</category>
+      <source url="https://eqn.news">方程式新闻 · 加密快讯</source>
+      <description>特斯拉因未能就估值达成一致而终止与SpaceX的合并谈判 AI 信息总览 特斯拉3月出资20亿美元买入SpaceX普通股，持股不足1%。10月20日，马斯克说，双方应股东要求各派独董评估合并。他因利益冲突回避谈判。（特斯拉、SpaceX） 完整内容：https://eqn.news/main/20929 AI 生成，仅供参考</description>
+    </item>
+    <item>
+      <title>【方程式新闻】Binance保证金与借贷将于2026-12-11下架GLMR、PORTO</title>
+      <link>https://eqn.news/main/20920</link>
+      <guid isPermaLink="true">https://eqn.news/main/20920</guid>
+      <pubDate>Mon, 07 Dec 2026 11:00:05 +0000</pubDate>
+      <category>全球市场与要闻</category>
+      <source url="https://eqn.news">方程式新闻 · 加密快讯</source>
+      <description>Binance保证金与借贷将于2026-12-11下架GLMR、PORTO AI 摘要 • 12-11 10:00 (UTC) GLMR、PORTO 全部交易对将从杠杆及借贷产品下架并停止交易。 • 12-08 10:00 (UTC) 起暂停 GLMR、PORTO 的 Cross Margin 借币及 Isolated Margin 交易对借币。 • 即刻起无法通过手动划转或自动划转将 GLMR、PORTO 转入 Cross、Isola…</description>
+    </item>
+    <item>
+      <title>【方程式新闻】[新增市场] Mind Network(FHE) 新增韩元市场</title>
+      <link>https://eqn.news/main/20887</link>
+      <guid isPermaLink="true">https://eqn.news/main/20887</guid>
+      <pubDate>Mon, 07 Dec 2026 08:28:10 +0000</pubDate>
+      <category>全球市场与要闻</category>
+      <source url="https://eqn.news">方程式新闻 · 加密快讯</source>
+    </item>
+    <item>
+      <title>【方程式新闻】Sapien(SAPIEN)新增交易支持公告（BTC、USDT市场）</title>
+      <link>https://eqn.news/main/20871</link>
+      <guid isPermaLink="true">https://eqn.news/main/20871</guid>
+      <pubDate>Mon, 07 Dec 2026 07:30:04 +0000</pubDate>
+      <category>全球市场与要闻</category>
+      <source url="https://eqn.news">方程式新闻 · 加密快讯</source>
+    </item>
+    <item>
+      <title>【方程式新闻】上线 STRK 韩元市场数字资产</title>
+      <link>https://eqn.news/main/20856</link>
+      <guid isPermaLink="true">https://eqn.news/main/20856</guid>
+      <pubDate>Mon, 07 Dec 2026 07:10:16 +0000</pubDate>
+      <category>全球市场与要闻</category>
+      <source url="https://eqn.news">方程式新闻 · 加密快讯</source>
     </item>
   </channel>
 </rss>

@@ -4,37 +4,34 @@
     <title>004 新闻订阅（连通性测试）</title>
     <link>https://github.com/k-macao/04-kindle</link>
     <atom:link href="https://raw.githubusercontent.com/k-macao/04-kindle/main/site/news-test.xml" rel="self" type="application/rss+xml"/>
-    <description>每天 07:00（北京时间）从 RSSHub 抓取并合并的财经、政治与哲学思想新闻，英文条目附中文译文，本次 3 条。 AI 已按资产影响、证据、新鲜度与自选相关性将 3 条每日精选置顶。</description>
+    <description>每天 07:00（北京时间）从 RSSHub 抓取并合并的财经、政治与哲学思想新闻，英文条目附中文译文，本次 3 条。 本期 AI 线索分析未生成（分析接口调用失败），只保留原文与中文译文。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 07 Dec 2026 04:19:37 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 08:16:54 +0000</lastBuildDate>
     <generator>04-kindle tools/build_feed.py</generator>
     <ttl>60</ttl>
     <item>
-      <title>【精选01·76】LG能源在遭遇网络攻击后全面暂停全球生产</title>
-      <link>https://wallstreetcn.com/articles/3787466</link>
-      <guid isPermaLink="true">https://wallstreetcn.com/articles/3787466</guid>
-      <pubDate>Mon, 07 Dec 2026 01:26:23 +0000</pubDate>
-      <category>中文财经深度</category>
-      <source url="https://wallstreetcn.com">华尔街见闻 · 要闻文章</source>
-      <description>&lt;p&gt;LG能源表示，公司在12月6日凌晨检测到一起网络攻击后，为防止损失进一步扩大，主动将全球范围内的系统下线，并暂停了旗下所有全球工厂的生产。公司表示，已制定出应对…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：WSCN_NEWS报道LG能源在检测到网络攻击后暂停全球所有工厂生产，并称已部署应对方案、准备分阶段复产；&lt;/p&gt;&lt;p&gt;事实：公司主动下线全球系统并暂停生产，复产时间表尚未公布；&lt;/p&gt;&lt;p&gt;推断：短期生产与交付可能受扰，但公司称已有解决方案，实际损失程度不明；&lt;/p&gt;&lt;p&gt;影响：可能波及LG能源自身及下游电池客户、上游材料与设备供应商的短期供货节奏；&lt;/p&gt;&lt;p&gt;验证：需关注公司后续复产公告、工厂安全检查结果及是否披露损失或客户影响。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜LG能源｜公司｜负面｜短期｜置信 65/100：全球工厂停产直接压缩短期产出，影响程度取决于复产时间表&lt;/p&gt;&lt;p&gt;间接｜动力电池行业｜行业｜不确定｜短期｜置信 45/100：若停产延长，电池供给收紧可能影响下游整车排产，但当前复产安排未明&lt;/p&gt;&lt;p&gt;间接｜电池材料与设备供应商｜行业｜负面｜短期｜置信 40/100：工厂停产可能推迟采购与交付节奏，传导取决于停产持续时间&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 60/100｜暂无独立互证；当前仅一个RSS来源转述公司表态，未见其他独立来源（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：精选第 1 名｜总分 76/100｜影响 70 · 紧迫 75 · 新颖 65 · 证据 60 · 新鲜 90 · 自选 100；全球主要电池厂商全面停产属重大运营事件，复产时间未定使紧迫性较高&lt;/p&gt;&lt;p&gt;关注命中：行业：新能源汽车、行业：能源&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>【精选02·73】【市场动态】英伟达董事会调查黄仁勋及一名前高管 涉利益冲突和潜在违法行为</title>
-      <link>https://database.caixin.com/2026-12-07/102512431.html</link>
-      <guid isPermaLink="true">https://database.caixin.com/2026-12-07/102512431.html</guid>
-      <pubDate>Mon, 07 Dec 2026 02:11:18 +0000</pubDate>
-      <category>中文财经深度</category>
-      <source url="https://caixin.com">财新 · 最新</source>
-      <description>&lt;p&gt;英伟达宣布推迟发布完整季度财务报告时披露了上述消息 当地时间2026年12月2日，美国华盛顿哥伦比亚特区，英伟达首席执行官黄仁勋英伟达GTC开发者大会上发言。图…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：标题称英伟达董事会调查黄仁勋及一名前高管，涉利益冲突和潜在违法行为；摘要称该消息在宣布推迟发布完整季度财报时披露。&lt;/p&gt;&lt;p&gt;事实：报道给出调查对象、事由及披露时点，但未说明调查范围、结论及前高管身份。&lt;/p&gt;&lt;p&gt;推断：董事会调查叠加财报推迟，可能引发治理与信息披露层面的市场关注；调查尚处进行中，不能推定存在违法事实。&lt;/p&gt;&lt;p&gt;影响：若属实，可能影响投资者对英伟达治理与财报透明度的评估，并波及AI算力产业链情绪。&lt;/p&gt;&lt;p&gt;验证：需查阅英伟达官方公告、SEC披露文件及后续财报发布时间安排。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜英伟达｜公司｜负面｜短期｜置信 60/100：董事会调查与财报推迟同时披露，可能加大治理与信息披露不确定性&lt;/p&gt;&lt;p&gt;间接｜AI算力产业链｜行业｜不确定｜中期｜置信 40/100：英伟达为算力核心供应商，治理事件可能通过情绪与供应链预期传导，但需视调查进展&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 55/100｜暂无独立互证；仅财新一篇市场动态，未引用公司公告原文，细节有限（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：精选第 2 名｜总分 73/100｜影响 75 · 紧迫 70 · 新颖 65 · 证据 55 · 新鲜 90 · 自选 80；涉及头部公司CEO调查与财报推迟，治理事件敏感度高&lt;/p&gt;&lt;p&gt;关注命中：行业：人工智能&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>【精选03·72】12月7日午间公告一览：欢创科技H股获纳入港股通合资格证券名单</title>
-      <link>https://news.10jqka.com.cn/20261207/c682597535.shtml</link>
-      <guid isPermaLink="true">https://news.10jqka.com.cn/20261207/c682597535.shtml</guid>
-      <pubDate>Mon, 07 Dec 2026 04:02:52 +0000</pubDate>
+      <title>财联社12月8日电，欧盟依据数字竞争规则将重点审查微软和亚马逊的云业务。</title>
+      <link>https://www.cls.cn/detail/2556223</link>
+      <guid isPermaLink="true">https://www.cls.cn/detail/2556223</guid>
+      <pubDate>Tue, 08 Dec 2026 08:05:35 +0000</pubDate>
       <category>中文财经快讯</category>
-      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
-      <description>&lt;p&gt;欢创科技公告，根据港股通的相关安排及调整，公司H股获纳入港股通合资格证券名单，自2026年12月7日起生效。于H股获纳入港股通合资格证券名单后，中国内地合资格投…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：欢创科技公告H股获纳入港股通合资格证券名单，自2026年12月7日起生效。&lt;/p&gt;&lt;p&gt;事实：公司公告称纳入后内地合资格投资者可通过港股通直接买卖H股，预期扩大投资者基础并可能提高交易流动性。&lt;/p&gt;&lt;p&gt;推断：纳入港股通通常有助于提升标的关注度与潜在资金参与度，但实际流动性改善程度取决于交易活跃度与市场环境。&lt;/p&gt;&lt;p&gt;影响：对欢创科技H股而言偏正面，属短期事件性影响。&lt;/p&gt;&lt;p&gt;验证：可核对港股通合资格证券名单调整公告及生效日期。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜欢创科技｜公司｜正面｜短期｜置信 70/100：纳入港股通后内地合资格投资者可直接买卖其H股，潜在扩大投资者基础与交易参与度&lt;/p&gt;&lt;p&gt;证据与共识：官方材料｜强度 75/100｜报道内一致；内容为公司公告转述，含明确生效日期与机制说明（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：精选第 3 名｜总分 72/100｜影响 55 · 紧迫 60 · 新颖 50 · 证据 75 · 新鲜 100 · 自选 100；港股通纳入属明确事件，但影响限于单一标的且为常规调整&lt;/p&gt;&lt;p&gt;关注命中：主题：港股、主题：南向资金&lt;/p&gt;</description>
+      <source url="https://cls.cn">财联社 · 电报</source>
+    </item>
+    <item>
+      <title>市场消息：欧盟委员会称亚马逊云服务(AWS)和Azure是欧盟两大云服务提供商。</title>
+      <link>https://flash.jin10.com/detail/20261208160504995800</link>
+      <guid isPermaLink="true">https://flash.jin10.com/detail/20261208160504995800</guid>
+      <pubDate>Tue, 08 Dec 2026 08:05:04 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://jin10.com">金十数据 · 快讯</source>
+    </item>
+    <item>
+      <title>市场消息：欧盟的决定是在2025年对微软(MSFT.O)和亚马逊(AMZN.O)进行调查后作出的。</title>
+      <link>https://flash.jin10.com/detail/20261208160446482800</link>
+      <guid isPermaLink="true">https://flash.jin10.com/detail/20261208160446482800</guid>
+      <pubDate>Tue, 08 Dec 2026 08:04:46 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://jin10.com">金十数据 · 快讯</source>
     </item>
   </channel>
 </rss>
