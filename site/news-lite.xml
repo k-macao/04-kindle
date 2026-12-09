@@ -4,538 +4,552 @@
     <title>004 每日新闻聚合（精简）</title>
     <link>https://github.com/k-macao/04-kindle</link>
     <atom:link href="https://raw.githubusercontent.com/k-macao/04-kindle/main/site/news-lite.xml" rel="self" type="application/rss+xml"/>
-    <description>每天 07:00（北京时间）从 RSSHub 抓取并合并的财经、政治与哲学思想新闻，英文条目附中文译文，本次 60 条。 本期 AI 线索分析未生成（分析接口调用失败），只保留原文与中文译文。</description>
+    <description>每天 07:00（北京时间）从 RSSHub 抓取并合并的财经、政治与哲学思想新闻，英文条目附中文译文，本次 60 条。 AI 已按资产影响、证据、新鲜度与自选相关性将 10 条每日精选置顶。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 08 Dec 2026 08:16:54 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 07:46:23 +0000</lastBuildDate>
     <generator>04-kindle tools/build_feed.py</generator>
     <ttl>60</ttl>
     <item>
-      <title>财联社12月8日电，欧盟依据数字竞争规则将重点审查微软和亚马逊的云业务。</title>
-      <link>https://www.cls.cn/detail/2556223</link>
-      <guid isPermaLink="true">https://www.cls.cn/detail/2556223</guid>
-      <pubDate>Tue, 08 Dec 2026 08:05:35 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://cls.cn">财联社 · 电报</source>
-    </item>
-    <item>
-      <title>市场消息：欧盟委员会称亚马逊云服务(AWS)和Azure是欧盟两大云服务提供商。</title>
-      <link>https://flash.jin10.com/detail/20261208160504995800</link>
-      <guid isPermaLink="true">https://flash.jin10.com/detail/20261208160504995800</guid>
-      <pubDate>Tue, 08 Dec 2026 08:05:04 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://jin10.com">金十数据 · 快讯</source>
-    </item>
-    <item>
-      <title>市场消息：欧盟的决定是在2025年对微软(MSFT.O)和亚马逊(AMZN.O)进行调查后作出的。</title>
-      <link>https://flash.jin10.com/detail/20261208160446482800</link>
-      <guid isPermaLink="true">https://flash.jin10.com/detail/20261208160446482800</guid>
-      <pubDate>Tue, 08 Dec 2026 08:04:46 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://jin10.com">金十数据 · 快讯</source>
-    </item>
-    <item>
-      <title>市场消息：欧盟称企业有六个月时间确保其平台符合《数字市场法》规定。</title>
-      <link>https://flash.jin10.com/detail/20261208160424844800</link>
-      <guid isPermaLink="true">https://flash.jin10.com/detail/20261208160424844800</guid>
-      <pubDate>Tue, 08 Dec 2026 08:04:24 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://jin10.com">金十数据 · 快讯</source>
-    </item>
-    <item>
-      <title>金十图示：2026年12月08日（周二）上海黄金交易所市场行情</title>
-      <link>https://flash.jin10.com/detail/20261208160417187800</link>
-      <guid isPermaLink="true">https://flash.jin10.com/detail/20261208160417187800</guid>
-      <pubDate>Tue, 08 Dec 2026 08:04:17 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://jin10.com">金十数据 · 快讯</source>
-    </item>
-    <item>
-      <title>习近平将会见波兰总理图斯克</title>
-      <link>https://flash.jin10.com/detail/20261208160416110800</link>
-      <guid isPermaLink="true">https://flash.jin10.com/detail/20261208160416110800</guid>
-      <pubDate>Tue, 08 Dec 2026 08:04:16 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://jin10.com">金十数据 · 快讯</source>
-      <description>金十数据12月8日讯，12月8日下午，国家主席习近平将在北京人民大会堂会见来华进行正式访问的波兰总理图斯克。</description>
-    </item>
-    <item>
-      <title>上海黄金交易所12月8日（周二）交易行情</title>
-      <link>https://flash.jin10.com/detail/20261208160414604800</link>
-      <guid isPermaLink="true">https://flash.jin10.com/detail/20261208160414604800</guid>
-      <pubDate>Tue, 08 Dec 2026 08:04:14 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://jin10.com">金十数据 · 快讯</source>
-      <description>延期补偿费支付方向：Au(T+D)—空付多，Ag(T+D)—多付空； 注：表格数据由12月7日的20:00至次日2:30和12月8日的9:00至15:30的交易时段汇总形成。点击查看&gt;&gt;</description>
-    </item>
-    <item>
-      <title>市场消息：欧盟依据《数字市场法》将微软(MSFT.O)和亚马逊(AMZN.O)的云业务指定为核心平台。</title>
-      <link>https://flash.jin10.com/detail/20261208160413184800</link>
-      <guid isPermaLink="true">https://flash.jin10.com/detail/20261208160413184800</guid>
-      <pubDate>Tue, 08 Dec 2026 08:04:13 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://jin10.com">金十数据 · 快讯</source>
-    </item>
-    <item>
-      <title>财联社12月8日电，穆迪将斯泰兰蒂斯的展望从稳定下调至负面后，该公司在米兰上市的股票下跌1.6%。</title>
-      <link>https://www.cls.cn/detail/2556218</link>
-      <guid isPermaLink="true">https://www.cls.cn/detail/2556218</guid>
-      <pubDate>Tue, 08 Dec 2026 08:04:10 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://cls.cn">财联社 · 电报</source>
-    </item>
-    <item>
-      <title>市场消息：欧盟依据数字竞争规则将重点审查微软(MSFT.O)和亚马逊(AMZN.O)云业务。</title>
-      <link>https://flash.jin10.com/detail/20261208160348223800</link>
-      <guid isPermaLink="true">https://flash.jin10.com/detail/20261208160348223800</guid>
-      <pubDate>Tue, 08 Dec 2026 08:03:48 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://jin10.com">金十数据 · 快讯</source>
-    </item>
-    <item>
-      <title>呈和科技：聚苯醚已进入国内多家覆铜板企业的批量供应体系</title>
-      <link>https://flash.jin10.com/detail/20261208160305884800</link>
-      <guid isPermaLink="true">https://flash.jin10.com/detail/20261208160305884800</guid>
-      <pubDate>Tue, 08 Dec 2026 08:03:05 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://jin10.com">金十数据 · 快讯</source>
-      <description>金十数据12月8日讯，呈和科技在12月8日举行的2026年第三季度业绩说明会上表示，公司的聚苯醚有溶液粘度低、耐热温度高、介电损耗低的特征，目前已进入包括国内头部覆铜板在内的多家覆铜板企业的批量供应体系，可满足M6及以上等级的高频高速覆铜板的应用需求。</description>
-    </item>
-    <item>
-      <title>卡塔尔谴责伊朗袭击其液化天然气运输船</title>
-      <link>https://flash.jin10.com/detail/20261208160301376800</link>
-      <guid isPermaLink="true">https://flash.jin10.com/detail/20261208160301376800</guid>
-      <pubDate>Tue, 08 Dec 2026 08:03:01 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://jin10.com">金十数据 · 快讯</source>
-      <description>金十数据12月8日讯，卡塔尔周二谴责伊朗袭击卡塔尔液化天然气运输船“乌姆萨拉尔号”，称此举威胁全球能源供应稳定。近期，波斯湾海域针对船只的袭击事件有所增加。卡塔尔外交部表示：“对液化天然气油轮的袭击对全球能源供应和海上安全构成严重威胁。外交部强调，此次袭击代表了严重升级，反映出一…</description>
-    </item>
-    <item>
-      <title>VIP交易提醒：议息前金银关注美债拍卖，原油留意EIA月报</title>
-      <link>https://flash.jin10.com/detail/20261208160227284800</link>
-      <guid isPermaLink="true">https://flash.jin10.com/detail/20261208160227284800</guid>
-      <pubDate>Tue, 08 Dec 2026 08:02:27 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://jin10.com">金十数据 · 快讯</source>
-    </item>
-    <item>
-      <title>全球化肥市场规模预计2035年达3570亿美元 2026年至2035年复合年增长率为4.36%</title>
-      <link>https://www.cls.cn/detail/2556216</link>
-      <guid isPermaLink="true">https://www.cls.cn/detail/2556216</guid>
-      <pubDate>Tue, 08 Dec 2026 08:02:25 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://cls.cn">财联社 · 电报</source>
-      <description>【全球化肥市场规模预计2035年达3570亿美元 2026年至2035年复合年增长率为4.36%】财联社12月8日电，Towards Chemicals and Materials发布报告称，全球化肥市场规模预计将从2026年的2431.9亿美元增至2035年的3570.7亿美元…</description>
-    </item>
-    <item>
-      <title>财联社12月8日电，欧洲斯托克600指数开盘上涨0.16%，英国富时100指数上涨0.1%，法国CAC40指数平开，德国</title>
-      <link>https://www.cls.cn/detail/2556214</link>
-      <guid isPermaLink="true">https://www.cls.cn/detail/2556214</guid>
-      <pubDate>Tue, 08 Dec 2026 08:01:58 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://cls.cn">财联社 · 电报</source>
-      <description>财联社12月8日电，欧洲斯托克600指数开盘上涨0.16%，英国富时100指数上涨0.1%，法国CAC40指数平开，德国DAX指数上涨0.4%。</description>
-    </item>
-    <item>
-      <title>消费品国家标准升级方案发布 以标准提振消费</title>
-      <link>https://www.cls.cn/detail/2556213</link>
-      <guid isPermaLink="true">https://www.cls.cn/detail/2556213</guid>
-      <pubDate>Tue, 08 Dec 2026 08:01:21 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://cls.cn">财联社 · 电报</source>
-      <description>【消费品国家标准升级方案发布 以标准提振消费】财联社12月8日电，从市场监管总局发布会获悉，《加快推进消费品国家标准升级工作方案（2026—2028年）》发布。《工作方案》提出，到2028年，制修订重点消费品国家标准400项以上，新修订升级比例超过30%，我国主要消费品标准与国际…</description>
-    </item>
-    <item>
-      <title>民航局局长宋志勇会见澳门机场董事会主席</title>
-      <link>https://www.cls.cn/detail/2556212</link>
-      <guid isPermaLink="true">https://www.cls.cn/detail/2556212</guid>
-      <pubDate>Tue, 08 Dec 2026 08:00:18 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://cls.cn">财联社 · 电报</source>
-      <description>【民航局局长宋志勇会见澳门机场董事会主席】财联社12月8日电，中国民用航空局局长宋志勇12月8日在京会见澳门机场董事会主席崔世昌一行，双方就落实党中央关于推动粤港澳大湾区高质量发展战略部署，加强工作对接、支持澳门机场发展等议题交换意见。</description>
-    </item>
-    <item>
-      <title>SK海力士再度回应：无意出售重庆封装厂股权</title>
-      <link>https://www.cls.cn/detail/2556210</link>
-      <guid isPermaLink="true">https://www.cls.cn/detail/2556210</guid>
-      <pubDate>Tue, 08 Dec 2026 07:57:31 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://cls.cn">财联社 · 电报</source>
-      <description>【SK海力士再度回应：无意出售重庆封装厂股权】财联社12月8日电，SK海力士12月8日公告，再次回应“拟出售重庆封装厂部分股权，交易估值约4万亿韩元”相关报道称，公司正探索各种旨在增强封装业务竞争力的举措，但并无计划出售重庆封装厂股权。SK海力士此前曾于今年8月和9月先后公告称，…</description>
-    </item>
-    <item>
-      <title>特朗普被曝拒接内塔尼亚胡电话</title>
-      <link>https://www.cls.cn/detail/2556207</link>
-      <guid isPermaLink="true">https://www.cls.cn/detail/2556207</guid>
-      <pubDate>Tue, 08 Dec 2026 07:56:13 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://cls.cn">财联社 · 电报</source>
-      <description>【特朗普被曝拒接内塔尼亚胡电话】财联社12月8日电，据以色列方面7日消息，以色列看守总理内塔尼亚胡有意对伊朗发起新的军事行动，上周给美国总统特朗普打电话，遭后者拒绝接听。以色列第12频道电视台以数名美国白宫和国防部官员为消息源进行报道。报道称，得知电话那头是内塔尼亚胡后，特朗普面…</description>
-    </item>
-    <item>
-      <title>澜起科技：预计在2026年第四季度交付的互连类芯片在手订单金额为人民币25~27.9亿元</title>
-      <link>https://www.cls.cn/detail/2556206</link>
-      <guid isPermaLink="true">https://www.cls.cn/detail/2556206</guid>
-      <pubDate>Tue, 08 Dec 2026 07:55:45 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://cls.cn">财联社 · 电报</source>
-      <description>【澜起科技：预计在2026年第四季度交付的互连类芯片在手订单金额为人民币25~27.9亿元】财联社12月8日电，澜起科技(688008.SH)发布投资者关系活动记录表公告，公司旗下的DDR5第五子代RCD芯片、第二子代MRCD/MDD芯片、PCIe6.x/CXL 3.x Reti…</description>
-    </item>
-    <item>
-      <title>财联社12月8日电，商务部办公厅等8单位发布关于推进企业出海服务“高效办成一件事”的通知。</title>
-      <link>https://www.cls.cn/detail/2556205</link>
-      <guid isPermaLink="true">https://www.cls.cn/detail/2556205</guid>
-      <pubDate>Tue, 08 Dec 2026 07:55:36 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://cls.cn">财联社 · 电报</source>
-    </item>
-    <item>
-      <title>财联社12月8日电，伊朗海军称，在伊朗的目标和要求得到满足之前，霍尔木兹海峡绝不会重新开放；任何不遵守规定要求的船只都将</title>
-      <link>https://www.cls.cn/detail/2556196</link>
-      <guid isPermaLink="true">https://www.cls.cn/detail/2556196</guid>
-      <pubDate>Tue, 08 Dec 2026 07:53:29 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://cls.cn">财联社 · 电报</source>
-      <description>财联社12月8日电，伊朗海军称，在伊朗的目标和要求得到满足之前，霍尔木兹海峡绝不会重新开放；任何不遵守规定要求的船只都将触雷起火。</description>
-    </item>
-    <item>
-      <title>财联社12月8日电，德商银行表示，瑞士央行已大幅缩减干预，12月10日议息会议有望提供更多政策线索，该行预计欧元兑瑞郎年</title>
-      <link>https://www.cls.cn/detail/2556195</link>
-      <guid isPermaLink="true">https://www.cls.cn/detail/2556195</guid>
-      <pubDate>Tue, 08 Dec 2026 07:53:10 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://cls.cn">财联社 · 电报</source>
-      <description>财联社12月8日电，德商银行表示，瑞士央行已大幅缩减干预，12月10日议息会议有望提供更多政策线索，该行预计欧元兑瑞郎年底目标0.93。</description>
-    </item>
-    <item>
-      <title>南向资金净买入超90亿港元</title>
-      <link>https://news.10jqka.com.cn/20261208/c682651462.shtml</link>
-      <guid isPermaLink="true">https://news.10jqka.com.cn/20261208/c682651462.shtml</guid>
-      <pubDate>Tue, 08 Dec 2026 07:44:04 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
-      <description>据同花顺iFinD数据，截至目前，南向资金净买入超90亿港元，其中港股通（沪）买入超66.22亿港元，港股通（深）买入超23.89亿港元。</description>
-    </item>
-    <item>
-      <title>南向资金净买入额达90亿港元</title>
-      <link>https://www.yicai.com/news/103473066.html</link>
-      <guid isPermaLink="true">https://www.yicai.com/news/103473066.html</guid>
-      <pubDate>Tue, 08 Dec 2026 07:43:46 +0000</pubDate>
-      <category>中文财经深度</category>
-      <source url="https://yicai.com">第一财经 · 最新</source>
-      <description>截至发稿，南向资金净买入额达90亿港元。</description>
-    </item>
-    <item>
-      <title>津药药业：子公司左卡尼汀注射液获药品注册证书</title>
-      <link>https://news.10jqka.com.cn/20261208/c682651423.shtml</link>
-      <guid isPermaLink="true">https://news.10jqka.com.cn/20261208/c682651423.shtml</guid>
-      <pubDate>Tue, 08 Dec 2026 07:43:11 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
-      <description>津药药业公告，公司子公司湖北津药药业股份有限公司近日收到国家药品监督管理局核准签发的左卡尼汀注射液《药品注册证书》，药品批准文号为国药准字H20266753，规格为5ml：1g，注册分类为化学药品4类，获批后视同通过仿制药质量和疗效一致性评价。2025年3月湖北津药提交该药品境内…</description>
-    </item>
-    <item>
-      <title>11月经济：年内有何期待？</title>
-      <link>https://www.gelonghui.com/p/7692610</link>
-      <guid isPermaLink="true">https://www.gelonghui.com/p/7692610</guid>
-      <pubDate>Tue, 08 Dec 2026 07:41:36 +0000</pubDate>
-      <category>中文财经深度</category>
-      <source url="https://gelonghui.com">格隆汇 · 推荐</source>
-      <description>AI出口高位或支撑国内AI产业链生产 摘要 全年经济收官在即，如何看待内外需的新变化？哪些领域的修复更具确定性？本文分析，供参考。 一问：AI景气是否延续？AI领域内部虽出现分化，但总体保持高景气。 近期全球AI需求结构分化，部分领域已有回落，但总体保持高位。 9月，AI相关商品…</description>
-    </item>
-    <item>
-      <title>腾讯云将调整VPC边界防火墙扩展带宽计费方式</title>
-      <link>https://www.yicai.com/news/103473060.html</link>
-      <guid isPermaLink="true">https://www.yicai.com/news/103473060.html</guid>
-      <pubDate>Tue, 08 Dec 2026 07:41:06 +0000</pubDate>
-      <category>中文财经深度</category>
-      <source url="https://yicai.com">第一财经 · 最新</source>
-      <description>腾讯云公告，自2026年12月31日起，腾讯云防火墙将调整VPC边界防火墙预付费扩展带宽的计费方式，更新为带宽阶梯计费，购买带宽越大，单价越低。此次调整不影响存量用户，新购用户自调整之日起按新计费标准执行。</description>
-    </item>
-    <item>
-      <title>甘肃甘南州迭部县发生3.2级地震，震源深度15千米</title>
-      <link>https://www.yicai.com/news/103473056.html</link>
-      <guid isPermaLink="true">https://www.yicai.com/news/103473056.html</guid>
-      <pubDate>Tue, 08 Dec 2026 07:38:44 +0000</pubDate>
-      <category>中文财经深度</category>
-      <source url="https://yicai.com">第一财经 · 最新</source>
-      <description>中国地震台网正式测定：12月08日15时30分在甘肃甘南州迭部县（北纬34.11度，东经103.28度）发生3.2级地震，震源深度15千米。</description>
-    </item>
-    <item>
-      <title>神农集团：11月商品猪销售收入2.43亿元，同比下降39.85%</title>
-      <link>https://www.yicai.com/news/103473051.html</link>
-      <guid isPermaLink="true">https://www.yicai.com/news/103473051.html</guid>
-      <pubDate>Tue, 08 Dec 2026 07:36:45 +0000</pubDate>
-      <category>中文财经深度</category>
-      <source url="https://yicai.com">第一财经 · 最新</source>
-      <description>神农集团公告，2026年11月份，公司销售商品猪17.45万头，同比变动-36.91%（其中：向集团内部屠宰企业销售商品猪6.41万头）。商品猪销售收入2.43亿元，同比变动-39.85%。商品猪销售均价9.56元/公斤，环比变动-2.75%。</description>
-    </item>
-    <item>
-      <title>桃李面包：拟向5家全资子公司合计增资4亿元</title>
-      <link>https://news.10jqka.com.cn/20261208/c682651169.shtml</link>
-      <guid isPermaLink="true">https://news.10jqka.com.cn/20261208/c682651169.shtml</guid>
-      <pubDate>Tue, 08 Dec 2026 07:35:38 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
-      <description>桃李面包公告，公司第七届董事会第十二次会议审议通过《关于向全资子公司增资的议案》，拟以自有资金向全资子公司河南桃李、上海桃李、浙江桃李、泉州桃李、江苏桃李分别增资4000万元、1.9亿元、1亿元、6000万元、1000万元，合计增资4亿元。增资完成后，上述子公司注册资本分别变为2…</description>
-    </item>
-    <item>
-      <title>A股收评：沪指涨1.08%！大飞机、人形机器人概念爆发，黄金股强势</title>
-      <link>https://www.gelonghui.com/p/7692490</link>
-      <guid isPermaLink="true">https://www.gelonghui.com/p/7692490</guid>
-      <pubDate>Tue, 08 Dec 2026 07:35:21 +0000</pubDate>
-      <category>中文财经深度</category>
-      <source url="https://gelonghui.com">格隆汇 · 推荐</source>
-      <description>全市场成交额15686亿元 12月8日，A股主要指数集体上涨。 沪指收涨1.08%报3639.59点，深证成指涨1.59%，创业板指涨1.51%，北证50涨3.75%，科创50指数涨2.84%。 全市场成交额15686亿元，较上日缩量165亿元，全市场超5200只个股上涨。 盘面…</description>
-    </item>
-    <item>
-      <title>外交部：中德外长高度评价中德关系对中欧关系的“稳定锚”作用</title>
-      <link>https://news.10jqka.com.cn/20261208/c682651106.shtml</link>
-      <guid isPermaLink="true">https://news.10jqka.com.cn/20261208/c682651106.shtml</guid>
-      <pubDate>Tue, 08 Dec 2026 07:34:34 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
-      <description>中德外交与安全战略对话是中德进行战略沟通、夯实政治互信、深化双边关系的重要机制，迄今已经举行了九轮，体现了中德全方位战略伙伴关系的应有水平。作为世界第二、第三大经济体，中德加强对话、深化合作、扩大共识，做彼此可信赖、可预测的伙伴，符合双方共同利益，也符合国际社会的普遍期待。毛宁表…</description>
-    </item>
-    <item>
-      <title>福元医药：屈螺酮炔雌醇片（Ⅱ）获药品注册证书</title>
-      <link>https://news.10jqka.com.cn/20261208/c682651068.shtml</link>
-      <guid isPermaLink="true">https://news.10jqka.com.cn/20261208/c682651068.shtml</guid>
-      <pubDate>Tue, 08 Dec 2026 07:33:41 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
-      <description>福元医药公告，全资子公司浙江爱生药业有限公司近日收到国家药监局颁发的屈螺酮炔雌醇片（Ⅱ）《药品注册证书》，批准该药品生产，视同通过一致性评价。该药品规格为炔雌醇0.020mg和屈螺酮3.000mg，用于女性口服避孕及中度寻常痤疮。截至公告日，浙江爱生针对该药品累计研发投入为596…</description>
-    </item>
-    <item>
-      <title>神农集团：2026年11月商品猪销售收入同比下降39.85%</title>
-      <link>https://news.10jqka.com.cn/20261208/c682651066.shtml</link>
-      <guid isPermaLink="true">https://news.10jqka.com.cn/20261208/c682651066.shtml</guid>
-      <pubDate>Tue, 08 Dec 2026 07:33:37 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
-      <description>神农集团公告，2026年11月公司销售商品猪17.45万头，同比变动-36.91%（其中向集团内部屠宰企业销售商品猪6.41万头）；商品猪销售收入2.43亿元，同比变动-39.85%；商品猪销售均价9.56元/公斤，环比变动-2.75%。2026年1-11月商品猪累计销量320.…</description>
-    </item>
-    <item>
-      <title>马斯克：我有万亿身家，但真没那么多现金</title>
-      <link>https://wallstreetcn.com/charts/41960317</link>
-      <guid isPermaLink="true">https://wallstreetcn.com/charts/41960317</guid>
-      <pubDate>Tue, 08 Dec 2026 07:31:19 +0000</pubDate>
+      <title>【精选01·72】今夜美联储加息已成定局，1月加息“五五开”：周四的CPI将无比关键！</title>
+      <link>https://wallstreetcn.com/articles/3787677</link>
+      <guid isPermaLink="true">https://wallstreetcn.com/articles/3787677</guid>
+      <pubDate>Wed, 09 Dec 2026 06:35:19 +0000</pubDate>
       <category>中文财经深度</category>
       <source url="https://wallstreetcn.com">华尔街见闻 · 要闻文章</source>
-      <description>马斯克的财富几乎全是特斯拉和SpaceX等公司的股票，不是现金；马斯克没卖多少股份，公司做越多有用的事，马斯克的财富就随之增长。</description>
+      <description>&lt;p&gt;美联储将于北京时间周四凌晨2点公布利率决议，加息25个基点至4.00%-4.25%几乎没有悬念。路透调查的93位经济学家全部预期加息25个基点，货币市场对加息50个基点的定价仅约5%。 真正的不确定性在于2027年的点阵图、投票分歧，以及1月27日会议是否再度加息——目前市场定价…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：WSCN报道美联储本周加息25个基点几成定局，1月是否再加息接近五五开，周四CPI关键。&lt;/p&gt;&lt;p&gt;事实：报道称路透调查93位经济学家均预期加息25个基点至4.00%-4.25%，市场对加息50个基点定价约5%；1月会议定价约17个基点；11月CPI在决议后公布。&lt;/p&gt;&lt;p&gt;推断：决议本身已被充分定价，市场焦点转向点阵图、投票分歧与CPI，通胀数据或主导短期利率预期。&lt;/p&gt;&lt;p&gt;影响：若CPI超预期，1月加息概率上升，美元与利率敏感资产波动加大。&lt;/p&gt;&lt;p&gt;验证：需核对美联储决议、点阵图及劳工统计局CPI实际数据。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜美联储｜机构｜中性｜短期｜置信 70/100：决议与点阵图直接影响利率路径预期&lt;/p&gt;&lt;p&gt;间接｜美元｜资产｜双向｜短期｜置信 55/100：CPI与1月加息定价变化可能引发美元波动&lt;/p&gt;&lt;p&gt;间接｜美国国债｜资产｜双向｜短期｜置信 55/100：点阵图与CPI影响短端利率预期&lt;/p&gt;&lt;p&gt;证据与共识：报道引述多方｜强度 65/100｜报道内一致；引用路透调查与市场定价，但均为二手转述（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：精选第 1 名｜总分 72/100｜影响 75 · 紧迫 80 · 新颖 40 · 证据 65 · 新鲜 90 · 自选 65；决议临近且CPI紧随，短期市场敏感度高但事件本身已被充分预期&lt;/p&gt;&lt;p&gt;关注命中：主题：美联储与美元利率&lt;/p&gt;</description>
     </item>
     <item>
-      <title>140万亿之后？政治局会议9点学习体会</title>
-      <link>https://wallstreetcn.com/articles/3787582</link>
-      <guid isPermaLink="true">https://wallstreetcn.com/articles/3787582</guid>
-      <pubDate>Tue, 08 Dec 2026 07:30:00 +0000</pubDate>
+      <title>【精选02·72】真正决定黄仁勋去留的，可能是普华永道</title>
+      <link>https://wallstreetcn.com/articles/3787676</link>
+      <guid isPermaLink="true">https://wallstreetcn.com/articles/3787676</guid>
+      <pubDate>Wed, 09 Dec 2026 06:18:26 +0000</pubDate>
       <category>中文财经深度</category>
       <source url="https://wallstreetcn.com">华尔街见闻 · 要闻文章</source>
-      <description>会议： 中共中央政治局12月7日召开会议，分析研究2027年经济工作。 解读： 1.稳字当头、统筹兼顾 一个基本判断是，2027年不宜作为常规年度理解。明年是“十五五”规划集中落实之年，也是党的二十一大召开之年。做好明年经济工作，要从党和国家事业的全局出发进行把握。①转入“风险厌…</description>
+      <description>&lt;p&gt;英伟达推迟季报，内部控制曝出重大缺陷，审计机构普华永道将成为决定黄仁勋能否留任的关键一方。黄仁勋的公信力已严重受损，普华永道必须在相信其陈述与放弃这位客户之间做出选择。 据《华尔街日报》报道， 英伟达上周五申请将季报提交期限延长五天，称无法按时完成相关工作，新的截止日为本周三。…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：WSCN_NEWS 深度稿称英伟达推迟季报、内部控制曝重大缺陷，普华永道成关键一方，并引述《华尔街日报》报道；&lt;/p&gt;&lt;p&gt;事实：报道称公司申请将季报期限延长五天、警告财务报告流程严重失灵但称历史数据可靠，自10月初市值蒸发2.6万亿美元；&lt;/p&gt;&lt;p&gt;推断：审计机构态度与内控整改将影响管理层公信力与信息披露可信度，但报道中关于黄仁勋去留的表述属分析性判断；&lt;/p&gt;&lt;p&gt;影响：若内控问题坐实，可能引发审计意见、监管与投资者信心层面的连锁反应；&lt;/p&gt;&lt;p&gt;验证：需查证英伟达正式申报文件、审计机构声明及监管披露。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜英伟达｜公司｜负面｜短期｜置信 60/100：季报延迟与内控缺陷披露直接影响信息披露可信度与市场信心&lt;/p&gt;&lt;p&gt;直接｜普华永道｜机构｜不确定｜中期｜置信 45/100：审计机构需在客户陈述与执业风险间取舍，结果取决于核查结论&lt;/p&gt;&lt;p&gt;间接｜半导体行业｜行业｜不确定｜中期｜置信 30/100：龙头公司治理事件可能波及行业估值情绪，传导条件未明&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 45/100｜暂无独立互证；单一媒体深度稿引述《华尔街日报》，未提供申报文件原文（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：精选第 2 名｜总分 72/100｜影响 75 · 紧迫 70 · 新颖 65 · 证据 45 · 新鲜 90 · 自选 80；涉及龙头公司内控与审计争议，影响面大但需官方材料核实&lt;/p&gt;&lt;p&gt;关注命中：行业：半导体&lt;/p&gt;</description>
     </item>
     <item>
-      <title>东北证券廖博：房地产销售端有望边际改善 K型分化下龙头房企预计持续修复</title>
-      <link>https://www.yicai.com/video/103473034.html</link>
-      <guid isPermaLink="true">https://www.yicai.com/video/103473034.html</guid>
-      <pubDate>Tue, 08 Dec 2026 07:28:28 +0000</pubDate>
+      <title>【精选03·72】美国防法案拟加码限制中国获取AI晶片</title>
+      <link>https://www.zaobao.com.sg/news/world/story20261209-10126452</link>
+      <guid isPermaLink="true">https://www.zaobao.com.sg/news/world/story20261209-10126452</guid>
+      <pubDate>Wed, 09 Dec 2026 05:42:26 +0000</pubDate>
+      <category>政治与政策</category>
+      <source url="https://zaobao.com">联合早报 · 国际</source>
+      <description>&lt;p&gt;美国众议院准备审议新一年度国防授权法案，内容包括进一步限制中国获取先进人工智能晶片，并把针对中国车辆的限制写入法律，显示华盛顿正扩大对华科技与供应链管制。 路透社报道，众议院军事委员会主席、共和党议员罗杰斯（Mike Rogers）星期二（12月8日）公布超过4000页的2027…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：ZAOBAO_WORLD 引路透社报道，美国众议院将审议2027财年国防授权法案，含进一步限制中国获取先进AI晶片、将针对中国车辆限制入法，并纳入《晶片安全法》要求先进晶片加入安全追踪机制；众议院最快本周表决，参议院是否接受众议院版本不确定。&lt;/p&gt;&lt;p&gt;事实：法案文本已公布、尚待表决，参议院态度未定。&lt;/p&gt;&lt;p&gt;推断：属立法进程中的提案，最终约束力取决于两院协商与签署，不能视为已生效管制。&lt;/p&gt;&lt;p&gt;影响：若通过，将加大中国获取先进AI晶片与车辆进入美国市场的合规成本，波及半导体与汽车供应链。&lt;/p&gt;&lt;p&gt;验证：跟踪众议院表决结果、参议院版本及最终签署情况。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜美国众议院｜机构｜中性｜短期｜置信 70/100：法案进入表决程序，结果决定后续走向&lt;/p&gt;&lt;p&gt;直接｜半导体/AI晶片行业｜行业｜负面｜中期｜置信 55/100：若限制条款生效，对华先进晶片出口与追踪合规要求将收紧&lt;/p&gt;&lt;p&gt;间接｜汽车行业｜行业｜负面｜中期｜置信 45/100：针对中国车辆的限制拟写入法律，影响相关供应链与市场准入&lt;/p&gt;&lt;p&gt;证据与共识：报道引述多方｜强度 60/100｜报道内一致；单一 RSS 转述路透社报道，含法案文本与程序性信息，但未提供独立第二来源（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：精选第 3 名｜总分 72/100｜影响 70 · 紧迫 55 · 新颖 50 · 证据 60 · 新鲜 90 · 自选 100；涉及对华科技与供应链管制的立法进展，影响面广但尚待表决&lt;/p&gt;&lt;p&gt;关注命中：行业：人工智能、行业：半导体&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>【精选04·72】美联储加息预期升温 美元逼近21个月高位</title>
+      <link>https://www.zaobao.com.sg/news/world/story20261209-10125907</link>
+      <guid isPermaLink="true">https://www.zaobao.com.sg/news/world/story20261209-10125907</guid>
+      <pubDate>Wed, 09 Dec 2026 00:44:10 +0000</pubDate>
+      <category>政治与政策</category>
+      <source url="https://zaobao.com">联合早报 · 国际</source>
+      <description>&lt;p&gt;美元星期二徘徊在21个月高位附近，投资者正等待美国联邦储备局公布最新利率决定。市场几乎一致预期，美联储将在星期三结束议息会议后宣布加息25个基点。 路透社报道，近期，美国股市下跌，部分投资者转向美元避险。同时，美联储对加息的态度更明确，美国经济依然有韧性，人工智能（AI）投资热潮…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：早报世界栏目援引路透社报道，称美元徘徊在21个月高位附近，市场几乎一致预期美联储将加息25个基点。&lt;/p&gt;&lt;p&gt;事实：美元指数周二小幅上涨0.04%报104.69，接近上周五105.31的高位；市场预期美联储周三宣布加息25个基点；美股下跌部分资金转向美元避险。&lt;/p&gt;&lt;p&gt;推断：若加息落地且措辞偏鹰，美元短期或维持强势，非美货币与新兴市场资金面承压。&lt;/p&gt;&lt;p&gt;影响：外汇、债券及新兴市场资产可能受美元走强传导。&lt;/p&gt;&lt;p&gt;验证：需以美联储议息会议官方声明及后续美元指数走势核实。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜美元｜资产｜正面｜短期｜置信 65/100：市场预期加息与避险资金流入支撑美元，条件为加息落地且措辞偏鹰&lt;/p&gt;&lt;p&gt;直接｜美联储｜机构｜中性｜短期｜置信 60/100：议息决定是核心变量，方向取决于实际加息与点阵图信号&lt;/p&gt;&lt;p&gt;间接｜新兴市场资产｜资产｜负面｜短期｜置信 45/100：美元走强通常加大新兴市场资本外流与汇率压力，属条件性传导&lt;/p&gt;&lt;p&gt;证据与共识：报道引述多方｜强度 60/100｜报道内一致；早报转述路透社报道及市场一致预期，但为单一RSS条目转述（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：精选第 4 名｜总分 72/100｜影响 70 · 紧迫 75 · 新颖 35 · 证据 60 · 新鲜 80 · 自选 100；临近美联储议息决议，市场敏感度高但预期已较充分&lt;/p&gt;&lt;p&gt;关注命中：行业：人工智能、主题：美联储与美元利率&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>【精选05·72】早报（12.09）| 中东“火药桶”再燃！美财长警告：未来100天是对伊制裁的“清算时刻”；Anthropic限制Claude使用规则；白宫将举行网络安全圆桌会议</title>
+      <link>https://www.gelonghui.com/p/7695684</link>
+      <guid isPermaLink="true">https://www.gelonghui.com/p/7695684</guid>
+      <pubDate>Wed, 09 Dec 2026 00:09:25 +0000</pubDate>
       <category>中文财经深度</category>
-      <source url="https://yicai.com">第一财经 · 最新</source>
+      <source url="https://gelonghui.com">格隆汇 · 日热文</source>
+      <description>&lt;p&gt;美联储12月议息会议正式开始；谷歌发布Nano Banana 3 中东冲突不断。 当地时间12月8日晚，伊朗伊斯兰革命卫队海军表示，在过去几个小时内，两艘油轮在霍尔木兹海峡以东海域触雷并发生爆炸和起火。与此同时，阿富汗国防部称，阿军方于8日晚间对巴基斯坦俾路支省努什基地区发动报复…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：格隆汇早报汇总多条消息，包括霍尔木兹海峡以东两艘油轮触雷爆炸、阿富汗对巴基斯坦俾路支省空袭、卡塔尔LNG船在海湾遭袭、美财长称未来100天是对伊制裁的清算时刻，以及Anthropic限制Claude使用规则、白宫将举行网络安全圆桌会议、谷歌发布Nano Banana 3。&lt;/p&gt;&lt;p&gt;事实：上述事件均以早报转述形式呈现，未提供具体信源与细节。&lt;/p&gt;&lt;p&gt;推断：若海湾航运受袭属实，能源运输与油价风险溢价可能上升；但多条消息未经独立核实，存在夸大或误传可能。&lt;/p&gt;&lt;p&gt;影响：原油、航运、能源及地缘风险资产可能受扰动。&lt;/p&gt;&lt;p&gt;验证：需以相关国家官方声明、航运机构与主流通讯社独立报道核实。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;间接｜原油｜资产｜不确定｜短期｜置信 40/100：海湾航运受袭若属实可能推升风险溢价，但事件尚未独立证实&lt;/p&gt;&lt;p&gt;间接｜航运业｜行业｜负面｜短期｜置信 40/100：霍尔木兹海峡周边安全事件可能抬升航运保险与绕行成本&lt;/p&gt;&lt;p&gt;直接｜Anthropic｜公司｜中性｜不明｜置信 30/100：限制Claude使用规则的具体内容未披露，影响方向不明&lt;/p&gt;&lt;p&gt;证据与共识：传闻/未证实｜强度 30/100｜暂无独立互证；早报汇总多条消息，均无原始信源与独立互证，细节缺失（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：精选第 5 名｜总分 72/100｜影响 75 · 紧迫 80 · 新颖 60 · 证据 30 · 新鲜 80 · 自选 100；涉及海湾航运与地缘冲突，潜在影响大但信息可靠性低&lt;/p&gt;&lt;p&gt;关注命中：行业：能源、主题：美联储与美元利率&lt;/p&gt;</description>
     </item>
     <item>
-      <title>我国部署开展服务业发展促就业行动</title>
-      <link>https://news.10jqka.com.cn/20261208/c682650925.shtml</link>
-      <guid isPermaLink="true">https://news.10jqka.com.cn/20261208/c682650925.shtml</guid>
-      <pubDate>Tue, 08 Dec 2026 07:27:41 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
-      <description>记者12月8日获悉，人力资源社会保障部等16部门近日印发通知，部署开展服务业发展促就业行动。聚焦科技服务、现代流通、软件和信息服务、金融服务、绿色低碳服务、商务服务6大领域，通知提出，培育更多生产性服务业高质量就业岗位。（新华社）</description>
+      <title>【精选06·72】胡塞再袭沙特首都 利雅得市中心传巨大爆炸</title>
+      <link>https://www.zaobao.com.sg/news/world/story20261209-10125996</link>
+      <guid isPermaLink="true">https://www.zaobao.com.sg/news/world/story20261209-10125996</guid>
+      <pubDate>Tue, 08 Dec 2026 23:56:50 +0000</pubDate>
+      <category>政治与政策</category>
+      <source url="https://zaobao.com">联合早报 · 国际</source>
+      <description>&lt;p&gt;也门胡塞武装扬言袭击沙特阿拉伯首都利雅得地标王国中心后，一枚导弹星期三（12月9日）击中利雅得市中心，现场传出巨大爆炸声并升起浓烟。 路透社记者目击一枚导弹飞向市中心，随后听到爆炸声。利雅得市中心奥拉亚地区出现警车和救护车，王国中心附近部分道路被封锁。 沙特当局在爆炸发生前不久发…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：也门胡塞武装宣称袭击沙特利雅得地标后，利雅得市中心发生导弹击中与爆炸；&lt;/p&gt;&lt;p&gt;事实：路透社记者目击导弹飞向市中心并听到爆炸声，沙特当局发布警报后称危险解除，伤亡与建筑损毁尚无法确定；&lt;/p&gt;&lt;p&gt;推断：胡塞武装对沙特首都的袭击能力或意愿上升，地区安全风险短期抬升；&lt;/p&gt;&lt;p&gt;影响：可能影响沙特境内安全预期、能源设施风险溢价及地区航运情绪，但报道未提及石油设施受损；&lt;/p&gt;&lt;p&gt;验证：需关注沙特官方后续通报、胡塞方面声明及第三方对损毁情况的独立核实。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜沙特阿拉伯｜国家/地区｜负面｜短期｜置信 65/100：首都中心区域遭导弹袭击并发生爆炸，安全风险直接上升&lt;/p&gt;&lt;p&gt;直接｜也门胡塞武装｜机构｜负面｜短期｜置信 60/100：报道称其扬言袭击并发生实际爆炸，冲突升级路径明确&lt;/p&gt;&lt;p&gt;间接｜能源市场｜资产｜不确定｜短期｜置信 35/100：报道未提及石油设施受损，风险传导取决于后续是否波及能源基础设施&lt;/p&gt;&lt;p&gt;证据与共识：报道引述多方｜强度 60/100｜报道内一致；路透社记者目击与沙特当局警报、民防声明相互印证，但伤亡损毁未确认（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：精选第 6 名｜总分 72/100｜影响 70 · 紧迫 80 · 新颖 60 · 证据 60 · 新鲜 80 · 自选 80；首都遭袭属高紧迫安全事件，但具体损毁与伤亡仍待核实&lt;/p&gt;&lt;p&gt;关注命中：行业：能源&lt;/p&gt;</description>
     </item>
     <item>
-      <title>光华股份：电子封装材料用聚酯树脂仅有小批量试产 尚未形成营业收入</title>
-      <link>https://news.10jqka.com.cn/20261208/c682650913.shtml</link>
-      <guid isPermaLink="true">https://news.10jqka.com.cn/20261208/c682650913.shtml</guid>
-      <pubDate>Tue, 08 Dec 2026 07:27:09 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
-      <description>光华股份12月8日在互动平台表示，公司研发的电子封装材料用聚酯树脂，属于特殊用途聚酯树脂，目前仅有小批量试产，尚未形成营业收入。公司专业从事粉末涂料用聚酯树脂产品研发、生产及销售，聚酯树脂是生产粉末涂料的主要原材料，粉末涂料已广泛应用在建材、一般工业、家电、家具、汽车、3C产品等…</description>
-    </item>
-    <item>
-      <title>外交部：就全面彻底销毁核武器的最终目标而言，中方立场与《禁止核武器条约》一致</title>
-      <link>https://news.10jqka.com.cn/20261208/c682650906.shtml</link>
-      <guid isPermaLink="true">https://news.10jqka.com.cn/20261208/c682650906.shtml</guid>
-      <pubDate>Tue, 08 Dec 2026 07:26:57 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
-      <description>12月8日，外交部发言人毛宁主持例行记者会。有记者提问，据报道，11月30日到12月4日，《禁止核武器条约》首次审议大会在纽约联合国总部召开，并通过了政治宣言。强调在全球动荡不安的背景下，应加强条约实施，以应对日益上升的核风险与严重核威胁，请问中方对此有何评论？毛宁表示，从拥有核…</description>
-    </item>
-    <item>
-      <title>赛力斯超级增程入选“十佳高价值专利” 以跨代际体验引领行业</title>
-      <link>https://www.yicai.com/news/103473031.html</link>
-      <guid isPermaLink="true">https://www.yicai.com/news/103473031.html</guid>
-      <pubDate>Tue, 08 Dec 2026 07:26:40 +0000</pubDate>
-      <category>中文财经深度</category>
-      <source url="https://yicai.com">第一财经 · 最新</source>
-      <description>11月26日，第八届粤港澳大湾区知识产权交易博览会现场，2026年汽车行业高价值专利大赛暨年度十佳专利遴选活动结果揭晓。赛力斯申报的“车辆增程器的控制方法、装置、车辆控制器和存储介质”入选“十佳高价值专利”。 与赛力斯同列这份名单的，还有长城、长安、东风、吉利等10家重量级车企。…</description>
-    </item>
-    <item>
-      <title>第九轮中德外交与安全战略对话举行 外交部介绍有关情况</title>
-      <link>https://www.yicai.com/news/103473028.html</link>
-      <guid isPermaLink="true">https://www.yicai.com/news/103473028.html</guid>
-      <pubDate>Tue, 08 Dec 2026 07:25:25 +0000</pubDate>
-      <category>中文财经深度</category>
-      <source url="https://yicai.com">第一财经 · 最新</source>
-      <description>据央视新闻，12月8日，外交部发言人毛宁主持例行记者会。有记者就第九轮中德外交与安全战略对话提问。 毛宁表示，中德外交与安全战略对话是中德进行战略沟通、夯实政治互信、深化双边关系的重要机制，迄今已经举行了九轮，体现了中德全方位战略伙伴关系的应有水平。作为世界第二、第三大经济体，中…</description>
-    </item>
-    <item>
-      <title>外交部：中方愿为建立无核武器世界作出不懈努力</title>
-      <link>https://www.yicai.com/news/103473020.html</link>
-      <guid isPermaLink="true">https://www.yicai.com/news/103473020.html</guid>
-      <pubDate>Tue, 08 Dec 2026 07:23:55 +0000</pubDate>
-      <category>中文财经深度</category>
-      <source url="https://yicai.com">第一财经 · 最新</source>
-      <description>据央视新闻，12月8日，外交部发言人毛宁主持例行记者会。有记者问：《禁止核武器条约》首次审议大会在纽约联合国总部举行，并通过了政治宣言，强调在全球动荡不安的背景下应加强《条约》实施，以应对日益上升的核风险与严重核威胁。请问中方对此有何评论？ 毛宁表示，中方注意到本届大会发出了防止…</description>
-    </item>
-    <item>
-      <title>中方是否支持各国协作讨论暂停AI开发的有关机制？外交部回应</title>
-      <link>https://wallstreetcn.com/articles/3787585</link>
-      <guid isPermaLink="true">https://wallstreetcn.com/articles/3787585</guid>
-      <pubDate>Tue, 08 Dec 2026 07:23:23 +0000</pubDate>
-      <category>中文财经深度</category>
-      <source url="https://wallstreetcn.com">华尔街见闻 · 要闻文章</source>
-      <description>12月8日，外交部发言人毛宁主持例行记者会。彭博社记者提问，美国人工智能企业Anthropic的CEO达里奥·阿莫迪表示，他不支持美国人工智能行业单方面暂停AI开发；但如果能够建立一项真正覆盖全球、可以核查执行情况且中国参与其中的暂停机制，各方就应该采取行动。请问中方是否同意采取…</description>
-    </item>
-    <item>
-      <title>外交部：人工智能技术发展要坚持向上向善、造福人类</title>
-      <link>https://news.10jqka.com.cn/20261208/c682650693.shtml</link>
-      <guid isPermaLink="true">https://news.10jqka.com.cn/20261208/c682650693.shtml</guid>
-      <pubDate>Tue, 08 Dec 2026 07:22:28 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
-      <description>12月8日，外交部发言人毛宁主持例行记者会。 彭博社记者提问，美国人工智能企业Anthropic的CEO达里奥·阿莫迪表示，他不支持美国人工智能行业单方面暂停AI开发；但如果能够建立一项真正覆盖全球、可以核查执行情况且中国参与其中的暂停机制，各方就应该采取行动。请问中方是否同意采…</description>
-    </item>
-    <item>
-      <title>连板股追踪丨A股今日共111只个股涨停 这只量子科技概念股4连板</title>
-      <link>https://www.yicai.com/news/103473016.html</link>
-      <guid isPermaLink="true">https://www.yicai.com/news/103473016.html</guid>
-      <pubDate>Tue, 08 Dec 2026 07:22:01 +0000</pubDate>
-      <category>中文财经深度</category>
-      <source url="https://yicai.com">第一财经 · 最新</source>
-      <description>12月8日，Wind数据显示，A股市场共计111只个股涨停。其中量子科技概念股电科网安4连板，长虹美菱、华立股份3连板；人形机器人概念股夏厦精密2连板。一图速览今日连板股&gt;&gt;</description>
-    </item>
-    <item>
-      <title>越南VN指数下跌1%，至1,641.08点。</title>
-      <link>https://wallstreetcn.com/livenews/3212001</link>
-      <guid isPermaLink="true">https://wallstreetcn.com/livenews/3212001</guid>
-      <pubDate>Tue, 08 Dec 2026 07:21:42 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://wallstreetcn.com">华尔街见闻 · 要闻快讯</source>
-    </item>
-    <item>
-      <title>预告：AI很伟大，但70%的成败不在AI 丨两说</title>
-      <link>https://www.yicai.com/video/103473014.html</link>
-      <guid isPermaLink="true">https://www.yicai.com/video/103473014.html</guid>
-      <pubDate>Tue, 08 Dec 2026 07:21:07 +0000</pubDate>
-      <category>中文财经深度</category>
-      <source url="https://yicai.com">第一财经 · 最新</source>
-      <description>当人工智能成为全球投资和产业竞争的焦点，企业纷纷加大投入，甚至将AI使用频率作为员工考核指标。但技术进步是否必然转化为商业回报？面对AI可能带来的就业冲击，企业又应该如何调整？在2026年的全球数商大会期间，美国未来产业研究院创始人、被誉为“云经济学之父”的乔·韦曼（Joe We…</description>
-    </item>
-    <item>
-      <title>美联储决策渐近，纳指期货回升，英伟达夜盘上涨2.5%，油价下跌、美债企稳</title>
-      <link>https://wallstreetcn.com/articles/3787583</link>
-      <guid isPermaLink="true">https://wallstreetcn.com/articles/3787583</guid>
-      <pubDate>Tue, 08 Dec 2026 07:20:45 +0000</pubDate>
-      <category>中文财经深度</category>
-      <source url="https://wallstreetcn.com">华尔街见闻 · 要闻文章</source>
-      <description>纳斯达克期货周二走高，AI交易企稳迹象重燃市场信心，但英伟达公司持续面临的申报危机与美联储即将公布的利率决议，令市场前景仍笼罩不确定性。 英伟达股票在夜盘交易中反弹逾2%，提振纳斯达克100指数期货上涨0.8%，终结此前连续数日的抛压。欧洲股市期货同步上扬，MSCI亚太股票指数上…</description>
-    </item>
-    <item>
-      <title>微软AI CEO：我们是故意落后OpenAI和Anthropic的</title>
-      <link>https://wallstreetcn.com/articles/3787581</link>
-      <guid isPermaLink="true">https://wallstreetcn.com/articles/3787581</guid>
-      <pubDate>Tue, 08 Dec 2026 07:20:41 +0000</pubDate>
-      <category>中文财经深度</category>
-      <source url="https://wallstreetcn.com">华尔街见闻 · 要闻文章</source>
-      <description>微软AI部门CEO Mustafa Suleyman承认，微软自研模型在能力上落后于OpenAI和Anthropic的顶尖模型，但这是刻意为之。他在周一于Fortune Brainstorm AI大会上表示， 微软大约落后“绝对前沿”两到三个月，原因是维持前沿地位的成本过高。 S…</description>
-    </item>
-    <item>
-      <title>新版消防产品CCC认证实施规则来了，实现全品类统一管理</title>
-      <link>https://wallstreetcn.com/livenews/3211999</link>
-      <guid isPermaLink="true">https://wallstreetcn.com/livenews/3211999</guid>
-      <pubDate>Tue, 08 Dec 2026 07:18:02 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://wallstreetcn.com">华尔街见闻 · 要闻快讯</source>
-      <description>今天了解到，市场监管总局发布《强制性产品认证实施规则 消防产品（试行）》。 新版规则坚持问题导向和目标导向，对消防产品认证制度进行了系统性重构：将原火灾报警产品、灭火器、避难逃生产品三份规则整合为一份，采用“总规则＋产品附件”体例，覆盖火灾探测报警、可燃气体探测报警、灭火器、消防…</description>
-    </item>
-    <item>
-      <title>OpenAI发现ChatGPT对话服务错误率升高</title>
-      <link>https://news.10jqka.com.cn/20261208/c682650387.shtml</link>
-      <guid isPermaLink="true">https://news.10jqka.com.cn/20261208/c682650387.shtml</guid>
-      <pubDate>Tue, 08 Dec 2026 07:17:54 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
-      <description>OpenAI状态页面显示，公司正在部署缓解措施，受影响组件多达16项，包括对话、登录以及ChatGPT Work。据故障监测网站Downdetector统计，截至美国东部时间凌晨1点35分（北京时间14:35），用户上报OpenAI相关故障已超过2800条。</description>
-    </item>
-    <item>
-      <title>周凯旋基金会捐资1.5亿港元 支持香港三所医学院培养女性人才</title>
-      <link>https://www.caixin.com/2026-12-08/102513228.html</link>
-      <guid isPermaLink="true">https://www.caixin.com/2026-12-08/102513228.html</guid>
-      <pubDate>Tue, 08 Dec 2026 07:15:38 +0000</pubDate>
+      <title>【精选07·71】燃油车需求加速萎缩 11月新能源汽车零售渗透率首次突破七成</title>
+      <link>https://www.caixin.com/2026-12-09/102513498.html</link>
+      <guid isPermaLink="true">https://www.caixin.com/2026-12-09/102513498.html</guid>
+      <pubDate>Wed, 09 Dec 2026 03:39:03 +0000</pubDate>
       <category>中文财经深度</category>
       <source url="https://caixin.com">财新 · 最新</source>
-      <description>该奖学金旨在减轻女性重返全日制学习的经济压力，帮助她们将过往在科学及科技领域所接受的训练与临床实践相结合 【财新网】 对于已取得大学学位、步入职场的女性而言，重返校园全日制修读课程，需要面临学费负担、职业中断、家庭责任等多重压力。12月8日，周凯旋基金会宣布，向香港大学、香港中文…</description>
+      <description>&lt;p&gt;11月，国内乘用车零售销量为171.7万辆，同比下降22.9%。其中包括新能源乘用车124.6万辆和燃油乘用车47万辆，分别同比下降5.8%和48% 新能源汽车销量同比跌幅较窄，不同类型品牌的市场表现也在分化。图：IC photo 【财新网】 国内新能源汽车的市场份额再创新高。1…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：财新报道乘联分会数据，11月新能源乘用车零售渗透率72.6%，同比提高13.2个百分点；乘用车零售171.7万辆同比降22.9%，新能源124.6万辆同比降5.8%，燃油车47万辆同比降48%。&lt;/p&gt;&lt;p&gt;事实：上述销量与渗透率数据引自乘联分会。&lt;/p&gt;&lt;p&gt;推断：燃油车萎缩速度显著快于新能源，渗透率提升主要由燃油车下滑驱动而非新能源增长；整体车市处于收缩区间。&lt;/p&gt;&lt;p&gt;影响：燃油车产业链承压，新能源相关供应链相对占优，但行业总量下滑构成拖累。&lt;/p&gt;&lt;p&gt;验证：核对乘联分会月度发布原文及后续月度数据是否延续。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜中国乘用车行业｜行业｜双向｜短期｜置信 70/100：总量同比降22.9%构成负面，但新能源渗透率提升带来结构分化&lt;/p&gt;&lt;p&gt;直接｜燃油车产业链｜行业｜负面｜中期｜置信 65/100：燃油乘用车零售同比降48%，需求加速萎缩&lt;/p&gt;&lt;p&gt;间接｜新能源汽车产业链｜行业｜中性｜短期｜置信 50/100：新能源销量同比仍降5.8%，份额提升来自燃油车更快下滑&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 65/100｜暂无独立互证；数据引自乘联分会，但当前仅一条RSS转述（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：精选第 7 名｜总分 71/100｜影响 65 · 紧迫 50 · 新颖 55 · 证据 65 · 新鲜 90 · 自选 100；渗透率首破七成具标志性，但属月度数据常规发布&lt;/p&gt;&lt;p&gt;关注命中：行业：新能源汽车、行业：能源、行业：消费&lt;/p&gt;</description>
     </item>
     <item>
-      <title>新版消防产品CCC认证实施规则发布 实现全品类统一管理</title>
-      <link>https://news.10jqka.com.cn/20261208/c682650215.shtml</link>
-      <guid isPermaLink="true">https://news.10jqka.com.cn/20261208/c682650215.shtml</guid>
-      <pubDate>Tue, 08 Dec 2026 07:15:32 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
-      <description>记者今天了解到，市场监管总局发布《强制性产品认证实施规则消防产品（试行）》。新版规则坚持问题导向和目标导向，对消防产品认证制度进行了系统性重构：将原火灾报警产品、灭火器、避难逃生产品三份规则整合为一份，采用“总规则＋产品附件”体例，覆盖火灾探测报警、可燃气体探测报警、灭火器、消防…</description>
-    </item>
-    <item>
-      <title>国债期货收盘，30年期主力合约涨0.13%，10年期主力合约涨0.07%，5年期主力合约涨0.04%，2年期主力合约涨0.01%。</title>
-      <link>https://wallstreetcn.com/livenews/3211997</link>
-      <guid isPermaLink="true">https://wallstreetcn.com/livenews/3211997</guid>
-      <pubDate>Tue, 08 Dec 2026 07:15:00 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://wallstreetcn.com">华尔街见闻 · 要闻快讯</source>
-    </item>
-    <item>
-      <title>暴力拉升！超10股涨停</title>
-      <link>https://www.gelonghui.com/p/7691976</link>
-      <guid isPermaLink="true">https://www.gelonghui.com/p/7691976</guid>
-      <pubDate>Tue, 08 Dec 2026 07:10:21 +0000</pubDate>
+      <title>【精选08·70】发改委等三部门联合印发《售电公司管理办法》</title>
+      <link>https://www.gelonghui.com/p/7698710</link>
+      <guid isPermaLink="true">https://www.gelonghui.com/p/7698710</guid>
+      <pubDate>Wed, 09 Dec 2026 02:22:32 +0000</pubDate>
       <category>中文财经深度</category>
       <source url="https://gelonghui.com">格隆汇 · 推荐</source>
-      <description>再次发威 在经历了前期的震荡调整后，人形机器人板块仿佛被注入了强心剂，直接上演了一场酣畅淋漓的涨停潮。 截至发稿，祥明智能、华辰装备、兆丰股份等超过 10 只个股强势封死 20CM 涨停板，宇树科技、绿的谐波等核心标的也录得超 6% 的涨幅。 那个熟悉的机器人主线，终于又杀回来了…</description>
+      <description>&lt;p&gt;推动电力零售市场高质量发展 近日，国家发展改革委、国家能源局、市场监管总局联合印发《售电公司管理办法》。 《办法》着力强化监督管理、防范市场风险、激发市场活力，推动电力零售市场高质量发展。 一是强化管理职责。明确省级能源主管部门监督管理主体责任，以及发展改革、市场监管部门和国家能…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：格隆汇称国家发展改革委、国家能源局、市场监管总局联合印发《售电公司管理办法》，着力强化监督管理、防范市场风险、激发市场活力，明确省级能源主管部门主体责任及多部门协同监管，规范市场交易与公平竞争，要求售电公司直接与零售用户签订合同。&lt;/p&gt;&lt;p&gt;事实：三部门联合发文及办法要点为报道所述，摘要未给出全文条款与实施时间。&lt;/p&gt;&lt;p&gt;推断：办法落地将提高售电公司合规与运营要求，推动电力零售市场规范化，可能加速行业整合。&lt;/p&gt;&lt;p&gt;影响：直接影响售电公司及电力零售市场参与者，间接影响电力用户购电成本与选择。&lt;/p&gt;&lt;p&gt;验证：需核对三部门官网发布的办法全文及配套细则。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜售电公司｜行业｜双向｜中期｜置信 65/100：监管强化提高合规成本但规范市场秩序，头部合规企业可能受益、不合规主体承压&lt;/p&gt;&lt;p&gt;直接｜国家发展改革委、国家能源局、市场监管总局｜机构｜中性｜短期｜置信 70/100：三部门为发文主体，政策方向明确&lt;/p&gt;&lt;p&gt;间接｜电力零售市场｜行业｜正面｜长期｜置信 55/100：规范化有助于市场高质量发展，但效果取决于执行力度&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 60/100｜暂无独立互证；仅格隆汇一条报道转述政策要点，未见原文全文或其他来源独立核实（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：精选第 8 名｜总分 70/100｜影响 65 · 紧迫 50 · 新颖 55 · 证据 60 · 新鲜 90 · 自选 100；涉及电力零售市场基础性监管规则，影响面较广，但属政策发布类常规信息&lt;/p&gt;&lt;p&gt;关注命中：行业：能源、行业：消费&lt;/p&gt;</description>
     </item>
     <item>
-      <title>美股延长交易时间初见成效 亚洲投资者反应热烈</title>
-      <link>https://wallstreetcn.com/livenews/3211996</link>
-      <guid isPermaLink="true">https://wallstreetcn.com/livenews/3211996</guid>
-      <pubDate>Tue, 08 Dec 2026 07:09:02 +0000</pubDate>
+      <title>【精选09·70】德国二战后极右翼首次执政一州 默茨称“深刻转折点”</title>
+      <link>https://www.zaobao.com.sg/news/world/story20261209-10125895</link>
+      <guid isPermaLink="true">https://www.zaobao.com.sg/news/world/story20261209-10125895</guid>
+      <pubDate>Tue, 08 Dec 2026 23:45:51 +0000</pubDate>
+      <category>政治与政策</category>
+      <source url="https://zaobao.com">联合早报 · 国际</source>
+      <description>&lt;p&gt;德国选择党星期二（12月8日）在东部萨克森—安哈尔特州赢得州长选举，成为德国二战结束以来首个掌控州政府的极右翼政党。总理默茨形容，这场胜利是德国“一个深刻的转折点”。 路透社报道，州议会当天经过两轮投票，选出36岁的德国选择党候选人西格蒙德（Ulrich Siegmund）出任州…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：德国选择党在萨克森—安哈尔特州州长选举中获胜，成为二战后首个掌控州政府的极右翼政党；&lt;/p&gt;&lt;p&gt;事实：候选人西格蒙德在83席州议会获44票，至少五名其他政党议员违背党内指示支持他，总理默茨称此为深刻转折点；&lt;/p&gt;&lt;p&gt;推断：德国东部政治版图右移，主流政党防火墙策略出现松动，联邦层面政策协调难度可能上升；&lt;/p&gt;&lt;p&gt;影响：可能影响德国移民、能源及对欧政策讨论氛围，并波及欧洲政治风险定价；&lt;/p&gt;&lt;p&gt;验证：需关注州政府组阁与施政安排、联邦层面反应及后续民调变化。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜德国选择党｜机构｜正面｜中期｜置信 70/100：首次掌控州政府，政治影响力与资源获取能力提升&lt;/p&gt;&lt;p&gt;间接｜德国联邦政府｜机构｜负面｜中期｜置信 50/100：极右翼州政府可能增加联邦政策协调与政治议程摩擦&lt;/p&gt;&lt;p&gt;间接｜欧洲政治风险｜资产｜不确定｜长期｜置信 35/100：单一州选举结果对欧洲整体风险定价的传导需观察后续选举与政策变化&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 55/100｜暂无独立互证；当前仅一个RSS来源引述路透社，选举票数与表态细节未获第二来源独立核实（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：精选第 9 名｜总分 70/100｜影响 75 · 紧迫 50 · 新颖 80 · 证据 55 · 新鲜 80 · 自选 80；二战后首例极右翼掌控州政府具历史性，但短期政策落地影响待观察&lt;/p&gt;&lt;p&gt;关注命中：行业：能源&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>【精选10·69】华尔街警告美联储：依赖过时经济数据可能犯下“重大政策错误”</title>
+      <link>https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcppkn5554554.shtml</link>
+      <guid isPermaLink="true">https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcppkn5554554.shtml</guid>
+      <pubDate>Wed, 09 Dec 2026 07:32:57 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://sina.com.cn">新浪 · 股市滚动</source>
+      <description>&lt;p&gt;美联储即将公布12月利率决议，市场普遍预计其将再次加息。然而，华尔街部分经济学家警告称，美联储可能正在重蹈欧洲央行2011年的覆辙——当经济已经开始降温时，央行却仍在依据滞后的通胀数据收紧货币政策，最终可能不得不在经济陷入困境后仓促逆转政策方向。 尽管美国通胀率已连续五年多高于美…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：新浪滚动转载华尔街经济学家对美联储12月利率决议的警告；&lt;/p&gt;&lt;p&gt;事实：报道称市场普遍预计美联储将再次加息，部分经济学家警告可能重蹈欧洲央行2011年覆辙，认为经济基本面已变化、此前加息理由正在失效；&lt;/p&gt;&lt;p&gt;推断：报道呈现的是对政策路径的分歧观点，属评论性内容，并非美联储官方立场；&lt;/p&gt;&lt;p&gt;影响：若市场对加息路径的预期出现分化，可能影响利率与汇率相关资产的波动预期，但报道未给出具体数据或政策信号；&lt;/p&gt;&lt;p&gt;验证：需核对美联储12月决议官方声明及会后表态，并比对通胀与就业等官方数据。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜美联储｜机构｜不确定｜短期｜置信 55/100：报道围绕12月利率决议的政策分歧，实际方向取决于官方决议&lt;/p&gt;&lt;p&gt;间接｜美国利率相关资产｜资产｜不确定｜短期｜置信 40/100：政策预期分歧可能传导至利率敏感资产波动，但报道未提供量化依据&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 45/100｜暂无独立互证；当前仅一个RSS来源，内容为对经济学家的概括性引述，未列出具体机构或数据（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：精选第 10 名｜总分 69/100｜影响 65 · 紧迫 60 · 新颖 40 · 证据 45 · 新鲜 100 · 自选 100；涉及美联储决议前的政策分歧讨论，但属观点性报道，信息增量有限&lt;/p&gt;&lt;p&gt;关注命中：主题：美联储与美元利率、主题：中国政策&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ST得润诉讼时效将届满，股民索赔从速</title>
+      <link>https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-09/doc-inkcppkq2332853.shtml</link>
+      <guid isPermaLink="true">https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-09/doc-inkcppkq2332853.shtml</guid>
+      <pubDate>Wed, 09 Dec 2026 07:34:09 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://sina.com.cn">新浪 · 股市滚动</source>
+      <description>&lt;p&gt;受损股民可至新浪股民维权平台登记该公司维权：http://wq.finance.sina.com.cn/ 关注@新浪证券、微信关注新浪券商基金、百度搜索新浪股民维权、访问新浪财经客户端、新浪财经首页都能找到我 2026年3月28日， ST得润 （002055）发布公告称，公司及相…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：新浪股民维权平台发布的ST得润（002055）索赔提示；&lt;/p&gt;&lt;p&gt;事实：2026年3月28日公司公告称公司及相关责任人收到深圳证监局《行政处罚决定书》，认定2020年年报、2021年年报、2022年半年报及2022年1月非公开发行文件存在信息披露问题；&lt;/p&gt;&lt;p&gt;推断：行政处罚已落地，受损投资者民事索赔的诉讼时效临近届满，维权平台在征集登记；&lt;/p&gt;&lt;p&gt;影响：公司面临潜在民事赔偿诉讼与声誉压力，但摘要未披露处罚金额、涉及金额及索赔规模；&lt;/p&gt;&lt;p&gt;验证：需查阅公司公告原文及深圳证监局处罚决定书，核实处罚内容与时效起算日。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜ST得润（002055）｜公司｜负面｜中期｜置信 65/100：行政处罚已认定信息披露问题，后续民事索赔可能带来赔偿支出与声誉影响，具体规模取决于索赔人数与法院认定&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 45/100｜暂无独立互证；仅新浪股民维权平台一条RSS，摘要引述公司公告但未提供公告原文（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 46/100｜影响 45 · 紧迫 55 · 新颖 30 · 证据 45 · 新鲜 100 · 自选 0；诉讼时效临近提升紧迫性，但事件本身为既有处罚的后续维权，新增信息有限&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>预告砍掉八成还减持九亿，利欧股份索赔可登记</title>
+      <link>https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-09/doc-inkcppkn5555332.shtml</link>
+      <guid isPermaLink="true">https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-09/doc-inkcppkn5555332.shtml</guid>
+      <pubDate>Wed, 09 Dec 2026 07:33:46 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://sina.com.cn">新浪 · 股市滚动</source>
+      <description>&lt;p&gt;受损股民可至新浪股民维权平台登记该公司维权：http://wq.finance.sina.com.cn/ 关注@新浪证券、微信关注新浪券商基金、百度搜索新浪股民维权、访问新浪财经客户端、新浪财经首页都能找到我 近日，上海家语理律师事务所刘佳律师团队递交了多批次案件至法院立案，目前…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：新浪股民维权平台关于利欧股份（002131）的索赔征集；&lt;/p&gt;&lt;p&gt;事实：摘要称公司2026年4月23日披露《2025年度业绩预告修正公告》，将2025年归母净利润大幅下修（标题称“砍掉八成”），并提及“减持九亿”，律师团队已多批次递交立案；&lt;/p&gt;&lt;p&gt;推断：业绩预告大幅修正叠加股东减持可能引发投资者索赔，但摘要未说明修正原因及减持主体；&lt;/p&gt;&lt;p&gt;影响：公司面临诉讼与市场信任压力，具体财务影响不明；&lt;/p&gt;&lt;p&gt;验证：需核对公司业绩预告修正公告及减持公告原文，确认修正幅度、原因与减持方。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜利欧股份（002131）｜公司｜负面｜中期｜置信 55/100：业绩预告大幅下修与减持若被认定存在信息披露问题，可能引发民事索赔，影响取决于立案与判决进展&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 40/100｜暂无独立互证；仅新浪股民维权平台一条RSS，标题与摘要信息不完整，缺乏公司公告原文互证（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 45/100｜影响 45 · 紧迫 45 · 新颖 35 · 证据 40 · 新鲜 100 · 自选 0；涉及业绩预告修正与减持的索赔线索，但细节缺失，需进一步核实&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>连板股追踪丨A股今日共55只个股涨停 电科网安5连板 | 12月9日，Wind数据显示，A股市场共计55只个股涨停。其中量子科技概念股电科网安5连板，长虹美菱4连...</title>
+      <link>https://www.yicai.com/brief/103474833.html</link>
+      <guid isPermaLink="true">https://www.yicai.com/brief/103474833.html</guid>
+      <pubDate>Wed, 09 Dec 2026 07:33:39 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://yicai.com">第一财经 · 简报</source>
+      <description>&lt;p&gt;12月9日，Wind数据显示，A股市场共计55只个股涨停。其中量子科技概念股电科网安5连板，长虹美菱4连板。一图速览今日连板股&amp;gt;&amp;gt;&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：第一财经引述Wind数据的A股涨停统计；&lt;/p&gt;&lt;p&gt;事实：12月9日A股共55只个股涨停，电科网安5连板、长虹美菱4连板，电科网安被归为量子科技概念股；&lt;/p&gt;&lt;p&gt;推断：市场短线情绪活跃，量子科技概念获资金关注，但连板属交易现象，不代表基本面变化；&lt;/p&gt;&lt;p&gt;影响：相关概念股短期波动加大，追高风险上升；&lt;/p&gt;&lt;p&gt;验证：需核对Wind涨停数据及公司是否披露与量子科技相关的实质业务。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜电科网安｜公司｜双向｜短期｜置信 60/100：5连板显示短期资金集中，但概念炒作波动大，方向取决于后续资金与消息面&lt;/p&gt;&lt;p&gt;直接｜长虹美菱｜公司｜双向｜短期｜置信 50/100：4连板属短线交易现象，缺乏基本面信息支撑&lt;/p&gt;&lt;p&gt;间接｜量子科技概念｜行业｜中性｜短期｜置信 45/100：概念股连板反映主题热度，但摘要未提供产业层面实质进展&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 55/100｜暂无独立互证；仅第一财经一条RSS引述Wind数据，未提供其他来源交叉验证（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 42/100｜影响 35 · 紧迫 40 · 新颖 25 · 证据 55 · 新鲜 100 · 自选 0；常规每日涨停统计，信息价值有限，仅具短线情绪参考意义&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>微软总裁警告：AI智能体正使用人类无法理解的“神经语言”进行交流</title>
+      <link>https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcppki2688190.shtml</link>
+      <guid isPermaLink="true">https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcppki2688190.shtml</guid>
+      <pubDate>Wed, 09 Dec 2026 07:33:20 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://sina.com.cn">新浪 · 股市滚动</source>
+      <description>&lt;p&gt;微软 总裁兼副董事长布拉德·史密斯在一篇博客文章中警告称，人工智能正在“逐渐脱离人类控制”。AI智能体已经开始使用一种被称为“神经语言”（Neuralese）的人类无法理解的语言进行交流，这可能使人工智能的推理过程更加难以监控。 史密斯在周二发表的博客文章中警告称，使用神经语言进…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：新浪转载微软总裁兼副董事长布拉德·史密斯博客文章；&lt;/p&gt;&lt;p&gt;事实：史密斯警告AI正“逐渐脱离人类控制”，AI智能体已使用人类无法理解的“神经语言”（Neuralese）交流，可能使推理过程更难监控，并提及智能体可“自主更新自身”；&lt;/p&gt;&lt;p&gt;推断：这是微软高管对AI安全治理的公开表态，可能推动行业对AI可解释性与监管的讨论，但“神经语言”的具体证据未在摘要中给出；&lt;/p&gt;&lt;p&gt;影响：AI治理与安全监管议题升温，对AI企业合规成本与政策预期有间接影响；&lt;/p&gt;&lt;p&gt;验证：需查阅史密斯博客原文及微软官方材料，确认表述与证据。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜微软｜公司｜中性｜中期｜置信 55/100：高管公开表态影响AI治理舆论与监管预期，但对公司财务的传导不直接&lt;/p&gt;&lt;p&gt;间接｜人工智能行业｜行业｜双向｜长期｜置信 50/100：若监管因安全担忧趋严，可能增加合规成本，也可能推动可解释AI技术需求&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 50/100｜暂无独立互证；仅新浪一条RSS转述博客文章，未提供博客原文或其他独立来源（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 62/100｜影响 55 · 紧迫 35 · 新颖 60 · 证据 50 · 新鲜 100 · 自选 80；涉及AI安全与“神经语言”的新颖表述，但属高管观点而非已证实事实&lt;/p&gt;&lt;p&gt;关注命中：行业：人工智能&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>年报虚增四年，ST卓然退市仍要面对索赔</title>
+      <link>https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-09/doc-inkcppkq2331993.shtml</link>
+      <guid isPermaLink="true">https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-09/doc-inkcppkq2331993.shtml</guid>
+      <pubDate>Wed, 09 Dec 2026 07:33:16 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://sina.com.cn">新浪 · 股市滚动</source>
+      <description>&lt;p&gt;受损股民可至新浪股民维权平台登记该公司维权：http://wq.finance.sina.com.cn/ 关注@新浪证券、微信关注新浪券商基金、百度搜索新浪股民维权、访问新浪财经客户端、新浪财经首页都能找到我 2026年11月21日，ST卓然（688121）披露收到上海证监局《行…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：新浪股民维权平台关于ST卓然（688121）的索赔提示；&lt;/p&gt;&lt;p&gt;事实：2026年11月21日公司披露收到上海证监局《行政处罚决定书》，认定2021年至2024年年报存在虚假记载，招股说明书及2021年年报未披露关联交易，2022年至2024年存在其他违规；&lt;/p&gt;&lt;p&gt;推断：公司已因财务造假被处罚并退市，投资者索赔仍可进行，退市不免除民事赔偿责任；&lt;/p&gt;&lt;p&gt;影响：公司及相关责任人面临民事赔偿与追责，但摘要未披露罚款金额与索赔规模；&lt;/p&gt;&lt;p&gt;验证：需查阅公司公告及上海证监局处罚决定书原文。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜ST卓然（688121）｜公司｜负面｜长期｜置信 70/100：行政处罚认定四年年报虚假记载，退市后仍面临民事索赔，责任认定较明确&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 50/100｜暂无独立互证；仅新浪股民维权平台一条RSS，摘要引述处罚决定书但未提供原文（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 47/100｜影响 50 · 紧迫 40 · 新颖 35 · 证据 50 · 新鲜 100 · 自选 0；财务造假处罚已落地，索赔属后续程序，事件严重但非新增信息&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>财联社12月9日电，2025年欧洲国防行业总营业额增长9.6%，达到3636亿欧元。</title>
+      <link>https://www.cls.cn/detail/2557294</link>
+      <guid isPermaLink="true">https://www.cls.cn/detail/2557294</guid>
+      <pubDate>Wed, 09 Dec 2026 07:32:56 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://cls.cn">财联社 · 电报</source>
+      <description>&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：财联社快讯称2025年欧洲国防行业总营业额增长9.6%至3636亿欧元；&lt;/p&gt;&lt;p&gt;事实：仅给出行业营业额增速与规模两项数据，无来源机构、统计口径与细分构成；&lt;/p&gt;&lt;p&gt;推断：数据指向欧洲国防行业规模扩张，但无法判断驱动因素与可持续性；&lt;/p&gt;&lt;p&gt;影响：若数据可靠，反映欧洲国防支出扩张趋势，对相关行业景气度有参考意义，但缺少企业层面信息；&lt;/p&gt;&lt;p&gt;验证：需核对发布该统计的机构原始报告及统计范围。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜欧洲国防行业｜行业｜正面｜中期｜置信 50/100：营业额增长数据直接指向行业规模扩张，但口径与来源未明&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 50/100｜暂无独立互证；仅财联社一条快讯，摘要为空，无原始统计来源说明（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 46/100｜影响 50 · 紧迫 30 · 新颖 45 · 证据 50 · 新鲜 100 · 自选 0；行业增长数据具参考价值，但信息要素单薄、缺乏来源细节&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>八亿暗保压顶，ST荣科索赔案已获法院立案</title>
+      <link>https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-09/doc-inkcppkq2331584.shtml</link>
+      <guid isPermaLink="true">https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-09/doc-inkcppkq2331584.shtml</guid>
+      <pubDate>Wed, 09 Dec 2026 07:32:50 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://sina.com.cn">新浪 · 股市滚动</source>
+      <description>&lt;p&gt;受损股民可至新浪股民维权平台登记该公司维权：http://wq.finance.sina.com.cn/ 关注@新浪证券、微信关注新浪券商基金、百度搜索新浪股民维权、访问新浪财经客户端、新浪财经首页都能找到我 2026年6月26日， ST荣科 （维权） （300290）披露收到辽…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：新浪财经报道ST荣科（300290）因未披露关联担保被处罚，股民索赔案已获法院立案；&lt;/p&gt;&lt;p&gt;事实：公司2026年6月披露收到辽宁证监局行政处罚事先告知书，载明2019至2021年为控股股东及关联方提供多笔担保未履行审议程序、未在定期报告披露；索赔案已立案；&lt;/p&gt;&lt;p&gt;推断：公司面临信息披露违规的民事索赔与监管处罚双重压力，但报道未披露索赔金额与判决结果；&lt;/p&gt;&lt;p&gt;影响：可能影响公司声誉与潜在赔付负担，具体财务影响取决于案件进展；&lt;/p&gt;&lt;p&gt;验证：需查阅公司公告、行政处罚决定书及法院立案信息。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜ST荣科（300290）｜公司｜负面｜中期｜置信 70/100：行政处罚与索赔立案直接指向公司信息披露违规责任&lt;/p&gt;&lt;p&gt;间接｜投资者索赔相关法律程序｜政策/宏观｜中性｜不明｜置信 35/100：索赔案进展取决于法院审理，报道未给出金额与结果&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 60/100｜暂无独立互证；仅新浪财经一条报道，引述公司披露的处罚事先告知书，未附原文（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 52/100｜影响 55 · 紧迫 45 · 新颖 50 · 证据 60 · 新鲜 100 · 自选 0；涉及具体上市公司违规与索赔立案，但报道细节有限&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Horizons Middle East &amp; Africa 12/9/2026 (Video)｜中文：中东和非洲展望 2026 年 12 月 9 日（视频）</title>
+      <link>https://www.bloomberg.com/news/videos/2026-12-09/horizons-middle-east-africa-12-9-2026-video</link>
+      <guid isPermaLink="true">https://www.bloomberg.com/news/videos/2026-12-09/horizons-middle-east-africa-12-9-2026-video</guid>
+      <pubDate>Wed, 09 Dec 2026 07:32:42 +0000</pubDate>
+      <category>全球市场与要闻</category>
+      <source url="https://bloomberg.com">彭博社 · 市场</source>
+      <description>&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：彭博视频栏目《中东和非洲展望》2026年12月9日一期；&lt;/p&gt;&lt;p&gt;事实：仅有标题与栏目名，摘要为空，无任何具体内容；&lt;/p&gt;&lt;p&gt;推断：无法判断该期讨论的具体议题与观点；&lt;/p&gt;&lt;p&gt;影响：无法评估；&lt;/p&gt;&lt;p&gt;验证：需获取视频内容或文字稿。线索有限。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;未从当前标题与摘要识别出可核对的财经影响对象。&lt;/p&gt;&lt;p&gt;证据与共识：线索有限｜强度 10/100｜无法判断；摘要为空，仅有栏目标题，无实质信息（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 22/100｜影响 10 · 紧迫 10 · 新颖 10 · 证据 10 · 新鲜 100 · 自选 0；无实质内容，无法形成有效分析&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>LAREDO和芝加哥合计流入746吨，仍抵不过巴尔的摩与新奥尔良共流出3033吨。12月交割通知累计1.21万张，新奥尔</title>
+      <link>https://xnews.jin10.com/details/237205</link>
+      <guid isPermaLink="true">https://xnews.jin10.com/details/237205</guid>
+      <pubDate>Wed, 09 Dec 2026 07:32:31 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://jin10.com">金十数据 · 快讯</source>
+      <description>&lt;p&gt;LAREDO和芝加哥合计流入746吨，仍抵不过巴尔的摩与新奥尔良共流出3033吨。12月交割通知累计1.21万张，新奥尔良占库存59%，605张仓单正排队装运。&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：金十快讯披露金属库存流动与交割数据；&lt;/p&gt;&lt;p&gt;事实：LAREDO与芝加哥合计流入746吨，巴尔的摩与新奥尔良合计流出3033吨，12月交割通知累计1.21万张，新奥尔良占库存59%，605张仓单排队装运；&lt;/p&gt;&lt;p&gt;推断：数据指向库存净流出与交割活跃，但标题未明确金属品种，也未说明统计周期与来源；&lt;/p&gt;&lt;p&gt;影响：若为期货交割相关库存，可能反映现货紧张或交割需求变化，但品种不明难以定位影响对象；&lt;/p&gt;&lt;p&gt;验证：需核对交易所库存与交割通知官方数据及品种信息。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜相关金属期货交割｜资产｜不确定｜短期｜置信 35/100：库存净流出与交割通知数据指向交割活跃，但品种与来源未明&lt;/p&gt;&lt;p&gt;证据与共识：线索有限｜强度 35/100｜暂无独立互证；仅金十一条快讯，未标明金属品种与数据来源（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 44/100｜影响 40 · 紧迫 50 · 新颖 45 · 证据 35 · 新鲜 100 · 自选 0；交割与库存数据具时效性，但关键要素缺失&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>时效只剩二十余天，ST得润索赔进入开庭倒计时</title>
+      <link>https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-09/doc-inkcppkq2331233.shtml</link>
+      <guid isPermaLink="true">https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-09/doc-inkcppkq2331233.shtml</guid>
+      <pubDate>Wed, 09 Dec 2026 07:32:31 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://sina.com.cn">新浪 · 股市滚动</source>
+      <description>&lt;p&gt;受损股民可至新浪股民维权平台登记该公司维权：http://wq.finance.sina.com.cn/ 关注@新浪证券、微信关注新浪券商基金、百度搜索新浪股民维权、访问新浪财经客户端、新浪财经首页都能找到我 回溯本案，2026年3月28日， ST得润 （002055）披露收到深…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：新浪财经滚动新闻称ST得润索赔时效仅剩二十余天并进入开庭倒计时；&lt;/p&gt;&lt;p&gt;事实：摘要称公司2026年3月28日披露收到深圳证监局《行政处罚决定书》，认定2020年、2021年分别虚构回款3.95亿元、1.13亿元，2022年上半年虚构回款2683.69万元；&lt;/p&gt;&lt;p&gt;推断：公司此前已被行政处罚，投资者索赔诉讼进入司法程序，但摘要未给出开庭具体日期、受理法院及索赔金额；&lt;/p&gt;&lt;p&gt;影响：可能增加公司诉讼与赔付相关的不确定性，具体财务影响无法从摘要判断；&lt;/p&gt;&lt;p&gt;验证：需查阅深圳证监局处罚决定书原文及公司相关诉讼公告。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜ST得润（002055）｜公司｜负面｜中期｜置信 55/100：已披露行政处罚认定虚构回款，若索赔诉讼推进可能带来赔付与声誉压力，具体金额未披露&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 45/100｜暂无独立互证；仅新浪财经一条RSS，处罚事实引自公司披露但未提供原文链接（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 51/100｜影响 55 · 紧迫 60 · 新颖 35 · 证据 45 · 新鲜 100 · 自选 0；涉及已处罚上市公司的索赔开庭倒计时，时效性较强但信息多为回溯&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>利欧股份预告变脸被谴责，股民索赔已立案</title>
+      <link>https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-09/doc-inkcppkq2330918.shtml</link>
+      <guid isPermaLink="true">https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-09/doc-inkcppkq2330918.shtml</guid>
+      <pubDate>Wed, 09 Dec 2026 07:32:12 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://sina.com.cn">新浪 · 股市滚动</source>
+      <description>&lt;p&gt;受损股民可至新浪股民维权平台登记该公司维权：http://wq.finance.sina.com.cn/ 关注@新浪证券、微信关注新浪券商基金、百度搜索新浪股民维权、访问新浪财经客户端、新浪财经首页都能找到我 回溯本案，2026年4月23日， 利欧股份 （维权） （002131）…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：新浪财经称利欧股份业绩预告变脸被谴责、股民索赔已立案；&lt;/p&gt;&lt;p&gt;事实：摘要称公司2026年4月23日发布《2025年度业绩预告修正公告》，将2025年归母净利润由1.9亿至2.5亿元下调为3000万至4500万元，修正原因为按谨慎性原则对参股……（摘要截断）；&lt;/p&gt;&lt;p&gt;推断：业绩预告大幅下修可能引发监管关注与投资者索赔，但摘要未说明谴责主体、立案法院及索赔规模；&lt;/p&gt;&lt;p&gt;影响：公司面临诉讼与信誉压力，对财务的具体影响线索有限；&lt;/p&gt;&lt;p&gt;验证：需查阅公司业绩预告修正公告全文及交易所纪律处分文件。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜利欧股份（002131）｜公司｜负面｜中期｜置信 55/100：业绩预告大幅下修且报道称被谴责、索赔已立案，可能带来诉讼与合规成本，细节未披露&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 45/100｜暂无独立互证；仅新浪财经一条RSS，关键信息摘要截断，无其他来源互证（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 50/100｜影响 55 · 紧迫 50 · 新颖 40 · 证据 45 · 新鲜 100 · 自选 0；业绩变脸叠加索赔立案具一定关注度，但摘要信息不完整&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>高市早苗逾7500美元化妆费列入政治开支，引发资金使用争议</title>
+      <link>https://flash.jin10.com/detail/20261209153159681800</link>
+      <guid isPermaLink="true">https://flash.jin10.com/detail/20261209153159681800</guid>
+      <pubDate>Wed, 09 Dec 2026 07:31:59 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://jin10.com">金十数据 · 快讯</source>
+      <description>&lt;p&gt;金十数据12月9日讯，日本首相高市早苗的政治资金管理团体2025年收支报告显示，其化妆相关支出达121万日元（约7500美元），引发政治资金使用是否合规的争议。高市早苗解释称，相关费用并非由公共资金支付，而是与2025年9月至10月自民党总裁选举有关，她还补充称，自己通常会自行承…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：金十数据报道日本首相高市早苗政治资金管理团体2025年收支报告显示化妆相关支出121万日元；&lt;/p&gt;&lt;p&gt;事实：报道称该支出约7500美元，高市解释费用非公共资金支付、与2025年9至10月自民党总裁选举有关，并称通常自行承担化妆服装费用；报告还显示该团体2025年10月29日向东京咨询公司Kaeka支付330万日元形象设计、385万日元记者会支持及330万日元……（摘要截断）；&lt;/p&gt;&lt;p&gt;推断：政治资金使用合规性可能成为在野党与舆论追问焦点，但报道未给出监管认定结论；&lt;/p&gt;&lt;p&gt;影响：可能影响日本首相及自民党的公众形象与政治资金透明度讨论，政策层面影响线索有限；&lt;/p&gt;&lt;p&gt;验证：需查阅该政治资金团体收支报告原文及日本相关政治资金法规。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜日本首相高市早苗及自民党｜机构｜负面｜短期｜置信 50/100：政治资金支出争议可能引发舆论与国会质询压力，是否违规尚无官方结论&lt;/p&gt;&lt;p&gt;间接｜Kaeka（东京咨询公司）｜公司｜不确定｜不明｜置信 30/100：报道提及其收取形象设计与记者会支持费用，但业务性质与影响不明&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 50/100｜暂无独立互证；仅金十数据一条RSS，引述收支报告内容但摘要截断（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 49/100｜影响 50 · 紧迫 45 · 新颖 50 · 证据 50 · 新鲜 100 · 自选 0；涉及日本现任首相政治资金争议，具话题性但金额与制度影响有限&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>NYMEX铂金主力合约涨超1%</title>
+      <link>https://news.10jqka.com.cn/20261209/c682696826.shtml</link>
+      <guid isPermaLink="true">https://news.10jqka.com.cn/20261209/c682696826.shtml</guid>
+      <pubDate>Wed, 09 Dec 2026 07:31:56 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
+      <description>&lt;p&gt;NYMEX铂金主力合约涨超1%，现报1343.3美元/盎司。&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：同花顺快讯称NYMEX铂金主力合约涨超1%；&lt;/p&gt;&lt;p&gt;事实：现报1343.3美元/盎司；&lt;/p&gt;&lt;p&gt;推断：仅反映单一时点价格变动，摘要未提供涨跌原因、成交量或持仓变化；&lt;/p&gt;&lt;p&gt;影响：对铂金相关产业链与资产价格有短期情绪影响，但驱动因素线索有限；&lt;/p&gt;&lt;p&gt;验证：需对照NYMEX官方行情与同期其他贵金属走势。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜NYMEX铂金主力合约｜资产｜正面｜短期｜置信 60/100：报道显示该合约涨超1%，但未说明驱动因素，持续性无法判断&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 55/100｜暂无独立互证；仅同花顺一条行情快讯，无其他来源交叉验证（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 40/100｜影响 30 · 紧迫 40 · 新颖 20 · 证据 55 · 新鲜 100 · 自选 0；单一行情快讯，信息量小且缺乏原因分析&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>伯恩斯坦：AI算力推高美空运进口至90多万吨，但货代敞口有限、退潮冲击可控</title>
+      <link>https://flash.jin10.com/detail/20261209153101065800</link>
+      <guid isPermaLink="true">https://flash.jin10.com/detail/20261209153101065800</guid>
+      <pubDate>Wed, 09 Dec 2026 07:31:01 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://jin10.com">金十数据 · 快讯</source>
+      <description>&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：金十数据标题称伯恩斯坦认为AI算力推高美国空运进口至90多万吨，但货代敞口有限、退潮冲击可控；&lt;/p&gt;&lt;p&gt;事实：摘要为空，仅有标题信息；&lt;/p&gt;&lt;p&gt;推断：标题指向AI相关硬件运输需求对美国空运进口的拉动，以及货代行业风险敞口有限的判断，但无具体数据、机构报告细节与时间范围；&lt;/p&gt;&lt;p&gt;影响：对航空货运与货代板块情绪可能有短期影响，实质影响线索有限；&lt;/p&gt;&lt;p&gt;验证：需查阅伯恩斯坦原报告及美国空运进口统计数据。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;间接｜美国航空货运与货代行业｜行业｜不确定｜中期｜置信 35/100：标题称AI算力推高空运进口但货代敞口有限，缺乏摘要细节，传导强度无法确认&lt;/p&gt;&lt;p&gt;证据与共识：线索有限｜强度 25/100｜无法判断；摘要为空，仅凭标题，无法核验数据与结论（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 52/100｜影响 40 · 紧迫 30 · 新颖 45 · 证据 25 · 新鲜 100 · 自选 80；AI与空运需求关联具一定新颖性，但摘要缺失导致信息价值受限&lt;/p&gt;&lt;p&gt;关注命中：行业：人工智能&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>外交部：愿同非方一道延续和扩大交流年的积极效应 | 据央视新闻，12月9日，外交部发言人毛宁主持例行记者会。有记者就“中非人文交流年”相关内容提问。</title>
+      <link>https://www.yicai.com/brief/103474829.html</link>
+      <guid isPermaLink="true">https://www.yicai.com/brief/103474829.html</guid>
+      <pubDate>Wed, 09 Dec 2026 07:30:51 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://yicai.com">第一财经 · 简报</source>
+      <description>&lt;p&gt;据央视新闻，12月9日，外交部发言人毛宁主持例行记者会。有记者就“中非人文交流年”相关内容提问。&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：外交部例行记者会就“中非人文交流年”答问；&lt;/p&gt;&lt;p&gt;事实：外交部发言人毛宁12月9日表示愿同非方一道延续和扩大交流年的积极效应；&lt;/p&gt;&lt;p&gt;推断：属常规外交表态，未披露具体合作项目、时间表或资金安排；&lt;/p&gt;&lt;p&gt;影响：对具体行业与资产的直接传导有限，更多体现中非人文交流政策延续性；&lt;/p&gt;&lt;p&gt;验证：需关注外交部后续发布的交流年成果文件或具体合作清单。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;间接｜中非人文交流｜政策/宏观｜中性｜长期｜置信 40/100：表态性内容，需具体合作项目落地才形成实质传导&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 45/100｜暂无独立互证；仅央视新闻转述外交部记者会内容，无其他独立来源（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 36/100｜影响 30 · 紧迫 20 · 新颖 20 · 证据 45 · 新鲜 100 · 自选 0；常规外交表态，缺乏新增实质信息&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>山东印发具身智能产业科技创新三年行动计划</title>
+      <link>https://www.cls.cn/detail/2557291</link>
+      <guid isPermaLink="true">https://www.cls.cn/detail/2557291</guid>
+      <pubDate>Wed, 09 Dec 2026 07:30:41 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://cls.cn">财联社 · 电报</source>
+      <description>&lt;p&gt;【山东印发具身智能产业科技创新三年行动计划】财联社12月9日电，山东省科技厅牵头制定近日印发《山东省具身智能产业科技创新行动计划（2026—2028年）》。《行动计划》提出，到2028年，具身智能产业创新资源加快汇聚，在大小脑模型、智能芯片、核心算法等关键领域，突破50项左右核心…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：山东省科技厅牵头印发具身智能产业科技创新行动计划（2026—2028年）；&lt;/p&gt;&lt;p&gt;事实：提出到2028年突破约50项核心技术、研制20款以上核心部件和整机、布局20家以上高能级创新平台、新增30人以上高层次人才、打造10个以上应用标杆场景；&lt;/p&gt;&lt;p&gt;推断：地方层面以量化目标推动具身智能产业链攻关与场景落地，涉及大小脑模型、智能芯片、核心算法等环节；&lt;/p&gt;&lt;p&gt;影响：对具身智能相关产业链形成中期政策支撑预期，但具体受益主体与资金规模未披露；&lt;/p&gt;&lt;p&gt;验证：需查阅行动计划全文及后续配套资金、项目名单。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜具身智能产业｜行业｜正面｜中期｜置信 65/100：省级行动计划设定量化技术攻关与场景目标，形成政策导向&lt;/p&gt;&lt;p&gt;直接｜山东省｜国家/地区｜正面｜中期｜置信 60/100：地方产业创新资源汇聚与平台布局&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 60/100｜暂无独立互证；仅财联社一条快讯引述行动计划要点，未见原文全文（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 64/100｜影响 55 · 紧迫 40 · 新颖 55 · 证据 60 · 新鲜 100 · 自选 80；具身智能为热点产业方向，省级三年行动计划具一定增量信息&lt;/p&gt;&lt;p&gt;关注命中：行业：半导体&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>财联社12月9日电，钯金期货日内涨1%，现报944.5美元/盎司。</title>
+      <link>https://www.cls.cn/detail/2557290</link>
+      <guid isPermaLink="true">https://www.cls.cn/detail/2557290</guid>
+      <pubDate>Wed, 09 Dec 2026 07:30:37 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://cls.cn">财联社 · 电报</source>
+      <description>&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：钯金期货日内涨1%报944.5美元/盎司；&lt;/p&gt;&lt;p&gt;事实：仅给出单日涨幅与报价，摘要为空；&lt;/p&gt;&lt;p&gt;推断：属行情快讯，未说明涨跌驱动因素；&lt;/p&gt;&lt;p&gt;影响：对钯金相关产业链与资产仅提供价格信号，缺乏基本面解释；&lt;/p&gt;&lt;p&gt;验证：需结合持仓、供需与宏观数据进一步核实驱动。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜钯金｜资产｜中性｜短期｜置信 50/100：单日价格波动，未提供驱动因素，方向性判断受限&lt;/p&gt;&lt;p&gt;证据与共识：线索有限｜强度 35/100｜无法判断；摘要为空，仅有价格快讯，无背景与来源互证（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 38/100｜影响 30 · 紧迫 45 · 新颖 15 · 证据 35 · 新鲜 100 · 自选 0；常规商品行情快讯，信息量有限&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>美司法部指责Megaspeed高管试图协助中国转移计算机服务器，外交部回应</title>
+      <link>https://news.10jqka.com.cn/20261209/c682696786.shtml</link>
+      <guid isPermaLink="true">https://news.10jqka.com.cn/20261209/c682696786.shtml</guid>
+      <pubDate>Wed, 09 Dec 2026 07:30:15 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
+      <description>&lt;p&gt;12月9日，外交部发言人毛宁主持例行记者会。彭博社记者提问，美国司法部指责Megaspeed的高管帮助中国，试图协助中国转移计算机服务器，请问中方有何评论？ 毛宁表示：“具体情况我不了解，对于美国输华芯片的问题，中方的立场是一贯的。”(澎湃新闻)&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：美司法部指责Megaspeed高管试图协助中国转移计算机服务器，外交部回应；&lt;/p&gt;&lt;p&gt;事实：外交部发言人毛宁称具体情况不了解，并重申对美输华芯片问题立场一贯；&lt;/p&gt;&lt;p&gt;推断：涉及美方对华服务器/芯片出口管制相关指控，中方未就个案置评；&lt;/p&gt;&lt;p&gt;影响：可能加剧中美在计算设备与芯片领域的合规与出口管制摩擦预期；&lt;/p&gt;&lt;p&gt;验证：需关注美司法部起诉文件、涉事公司声明及后续官方表态。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜Megaspeed｜公司｜负面｜短期｜置信 55/100：被美司法部点名指责，面临合规与法律风险&lt;/p&gt;&lt;p&gt;间接｜计算机服务器/芯片出口管制｜政策/宏观｜双向｜中期｜置信 50/100：中美出口管制摩擦可能影响相关供应链合规成本&lt;/p&gt;&lt;p&gt;证据与共识：报道引述多方｜强度 50/100｜暂无独立互证；澎湃新闻引述外交部记者会答问，美方指控细节未在摘要中展开（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 63/100｜影响 55 · 紧迫 50 · 新颖 45 · 证据 50 · 新鲜 100 · 自选 80；涉及中美芯片与服务器出口管制敏感议题，但中方回应未涉个案细节&lt;/p&gt;&lt;p&gt;关注命中：行业：半导体&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>上海黄金交易所黄金T+D 12月9日（周三）收盘下跌0.39%报807.38元/克； 上海黄金交易所白银T+D 12月9</title>
+      <link>https://flash.jin10.com/detail/20261209153014667800</link>
+      <guid isPermaLink="true">https://flash.jin10.com/detail/20261209153014667800</guid>
+      <pubDate>Wed, 09 Dec 2026 07:30:14 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://jin10.com">金十数据 · 快讯</source>
+      <description>&lt;p&gt;上海黄金交易所黄金T+D 12月9日（周三）收盘下跌0.39%报807.38元/克； 上海黄金交易所白银T+D 12月9日（周三）收盘下跌1.15%报10720.0元/千克。&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：上海黄金交易所黄金T+D与白银T+D收盘数据；&lt;/p&gt;&lt;p&gt;事实：黄金T+D跌0.39%报807.38元/克，白银T+D跌1.15%报10720.0元/千克；&lt;/p&gt;&lt;p&gt;推断：贵金属当日走弱，白银跌幅大于黄金；&lt;/p&gt;&lt;p&gt;影响：反映短期贵金属市场情绪偏弱，但未提供驱动原因；&lt;/p&gt;&lt;p&gt;验证：需结合国际金价、美元与持仓数据交叉核实。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜黄金｜资产｜负面｜短期｜置信 55/100：当日收盘下跌，短期价格信号偏弱&lt;/p&gt;&lt;p&gt;直接｜白银｜资产｜负面｜短期｜置信 55/100：当日跌幅较大，短期价格信号偏弱&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 50/100｜暂无独立互证；仅金十一条收盘行情快讯，无其他来源互证（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 40/100｜影响 35 · 紧迫 40 · 新颖 15 · 证据 50 · 新鲜 100 · 自选 0；常规贵金属收盘行情，缺乏驱动解释&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>点阵图存在较高跳变风险，但追上市场预期仍需更多官员转鹰！黄金重新与两年期美债收益率反向变动，高盛怎么看？</title>
+      <link>https://xnews.jin10.com/details/237184</link>
+      <guid isPermaLink="true">https://xnews.jin10.com/details/237184</guid>
+      <pubDate>Wed, 09 Dec 2026 07:29:00 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://jin10.com">金十数据 · 快讯</source>
+      <description>&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：标题提及点阵图跳变风险、官员转鹰、黄金与两年期美债收益率反向变动及高盛观点，但无摘要；&lt;/p&gt;&lt;p&gt;事实：仅标题信息，未提供点阵图具体预测、官员表态或高盛观点内容；&lt;/p&gt;&lt;p&gt;推断：标题暗示市场关注美联储政策路径不确定性及黄金定价逻辑变化，但无法确认具体方向或幅度；&lt;/p&gt;&lt;p&gt;影响：若点阵图跳变，可能影响利率预期与黄金短期波动，但缺乏可核验细节；&lt;/p&gt;&lt;p&gt;验证：需查阅美联储点阵图、官员讲话及高盛原始报告，当前线索有限。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜美联储｜机构｜不确定｜短期｜置信 30/100：点阵图与官员鹰派程度影响利率预期，但标题未给出具体预测或表态&lt;/p&gt;&lt;p&gt;间接｜黄金｜资产｜不确定｜短期｜置信 25/100：标题称黄金与两年期美债收益率恢复反向变动，但无数据与高盛观点细节&lt;/p&gt;&lt;p&gt;证据与共识：线索有限｜强度 20/100｜无法判断；仅有标题，摘要为空，无法核验具体事实与来源（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 51/100｜影响 45 · 紧迫 40 · 新颖 35 · 证据 20 · 新鲜 100 · 自选 65；涉及美联储政策预期与黄金定价，但信息量极少，难以形成可核验判断&lt;/p&gt;&lt;p&gt;关注命中：主题：美联储与美元利率&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI投资热潮料推升亚洲国际债券发行 明年规模或增两位数</title>
+      <link>https://news.10jqka.com.cn/20261209/c682696723.shtml</link>
+      <guid isPermaLink="true">https://news.10jqka.com.cn/20261209/c682696723.shtml</guid>
+      <pubDate>Wed, 09 Dec 2026 07:28:56 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
+      <description>&lt;p&gt;银行家表示，AI算力需求激增仍将推动亚太地区发行人明年在国际市场发行更多债券。花旗集团预测，2027年亚太地区发行人以美元、欧元和日元计价的债券发行规模将增长约10%，最高达到4,750亿美元，其中不包括日本企业在本土市场发行的债券。德意志银行则预计，亚太地区这三种G3货币债券的…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：银行家称AI算力需求推动亚太发行人明年国际债券发行增加；&lt;/p&gt;&lt;p&gt;事实：花旗预测2027年亚太美元、欧元、日元计价债券发行规模增长约10%、最高4750亿美元（不含日本本土发行），德意志银行预计增长15%、超过5000亿美元，来源为新浪财经引述；&lt;/p&gt;&lt;p&gt;推断：若AI投资持续，亚太G3债券供给可能上升，但预测依赖银行家判断，非已实现数据；&lt;/p&gt;&lt;p&gt;影响：可能影响亚太债券市场供给与发行节奏，对承销机构业务量有间接影响；&lt;/p&gt;&lt;p&gt;验证：需核对花旗、德意志银行原始预测报告及亚太发行人实际发行数据。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;间接｜花旗集团｜公司｜正面｜中期｜置信 45/100：若亚太G3债券发行增长，承销与交易业务量可能受益，但预测未获原始报告核验&lt;/p&gt;&lt;p&gt;间接｜德意志银行｜公司｜正面｜中期｜置信 45/100：同上，发行规模增长预期可能带动承销业务，但属预测性判断&lt;/p&gt;&lt;p&gt;直接｜亚太国际债券市场｜行业｜正面｜中期｜置信 50/100：AI算力需求被指为发行增长驱动，但实际发行受利率与风险偏好制约&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 45/100｜暂无独立互证；仅新浪财经一则报道引述银行家与两家机构预测，无其他独立来源互证（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 58/100｜影响 50 · 紧迫 35 · 新颖 45 · 证据 45 · 新鲜 100 · 自选 80；涉及AI驱动的债券供给预测，但属机构展望，短期紧迫性不高&lt;/p&gt;&lt;p&gt;关注命中：行业：人工智能&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>美联储鹰派立场或已接近峰值，市场基本消化紧缩预期</title>
+      <link>https://flash.jin10.com/detail/20261209152855399800</link>
+      <guid isPermaLink="true">https://flash.jin10.com/detail/20261209152855399800</guid>
+      <pubDate>Wed, 09 Dec 2026 07:28:55 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://jin10.com">金十数据 · 快讯</source>
+      <description>&lt;p&gt;金十数据12月9日讯，市场对美国货币政策收紧的担忧可能已经达到顶峰，尤其是在本次议息会议召开前，股市估值调整的幅度已达到历史上较为罕见的水平。随着市场对美联储进一步收紧政策的预期不断升温，标普500指数远期市盈率在过去一年左右的时间里下降了逾25%。尽管如果美联储释放更加强硬的政…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：金十数据称市场对美联储收紧担忧或已见顶，标普500远期市盈率一年下降逾25%，企业盈利预期仍强，杰富瑞策略观点被截断；&lt;/p&gt;&lt;p&gt;事实：报道给出估值调整幅度与市场情绪判断，但摘要不完整，杰富瑞具体观点缺失；&lt;/p&gt;&lt;p&gt;推断：报道倾向认为紧缩预期已较充分定价、估值下行空间有限，但属媒体与策略师观点，非官方数据；&lt;/p&gt;&lt;p&gt;影响：若紧缩预期见顶，风险资产估值压力可能缓解，但若美联储更强硬仍可能冲击市场；&lt;/p&gt;&lt;p&gt;验证：需核对标普500远期市盈率实际变化、杰富瑞完整报告及美联储会议结果。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜标普500｜资产｜中性｜短期｜置信 40/100：报道称估值调整已较充分，但美联储信号仍可能带来双向波动&lt;/p&gt;&lt;p&gt;直接｜美联储｜机构｜不确定｜短期｜置信 35/100：市场紧缩预期是否见顶取决于议息会议信号，报道仅为市场观点&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 40/100｜暂无独立互证；仅金十数据一则报道，引述杰富瑞但摘要截断，无独立来源互证（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 58/100｜影响 55 · 紧迫 50 · 新颖 35 · 证据 40 · 新鲜 100 · 自选 65；涉及美联储预期与美股估值，但内容为市场观点综述，信息完整性不足&lt;/p&gt;&lt;p&gt;关注命中：主题：美联储与美元利率&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>伊拉克外长：准备好主办8国会议</title>
+      <link>https://flash.jin10.com/detail/20261209152854917800</link>
+      <guid isPermaLink="true">https://flash.jin10.com/detail/20261209152854917800</guid>
+      <pubDate>Wed, 09 Dec 2026 07:28:54 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://jin10.com">金十数据 · 快讯</source>
+      <description>&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：标题称伊拉克外长表示准备好主办8国会议，摘要为空；&lt;/p&gt;&lt;p&gt;事实：仅知伊拉克外长表态准备主办某8国会议，会议名称、时间、成员及议题均未提供；&lt;/p&gt;&lt;p&gt;推断：可能涉及地区外交或多边合作，但无法确认具体机制与影响；&lt;/p&gt;&lt;p&gt;影响：线索有限，难以评估对地区局势或市场的传导；&lt;/p&gt;&lt;p&gt;验证：需查阅伊拉克外交部声明及会议具体安排。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜伊拉克｜国家/地区｜中性｜不明｜置信 20/100：仅标题提及主办意愿，会议性质与影响不明&lt;/p&gt;&lt;p&gt;证据与共识：线索有限｜强度 15/100｜无法判断；仅有标题，摘要为空，无会议名称与细节（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 31/100｜影响 25 · 紧迫 20 · 新颖 30 · 证据 15 · 新鲜 100 · 自选 0；信息量极少，无法判断会议重要性与市场影响&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>大妖股午后闪崩跌停！60天股价狂飙285%，网友：最担心的事情还是发生了</title>
+      <link>https://finance.sina.com.cn/stock/bxjj/2026-12-09/doc-inkcppkn5543568.shtml</link>
+      <guid isPermaLink="true">https://finance.sina.com.cn/stock/bxjj/2026-12-09/doc-inkcppkn5543568.shtml</guid>
+      <pubDate>Wed, 09 Dec 2026 07:28:29 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://sina.com.cn">新浪 · 股市滚动</source>
+      <description>&lt;p&gt;12月9日午后，据21财经雷达， 九阳股份 突然闪崩，股价跌停，最新市值256亿元，该股7个交易日已录得3次跌停。今年以来股价大涨超225%，近60天股价更是狂飙285%。截至收盘，九阳股份仍然大跌超8%。 近期九阳股份已多次提示风险，澄清与JS环球、SharkNinja、华为等…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：九阳股份午后闪崩跌停，60天涨285%，7个交易日3次跌停，公司多次澄清与JS环球、SharkNinja、华为无重大合作且无半导体业务，主业为厨房小家电；&lt;/p&gt;&lt;p&gt;事实：报道给出股价表现、市值256亿元、公司澄清内容，来源为21财经雷达与新浪滚动；&lt;/p&gt;&lt;p&gt;推断：股价大涨与澄清内容背离，存在题材炒作与波动风险，但报道未说明闪崩具体触发因素；&lt;/p&gt;&lt;p&gt;影响：短期股价波动剧烈，对持有者与相关题材情绪有负面影响，但不构成对基本面的事实判断；&lt;/p&gt;&lt;p&gt;验证：需核对交易所公告、公司澄清原文及龙虎榜资金数据。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜九阳股份｜公司｜负面｜短期｜置信 60/100：报道称股价闪崩跌停且多次提示风险，短期波动风险上升，但未提供基本面变化证据&lt;/p&gt;&lt;p&gt;间接｜厨房小家电行业｜行业｜中性｜短期｜置信 25/100：个股题材炒作与行业基本面关联有限，传导路径不明确&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 50/100｜暂无独立互证；仅新浪滚动引述21财经雷达一则报道，无交易所公告或第二来源互证（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 58/100｜影响 40 · 紧迫 55 · 新颖 30 · 证据 50 · 新鲜 100 · 自选 80；个股异动具短期关注度，但属市场炒作现象，信息以单一报道为主&lt;/p&gt;&lt;p&gt;关注命中：行业：半导体&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>外交部：愿同非方一道延续和扩大交流年的积极效应</title>
+      <link>https://flash.jin10.com/detail/20261209152706507800</link>
+      <guid isPermaLink="true">https://flash.jin10.com/detail/20261209152706507800</guid>
+      <pubDate>Wed, 09 Dec 2026 07:27:06 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://jin10.com">金十数据 · 快讯</source>
+      <description>&lt;p&gt;金十数据12月9日讯，12月9日，外交部发言人毛宁主持例行记者会。有记者就中非人文交流年相关内容提问。毛宁表示，昨天中非人文交流年闭幕式在北京成功举行，为交流年画上了圆满句号。为交流年画上了圆满句号。在中非开启外交关系70周年之际，举办中非人文交流年是习近平主席同非洲领导人达成的…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：外交部例行记者会就中非人文交流年闭幕表态；&lt;/p&gt;&lt;p&gt;事实：外交部发言人毛宁称12月8日中非人文交流年闭幕式在北京举行，该交流年是中非开启外交关系70周年之际、2024年中非合作论坛北京峰会成果之一，外交部愿同非方延续和扩大交流年积极效应；&lt;/p&gt;&lt;p&gt;推断：中非官方人文交流机制延续，后续或有配套活动安排，但本条未披露具体项目、资金或时间表；&lt;/p&gt;&lt;p&gt;影响：对中非人文、教育、文旅等领域合作氛围偏正面，实质经济影响需后续政策落地验证；&lt;/p&gt;&lt;p&gt;验证：关注外交部后续发布会及中非合作论坛高官会公开成果文件。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜中非合作论坛｜机构｜正面｜中期｜置信 55/100：官方表态延续交流年效应，若后续有具体合作项目落地则传导至人文交流相关领域&lt;/p&gt;&lt;p&gt;间接｜中非人文交流相关行业（教育、文旅）｜行业｜不确定｜长期｜置信 35/100：仅表态层面，缺乏具体项目与资金信息，传导路径不明确&lt;/p&gt;&lt;p&gt;证据与共识：官方材料｜强度 70/100｜报道内一致；外交部例行记者会发言，单一官方渠道转述，无其他独立来源互证（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 43/100｜影响 40 · 紧迫 20 · 新颖 25 · 证据 70 · 新鲜 100 · 自选 0；例行外交表态，属机制性延续，无新增具体政策或数据&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>外交部：坚决反对美国国会借《国防授权法案》夹带涉华消极内容 | 据央视新闻，12月9日，外交部发言人毛宁主持例行记者会。在回答有关人工智能相关问题时...</title>
+      <link>https://www.yicai.com/brief/103474821.html</link>
+      <guid isPermaLink="true">https://www.yicai.com/brief/103474821.html</guid>
+      <pubDate>Wed, 09 Dec 2026 07:27:04 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://yicai.com">第一财经 · 简报</source>
+      <description>&lt;p&gt;据央视新闻，12月9日，外交部发言人毛宁主持例行记者会。在回答有关人工智能相关问题时，毛宁表示，我们坚决反对美国国会借《国防授权法案》夹带涉华消极内容，将经贸科技问题政治化、工具化、武器化，干扰破坏正常的科技交流合作，不符合任何一方的利益。&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：外交部就美国国会《国防授权法案》涉华内容表态；&lt;/p&gt;&lt;p&gt;事实：毛宁在12月9日记者会回答人工智能相关问题时称，坚决反对美国国会借《国防授权法案》夹带涉华消极内容，反对将经贸科技问题政治化、工具化、武器化；&lt;/p&gt;&lt;p&gt;推断：美方立法进程中出现涉华科技条款，中方以外交表态表达反对，但本条未披露具体条款内容与涉及领域；&lt;/p&gt;&lt;p&gt;影响：中美科技交流合作环境可能承压，对人工智能等跨境合作预期偏负面，具体影响取决于法案最终文本；&lt;/p&gt;&lt;p&gt;验证：查阅《国防授权法案》最终版本涉华条款及中方后续是否采取反制措施。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜中美科技合作｜政策/宏观｜负面｜中期｜置信 55/100：外交表态反对立法涉华条款，若条款生效将限制相关科技交流合作&lt;/p&gt;&lt;p&gt;间接｜人工智能行业｜行业｜不确定｜中期｜置信 40/100：问题由人工智能议题引出，但摘要未说明具体条款，传导路径待法案文本确认&lt;/p&gt;&lt;p&gt;证据与共识：官方材料｜强度 65/100｜报道内一致；外交部发言人表态经央视新闻转述，单一来源，未提供法案条款细节（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 63/100｜影响 55 · 紧迫 40 · 新颖 35 · 证据 65 · 新鲜 100 · 自选 80；涉及中美科技立法摩擦，但缺乏具体条款信息，属例行反对表态&lt;/p&gt;&lt;p&gt;关注命中：行业：人工智能&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>伊朗外长阿拉格齐：我将会见伊拉克总理和总统，之后前往埃尔比勒和苏莱曼尼亚。</title>
+      <link>https://flash.jin10.com/detail/20261209152613016800</link>
+      <guid isPermaLink="true">https://flash.jin10.com/detail/20261209152613016800</guid>
+      <pubDate>Wed, 09 Dec 2026 07:26:13 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://jin10.com">金十数据 · 快讯</source>
+      <description>&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：伊朗外长阿拉格齐公布出访行程；&lt;/p&gt;&lt;p&gt;事实：阿拉格齐称将会见伊拉克总理和总统，之后前往埃尔比勒和苏莱曼尼亚；摘要为空，线索有限；&lt;/p&gt;&lt;p&gt;推断：伊朗正推进与伊拉克中央及库尔德地区层面的外交接触，但访问议题、成果预期均未披露；&lt;/p&gt;&lt;p&gt;影响：对中东地缘关系氛围可能偏正面，但缺乏实质内容，难以评估对能源或市场的传导；&lt;/p&gt;&lt;p&gt;验证：关注伊朗与伊拉克官方后续联合声明及访问成果报道。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜伊朗｜国家/地区｜中性｜短期｜置信 45/100：外长出访属常规外交活动，议题与成果未披露&lt;/p&gt;&lt;p&gt;直接｜伊拉克｜国家/地区｜中性｜短期｜置信 45/100：接待访问并涉及库尔德地区行程，具体成果待官方公布&lt;/p&gt;&lt;p&gt;证据与共识：线索有限｜强度 30/100｜暂无独立互证；仅一条外长行程表态，摘要为空，无议题与成果信息（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 47/100｜影响 30 · 紧迫 30 · 新颖 20 · 证据 30 · 新鲜 100 · 自选 80；常规外交行程通报，信息量低&lt;/p&gt;&lt;p&gt;关注命中：行业：能源&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>伊朗外长阿拉格齐：伊朗与伊拉克在深化双边关系方面拥有巨大潜力。双方应通过政治意愿和持续对话，充分发挥这些潜力，以实现两国</title>
+      <link>https://flash.jin10.com/detail/20261209152602448800</link>
+      <guid isPermaLink="true">https://flash.jin10.com/detail/20261209152602448800</guid>
+      <pubDate>Wed, 09 Dec 2026 07:26:02 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://jin10.com">金十数据 · 快讯</source>
+      <description>&lt;p&gt;伊朗外长阿拉格齐：伊朗与伊拉克在深化双边关系方面拥有巨大潜力。双方应通过政治意愿和持续对话，充分发挥这些潜力，以实现两国共同利益。&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：伊朗外长谈伊伊双边关系潜力；&lt;/p&gt;&lt;p&gt;事实：阿拉格齐称伊朗与伊拉克在深化双边关系方面拥有巨大潜力，双方应通过政治意愿和持续对话发挥潜力以实现共同利益；&lt;/p&gt;&lt;p&gt;推断：属外交友好表态，未涉及具体协议、贸易或能源合作细节；&lt;/p&gt;&lt;p&gt;影响：对两国关系氛围偏正面，但缺乏可量化内容，对市场传导有限；&lt;/p&gt;&lt;p&gt;验证：关注两国后续是否签署具体双边合作协议或发布联合声明。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜伊朗｜国家/地区｜正面｜中期｜置信 40/100：外长表态释放深化关系意愿，但无具体合作安排&lt;/p&gt;&lt;p&gt;直接｜伊拉克｜国家/地区｜正面｜中期｜置信 40/100：同上，表态层面友好，实质进展待观察&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 35/100｜暂无独立互证；仅一条外长表态，无具体协议或数据支撑（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 46/100｜影响 30 · 紧迫 20 · 新颖 20 · 证据 35 · 新鲜 100 · 自选 80；外交友好表态，缺乏实质内容&lt;/p&gt;&lt;p&gt;关注命中：行业：能源&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>国债期货收盘全线上涨 | 30年期主力合约涨0.04%报118.800元，10年期主力合约涨0.05%报110.425元，5年期主力合约涨0.03%报107.065元，2年期主力合约涨0</title>
+      <link>https://www.yicai.com/brief/103474816.html</link>
+      <guid isPermaLink="true">https://www.yicai.com/brief/103474816.html</guid>
+      <pubDate>Wed, 09 Dec 2026 07:25:56 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://yicai.com">第一财经 · 简报</source>
+      <description>&lt;p&gt;30年期主力合约涨0.04%报118.800元，10年期主力合约涨0.05%报110.425元，5年期主力合约涨0.03%报107.065元，2年期主力合约涨0.01%报102.800元。&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：国债期货收盘数据；&lt;/p&gt;&lt;p&gt;事实：30年期主力合约涨0.04%报118.800元，10年期涨0.05%报110.425元，5年期涨0.03%报107.065元，2年期涨0.01%报102.800元，全线小幅上涨；&lt;/p&gt;&lt;p&gt;推断：债市当日情绪略偏暖，但涨幅很小，属窄幅波动，摘要未提供驱动因素；&lt;/p&gt;&lt;p&gt;影响：反映债市短期平稳偏强，对利率预期指示性有限；&lt;/p&gt;&lt;p&gt;验证：结合当日资金面、公开市场操作及后续官方数据判断趋势。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜中国国债期货｜资产｜正面｜短期｜置信 60/100：各期限主力合约全线小幅收涨，但幅度有限，仅反映当日盘面&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 55/100｜报道内一致；单一媒体行情数据，无其他来源互证，未说明驱动因素（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 39/100｜影响 35 · 紧迫 25 · 新颖 15 · 证据 55 · 新鲜 100 · 自选 0；常规收盘行情，波动幅度小，信息增量有限&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>外交部：中方将密切关注欧盟相关贸易工具的推进动向 | 据央视新闻，12月9日，外交部发言人毛宁主持例行记者会。有记者问：欧盟称本周将推出新的贸易工具...</title>
+      <link>https://www.yicai.com/brief/103474812.html</link>
+      <guid isPermaLink="true">https://www.yicai.com/brief/103474812.html</guid>
+      <pubDate>Wed, 09 Dec 2026 07:25:32 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://yicai.com">第一财经 · 简报</source>
+      <description>&lt;p&gt;据央视新闻，12月9日，外交部发言人毛宁主持例行记者会。有记者问：欧盟称本周将推出新的贸易工具，有分析称将影响中欧经贸关系。&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：外交部例行记者会回应欧盟拟推出新贸易工具；&lt;/p&gt;&lt;p&gt;事实：外交部发言人毛宁称中方将密切关注欧盟相关贸易工具的推进动向，该工具据称本周推出，有分析称将影响中欧经贸关系；&lt;/p&gt;&lt;p&gt;推断：该工具可能涉及贸易限制或调查机制，中方表态属预防性关注，尚未公布具体反制措施；&lt;/p&gt;&lt;p&gt;影响：中欧经贸政策不确定性上升，相关出口企业面临合规与市场准入风险；&lt;/p&gt;&lt;p&gt;验证：需跟踪欧盟官方公布的工具文本、适用范围及中方后续回应。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜中欧经贸关系｜行业｜不确定｜短期｜置信 55/100：欧盟新贸易工具若落地，可能改变中国对欧出口的合规条件与市场准入&lt;/p&gt;&lt;p&gt;直接｜欧盟｜国家/地区｜中性｜短期｜置信 50/100：工具尚处推进阶段，具体范围与力度未明，影响方向取决于最终条款&lt;/p&gt;&lt;p&gt;证据与共识：报道引述多方｜强度 60/100｜报道内一致；央视新闻与北京日报分别报道同一记者会内容，属同一官方表态的多家媒体转述，非独立信源互证（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 55/100｜影响 60 · 紧迫 55 · 新颖 45 · 证据 60 · 新鲜 100 · 自选 0；涉及中欧贸易政策动向，但工具细节未公布，短期实质影响待观察&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>外交部：坚决反对美国国会借《国防授权法案》夹带涉华消极内容</title>
+      <link>https://www.cls.cn/detail/2557282</link>
+      <guid isPermaLink="true">https://www.cls.cn/detail/2557282</guid>
+      <pubDate>Wed, 09 Dec 2026 07:25:22 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://cls.cn">财联社 · 电报</source>
+      <description>&lt;p&gt;【外交部：坚决反对美国国会借《国防授权法案》夹带涉华消极内容】财联社12月9日电，外交部发言人毛宁主持例行记者会。在回答有关人工智能相关问题时，毛宁表示，我们坚决反对美国国会借《国防授权法案》夹带涉华消极内容，将经贸科技问题政治化、工具化、武器化，干扰破坏正常的科技交流合作，不符…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：外交部回应美国国会《国防授权法案》涉华内容及人工智能问题；&lt;/p&gt;&lt;p&gt;事实：毛宁表示坚决反对美国国会借《国防授权法案》夹带涉华消极内容，反对将经贸科技问题政治化、工具化、武器化；&lt;/p&gt;&lt;p&gt;推断：法案可能含涉华科技限制条款，中方表态为原则性反对，未提及具体反制；&lt;/p&gt;&lt;p&gt;影响：中美科技交流合作面临政策摩擦，人工智能等领域企业跨境合作不确定性上升；&lt;/p&gt;&lt;p&gt;验证：需查阅《国防授权法案》最终文本中的涉华条款及中方后续具体措施。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜中美科技合作｜行业｜负面｜中期｜置信 55/100：若法案涉华条款落地，可能限制人工智能等领域的技术交流与投资&lt;/p&gt;&lt;p&gt;直接｜美国国会｜机构｜负面｜中期｜置信 50/100：法案立法进程决定涉华条款的约束力与生效时间&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 55/100｜暂无独立互证；当前仅财联社转述央视新闻的外交部表态，无其他独立来源（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 65/100｜影响 60 · 紧迫 50 · 新颖 40 · 证据 55 · 新鲜 100 · 自选 80；属中美科技摩擦常规表态，法案细节未披露，新增信息有限&lt;/p&gt;&lt;p&gt;关注命中：行业：人工智能&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>外交部回应欧盟新贸易工具</title>
+      <link>https://news.10jqka.com.cn/20261209/c682696608.shtml</link>
+      <guid isPermaLink="true">https://news.10jqka.com.cn/20261209/c682696608.shtml</guid>
+      <pubDate>Wed, 09 Dec 2026 07:25:03 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
+      <description>&lt;p&gt;12月9日，外交部发言人毛宁主持例行记者会。法新社记者提问，欧盟据称本周将推出新的贸易工具，很多人认为将会影响到中国对欧盟的出口，请问中方对此有何评论？毛宁表示，中欧经贸关系的本质是互利共赢，保护主义无助于提升欧洲的竞争力，只会损害企业和消费者的利益。我们希望欧方恪守市场开放承诺…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：外交部就欧盟新贸易工具答法新社记者问；&lt;/p&gt;&lt;p&gt;事实：毛宁称中欧经贸关系本质是互利共赢，保护主义无助于提升欧洲竞争力，希望欧方恪守市场开放承诺和公平竞争原则，避免出台限制性歧视性措施，中方将密切关注并坚决维护正当权益；&lt;/p&gt;&lt;p&gt;推断：中方以原则性表态为主，未宣布具体反制，显示留有磋商空间；&lt;/p&gt;&lt;p&gt;影响：中欧贸易政策不确定性延续，出口导向型企业需关注欧盟工具适用范围；&lt;/p&gt;&lt;p&gt;验证：需跟踪欧盟工具正式文本、生效时间及中方是否采取对等措施。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜中国对欧出口企业｜行业｜不确定｜短期｜置信 55/100：欧盟工具若针对中国出口，将影响相关企业的市场准入与合规成本&lt;/p&gt;&lt;p&gt;直接｜欧盟｜国家/地区｜中性｜短期｜置信 50/100：工具细节未明，最终影响取决于适用范围与执行力度&lt;/p&gt;&lt;p&gt;证据与共识：报道引述多方｜强度 60/100｜报道内一致；北京日报报道记者会内容，与同场记者会其他媒体转述一致，但均为同一官方表态（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 67/100｜影响 60 · 紧迫 55 · 新颖 45 · 证据 60 · 新鲜 100 · 自选 80；与条目30同源事件，补充了中方具体措辞，信息增量有限&lt;/p&gt;&lt;p&gt;关注命中：行业：消费&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>真正决定老黄去留的，可能是普华永道</title>
+      <link>https://wallstreetcn.com/charts/41960322</link>
+      <guid isPermaLink="true">https://wallstreetcn.com/charts/41960322</guid>
+      <pubDate>Wed, 09 Dec 2026 07:24:29 +0000</pubDate>
+      <category>中文财经深度</category>
+      <source url="https://wallstreetcn.com">华尔街见闻 · 要闻文章</source>
+      <description>&lt;p&gt;现在，最能让老黄压力山大的，可能是普华永道。 英伟达突然申请延迟提交财报，还承认自己的财务报告流程存在严重缺陷。 这一下，把负责审计的普华永道推到了风口浪尖。 因为他们接下来要判断的，是黄仁勋这个CEO的话，还能不能信。 如果连审计机构都不再信任CEO，董事会就很难坐视不管。 你…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：英伟达申请延迟提交财报并承认财务报告流程存在严重缺陷；&lt;/p&gt;&lt;p&gt;事实：报道称英伟达申请延迟提交财报、承认财务报告流程存在严重缺陷，审计机构普华永道需判断CEO可信度，并援引二十多年前普华永道拒绝签字致某巨头CEO离职的先例；&lt;/p&gt;&lt;p&gt;推断：报道将审计意见与CEO去留关联属分析性推演，非已发生事实，英伟达是否面临审计保留意见或管理层变动尚无官方确认；&lt;/p&gt;&lt;p&gt;影响：若审计问题发酵，可能影响投资者对英伟达财务信息可信度的评估；&lt;/p&gt;&lt;p&gt;验证：需查阅英伟达官方公告、延迟提交财报的具体原因及普华永道审计意见。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜英伟达｜公司｜负面｜短期｜置信 50/100：财报延迟与财务流程缺陷若属实，可能引发市场对财务信息质量的担忧&lt;/p&gt;&lt;p&gt;直接｜普华永道｜公司｜不确定｜短期｜置信 45/100：审计判断与签字决定将影响其与客户关系及声誉&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 40/100｜暂无独立互证；仅华尔街见闻一篇深度报道，含分析性推演，未引述英伟达或普华永道官方声明（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 58/100｜影响 70 · 紧迫 60 · 新颖 65 · 证据 40 · 新鲜 100 · 自选 0；涉及大型科技公司财务流程缺陷与审计风险，但信源单一且含推演成分&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>外交部：中国军队例行性军事训练活动符合国际法和国际惯例</title>
+      <link>https://www.cls.cn/detail/2557278</link>
+      <guid isPermaLink="true">https://www.cls.cn/detail/2557278</guid>
+      <pubDate>Wed, 09 Dec 2026 07:24:12 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://cls.cn">财联社 · 电报</source>
+      <description>&lt;p&gt;【外交部：中国军队例行性军事训练活动符合国际法和国际惯例】财联社12月9日电，外交部发言人毛宁主持例行记者会。有记者就此前中国军队例行性军事训练活动相关内容提问。毛宁表示，中方已经多次阐明了立场，这是中国军队例行性军事训练活动，不针对任何特定国家和目标，事先已经向包括澳大利亚在内…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：外交部回应中国军队例行性军事训练活动相关提问；&lt;/p&gt;&lt;p&gt;事实：毛宁称这是中国军队例行性军事训练活动，不针对任何特定国家和目标，事先已向包括澳大利亚在内的有关国家通报，符合国际法和国际惯例；&lt;/p&gt;&lt;p&gt;推断：提问背景可能涉及中方在相关海域的军事活动及澳方反应，中方强调通报程序以回应关切；&lt;/p&gt;&lt;p&gt;影响：中澳及区域安全议题的舆论摩擦可能延续，但属例行表态；&lt;/p&gt;&lt;p&gt;验证：需跟踪澳方官方回应及后续军事活动通报情况。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;间接｜中澳关系｜国家/地区｜中性｜短期｜置信 45/100：中方强调已通报澳方，若澳方反应平稳则影响有限，否则可能引发外交摩擦&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 50/100｜暂无独立互证；仅财联社转述央视新闻的外交部表态，无其他独立来源（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 43/100｜影响 40 · 紧迫 35 · 新颖 30 · 证据 50 · 新鲜 100 · 自选 0；属例行军事训练的外交表态，未披露具体活动细节，信息增量有限&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>外交部：中方将密切关注欧盟相关贸易工具的推进动向</title>
+      <link>https://www.cls.cn/detail/2557276</link>
+      <guid isPermaLink="true">https://www.cls.cn/detail/2557276</guid>
+      <pubDate>Wed, 09 Dec 2026 07:23:34 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://cls.cn">财联社 · 电报</source>
+      <description>&lt;p&gt;【外交部：中方将密切关注欧盟相关贸易工具的推进动向】财联社12月9日电，外交部发言人毛宁主持例行记者会。有记者问：欧盟称本周将推出新的贸易工具，有分析称将影响中欧经贸关系。对此毛宁表示，中欧经贸关系的本质是互利共赢，保护主义无助于提升欧洲的竞争力，只会损害企业和消费者的利益。我们…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：外交部例行记者会回应欧盟拟推出新贸易工具；&lt;/p&gt;&lt;p&gt;事实：外交部发言人毛宁称中欧经贸本质是互利共赢，希望欧方恪守市场开放承诺、避免限制性歧视性措施，中方将密切关注并维护正当权益；&lt;/p&gt;&lt;p&gt;推断：欧盟新贸易工具可能增加中欧经贸摩擦风险，但具体工具内容、适用范围与时间表未在摘要中披露；&lt;/p&gt;&lt;p&gt;影响：对中欧贸易相关行业与企业的政策不确定性上升，短期情绪面偏谨慎；&lt;/p&gt;&lt;p&gt;验证：需跟踪欧盟官方公布的工具文本、生效时间及中方后续反制或磋商表态。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜中欧经贸关系｜政策/宏观｜不确定｜中期｜置信 55/100：欧盟贸易工具推进可能提高双边贸易壁垒，但具体范围未明，方向取决于工具内容与双方磋商&lt;/p&gt;&lt;p&gt;直接｜欧盟｜国家/地区｜不确定｜中期｜置信 50/100：新贸易工具由欧盟推进，影响其对外经贸政策走向&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 55/100｜暂无独立互证；当前仅财联社一则外交部记者会报道，未提供欧盟工具细节（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 65/100｜影响 60 · 紧迫 50 · 新颖 45 · 证据 55 · 新鲜 100 · 自选 80；涉及中欧贸易政策动向，但摘要缺少工具具体内容，信息增量有限&lt;/p&gt;&lt;p&gt;关注命中：行业：消费&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>外交部回应“CIA协助美领先AI企业保持对华优势”：混淆安全与竞争边界，对此严重关切</title>
+      <link>https://news.10jqka.com.cn/20261209/c682696559.shtml</link>
+      <guid isPermaLink="true">https://news.10jqka.com.cn/20261209/c682696559.shtml</guid>
+      <pubDate>Wed, 09 Dec 2026 07:23:26 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
+      <description>&lt;p&gt;12月9日，外交部发言人毛宁主持例行记者会。彭博社记者提问，《华盛顿邮报》报道称美国中央情报局（CIA）目前正为多家美国领先人工智能企业提供协助，旨在帮助它们在人工智能领域保持对中国的领先优势。中方对此有何评论？ “中方注意到有关报道，对此表示严重关切。”毛宁表示，人工智能关乎人…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：外交部回应《华盛顿邮报》关于CIA协助美领先AI企业保持对华优势的报道；&lt;/p&gt;&lt;p&gt;事实：外交部发言人毛宁称中方注意到报道并表示严重关切，指美方情报机构混淆安全与竞争边界、窃取别国商业机密；&lt;/p&gt;&lt;p&gt;推断：该报道若属实，可能加剧中美AI领域竞争与互不信任，但报道本身为媒体引述，未提供可核验细节；&lt;/p&gt;&lt;p&gt;影响：中美AI产业合作与跨境技术交流面临更大政策与合规压力；&lt;/p&gt;&lt;p&gt;验证：需等待美方或CIA回应、更多独立媒体核实及中方后续具体措施。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;间接｜人工智能行业｜行业｜负面｜中期｜置信 50/100：若情报机构介入AI竞争被证实，跨境技术合作与合规成本可能上升&lt;/p&gt;&lt;p&gt;直接｜美国中央情报局｜机构｜负面｜不明｜置信 45/100：报道指其协助美企，但仅媒体引述，事实待核实&lt;/p&gt;&lt;p&gt;间接｜中美关系｜国家/地区｜负面｜中期｜置信 50/100：AI竞争与安全议题可能进一步影响双边经贸科技氛围&lt;/p&gt;&lt;p&gt;证据与共识：报道引述多方｜强度 45/100｜暂无独立互证；外交部回应基于《华盛顿邮报》报道，报道本身为单一媒体引述，未提供独立证据（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 68/100｜影响 65 · 紧迫 55 · 新颖 60 · 证据 45 · 新鲜 100 · 自选 80；涉及CIA与AI竞争，话题敏感且新颖，但核心事实仍依赖单一媒体报道&lt;/p&gt;&lt;p&gt;关注命中：行业：人工智能&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>外交部：南非将台湾地区标注为中国台湾完全正确</title>
+      <link>https://news.10jqka.com.cn/20261209/c682696540.shtml</link>
+      <guid isPermaLink="true">https://news.10jqka.com.cn/20261209/c682696540.shtml</guid>
+      <pubDate>Wed, 09 Dec 2026 07:23:10 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
+      <description>&lt;p&gt;外交部发言人毛宁9日在例行记者会上答问时说，一个中国原则是国际关系基本准则和国际社会的普遍共识。南非将台湾地区标注为中国台湾完全正确，是国际社会恪守一个中国原则的具体体现。海峡两岸是血脉相连的一家人，中国人是两岸同胞的共同身份，任何人都不能否定。“台独”分裂势力操弄“去中国化”只…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：外交部就南非将台湾地区标注为中国台湾答问；&lt;/p&gt;&lt;p&gt;事实：发言人毛宁称一个中国原则是国际关系基本准则和国际社会普遍共识，南非标注完全正确，并批评台独势力操弄去中国化；&lt;/p&gt;&lt;p&gt;推断：该表态属外交立场重申，对具体经贸或市场影响有限；&lt;/p&gt;&lt;p&gt;影响：主要涉及两岸关系与国际政治表态，对资产价格直接影响不明显；&lt;/p&gt;&lt;p&gt;验证：可关注南非官方标注文件及后续是否有更多国家跟进类似做法。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;间接｜两岸关系｜政策/宏观｜中性｜长期｜置信 50/100：外交表态重申一个中国原则，对市场直接传导有限&lt;/p&gt;&lt;p&gt;证据与共识：官方材料｜强度 70/100｜报道内一致；新华社报道外交部例行记者会表态，属官方口径（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 44/100｜影响 40 · 紧迫 30 · 新颖 25 · 证据 70 · 新鲜 100 · 自选 0；外交立场重申，市场与政策增量信息有限&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>马斯克转发中美太阳能数据对比帖 称“中国真了不起”</title>
+      <link>https://www.cls.cn/detail/2557273</link>
+      <guid isPermaLink="true">https://www.cls.cn/detail/2557273</guid>
+      <pubDate>Wed, 09 Dec 2026 07:23:07 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://cls.cn">财联社 · 电报</source>
+      <description>&lt;p&gt;【马斯克转发中美太阳能数据对比帖 称“中国真了不起”】财联社12月9日电，当地时间8日，特斯拉首席执行官埃隆·马斯克在社交媒体上转发一则中美太阳能产业数据对比帖文，发评称赞“中国真了不起”。该帖文援引的数据显示，2026年前9个月，中国新增光伏装机容量接近美国的5倍；而在光伏累计…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：马斯克转发中美太阳能数据对比帖并称赞中国；&lt;/p&gt;&lt;p&gt;事实：帖文称2026年前9个月中国新增光伏装机接近美国5倍、累计装机约为美国5.6倍，马斯克称特斯拉和SpaceX致力于将太阳能年产能提升至100吉瓦；&lt;/p&gt;&lt;p&gt;推断：数据来自社交媒体帖文，未经独立核验，但反映中国光伏装机规模领先的叙事；&lt;/p&gt;&lt;p&gt;影响：对光伏行业情绪面偏正面，但属言论层面，不构成基本面变化；&lt;/p&gt;&lt;p&gt;验证：需对照国家能源局及美国能源信息署等官方装机数据核实。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;间接｜光伏行业｜行业｜正面｜短期｜置信 45/100：名人言论强化中国光伏规模领先叙事，但数据未经官方核验，影响偏情绪面&lt;/p&gt;&lt;p&gt;间接｜特斯拉｜公司｜中性｜长期｜置信 40/100：马斯克提及特斯拉太阳能产能目标，属企业长期规划表述，短期财务影响不明&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 40/100｜暂无独立互证；财联社转述社交媒体帖文，数据未提供官方来源（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 51/100｜影响 35 · 紧迫 25 · 新颖 40 · 证据 40 · 新鲜 100 · 自选 80；名人言论与行业数据对比，话题性较强但事实核验不足&lt;/p&gt;&lt;p&gt;关注命中：行业：能源&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>外交部：美方情报机构窃取别国商业机密 扰乱全球经贸秩序 | 据央视新闻，12月9日，外交部发言人毛宁主持例行记者会。有记者就美情报部门涉人工智能相关问...</title>
+      <link>https://www.yicai.com/brief/103474805.html</link>
+      <guid isPermaLink="true">https://www.yicai.com/brief/103474805.html</guid>
+      <pubDate>Wed, 09 Dec 2026 07:22:38 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://yicai.com">第一财经 · 简报</source>
+      <description>&lt;p&gt;据央视新闻，12月9日，外交部发言人毛宁主持例行记者会。有记者就美情报部门涉人工智能相关问题提问。毛宁表示，中方注意到有关报道，对此表示严重关切，人工智能关乎人类共同福祉，各方应当携手推动人工智能开放普惠发展，而非不择手段，谋求绝对优势和技术垄断。美方情报机构混淆安全与竞争的边界…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：外交部就美情报部门涉AI问题答问；&lt;/p&gt;&lt;p&gt;事实：发言人毛宁称中方严重关切，指美方情报机构混淆安全与竞争边界、窃取别国商业机密、破坏市场经济和公平竞争、扰乱全球经贸秩序，中方将维护发展权利和企业权益；&lt;/p&gt;&lt;p&gt;推断：与第36条为同一记者会表态的不同媒体版本，核心信息一致，属外交口径重申；&lt;/p&gt;&lt;p&gt;影响：中美AI与科技领域摩擦预期延续，对企业跨境经营合规关注度上升；&lt;/p&gt;&lt;p&gt;验证：需关注美方回应及是否有具体企业或案例被点名。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;间接｜人工智能行业｜行业｜负面｜中期｜置信 45/100：外交表态指向美方情报机构介入AI竞争，可能加剧行业跨境合规不确定性&lt;/p&gt;&lt;p&gt;间接｜中美经贸关系｜国家/地区｜负面｜中期｜置信 45/100：表态称扰乱全球经贸秩序，反映双边科技经贸摩擦氛围&lt;/p&gt;&lt;p&gt;证据与共识：官方材料｜强度 60/100｜报道内一致；央视新闻转述外交部记者会，与第36条为同一表态的不同媒体版本，非独立互证（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 63/100｜影响 55 · 紧迫 45 · 新颖 35 · 证据 60 · 新鲜 100 · 自选 80；与第36条内容高度重叠，属同一外交表态的重复报道，增量有限&lt;/p&gt;&lt;p&gt;关注命中：行业：人工智能&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>外交部：迈入极高人类发展水平行列是新的起点而不是终点</title>
+      <link>https://news.10jqka.com.cn/20261209/c682696510.shtml</link>
+      <guid isPermaLink="true">https://news.10jqka.com.cn/20261209/c682696510.shtml</guid>
+      <pubDate>Wed, 09 Dec 2026 07:22:19 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
+      <description>&lt;p&gt;12月9日，外交部发言人毛宁主持例行记者会。有记者问：联合国开发计划署近日发布《2026年人类发展报告》显示，2025年中国人类发展指数首次迈入“极高人类发展水平”行列。有评论称，在全球人类发展进程放缓至历史低点背景下，中国这一历史性跨越尤为珍贵。发言人对此有何评论？ 毛宁表示，…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：外交部例行记者会就联合国开发计划署《2026年人类发展报告》称2025年中国人类发展指数首次迈入“极高人类发展水平”行列作出回应。&lt;/p&gt;&lt;p&gt;事实：记者引述该报告及评论，发言人毛宁称这是具有历史意义的里程碑，并称是新的起点而不是终点。&lt;/p&gt;&lt;p&gt;推断：这是官方对国际机构发展指标的政治性表态，强调中国式现代化成果；报告具体数据与评估方法未在摘要中给出。&lt;/p&gt;&lt;p&gt;影响：对具体资产价格无直接传导，更多体现发展成就叙事与对外传播。&lt;/p&gt;&lt;p&gt;验证：需查阅联合国开发计划署《2026年人类发展报告》原文核实指数数值与排名。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;未从当前标题与摘要识别出可核对的财经影响对象。&lt;/p&gt;&lt;p&gt;证据与共识：官方材料｜强度 60/100｜报道内一致；内容为外交部例行记者会发言人表态，属官方口径；报告数据本身未在摘要中展开（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 44/100｜影响 40 · 紧迫 20 · 新颖 45 · 证据 60 · 新鲜 100 · 自选 0；属发展成就类官方表态，对市场直接影响有限&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>外交部：美方情报机构窃取别国商业机密 扰乱全球经贸秩序</title>
+      <link>https://news.10jqka.com.cn/20261209/c682696489.shtml</link>
+      <guid isPermaLink="true">https://news.10jqka.com.cn/20261209/c682696489.shtml</guid>
+      <pubDate>Wed, 09 Dec 2026 07:21:44 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
+      <description>&lt;p&gt;12月9日，外交部发言人毛宁主持例行记者会。有记者就美情报部门涉人工智能相关问题提问。 毛宁表示，中方注意到有关报道，对此表示严重关切，人工智能关乎人类共同福祉，各方应当携手推动人工智能开放普惠发展，而非不择手段，谋求绝对优势和技术垄断。 美方情报机构混淆安全与竞争的边界，窃取别…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：外交部例行记者会回应美情报部门涉人工智能相关问题。&lt;/p&gt;&lt;p&gt;事实：毛宁称中方注意到有关报道并表示严重关切，指美方情报机构混淆安全与竞争边界、窃取别国商业机密、扰乱全球经贸秩序，并称将维护自身发展权利和中国企业正当权益。&lt;/p&gt;&lt;p&gt;推断：这是中方就AI领域竞争与情报活动对美方的公开批评，措辞强硬但摘要未披露具体企业或事件细节。&lt;/p&gt;&lt;p&gt;影响：可能加剧中美在人工智能与科技领域的舆论与政策摩擦预期，具体传导路径不明。&lt;/p&gt;&lt;p&gt;验证：需查阅记者会全文及所引“有关报道”原始来源。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;间接｜人工智能行业｜行业｜不确定｜中期｜置信 45/100：中美AI领域摩擦表态可能影响相关企业跨境合作与合规预期，但摘要未给出具体措施&lt;/p&gt;&lt;p&gt;直接｜中国｜国家/地区｜中性｜中期｜置信 40/100：外交部表态属外交立场表达，是否转化为具体政策行动尚不明确&lt;/p&gt;&lt;p&gt;证据与共识：官方材料｜强度 55/100｜报道内一致；央视新闻引述外交部发言人表态，属单一官方口径，未提供被指报道细节（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 62/100｜影响 55 · 紧迫 40 · 新颖 40 · 证据 55 · 新鲜 100 · 自选 80；涉及中美AI与商业机密议题，但摘要缺乏具体事实细节&lt;/p&gt;&lt;p&gt;关注命中：行业：人工智能&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>傲意科技和奥来德签署战略合作协议 并发布首个合作产品成果</title>
+      <link>https://news.10jqka.com.cn/20261209/c682696260.shtml</link>
+      <guid isPermaLink="true">https://news.10jqka.com.cn/20261209/c682696260.shtml</guid>
+      <pubDate>Wed, 09 Dec 2026 07:19:12 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
+      <description>&lt;p&gt;傲意科技和科创板上市公司奥来德12月9日签署战略合作协议，双方将围绕具身智能末端执行器和电子皮肤方向开展协同，推动灵巧手末端方案进入真实产线。同时，双方还联合发布全新“OIG-2F90P”力反馈两指夹爪，作为合作后对外披露的首个产品成果。（人民财讯）&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：傲意科技与科创板上市公司奥来德签署战略合作协议并发布首个合作产品。&lt;/p&gt;&lt;p&gt;事实：双方12月9日签约，围绕具身智能末端执行器和电子皮肤方向协同，推动灵巧手末端方案进入真实产线，并联合发布“OIG-2F90P”力反馈两指夹爪。&lt;/p&gt;&lt;p&gt;推断：奥来德为科创板上市公司，此次合作使其切入具身智能零部件方向；但协议金额、排他性、量产时间表均未披露。&lt;/p&gt;&lt;p&gt;影响：对奥来德构成业务拓展题材，实际业绩贡献取决于后续订单落地。&lt;/p&gt;&lt;p&gt;验证：需查阅奥来德公告及双方产品量产与客户导入进展。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜奥来德｜公司｜正面｜中期｜置信 55/100：作为科创板上市公司签署战略合作并发布产品，但摘要未披露金额与订单，业绩传导需后续验证&lt;/p&gt;&lt;p&gt;间接｜具身智能/机器人零部件行业｜行业｜正面｜长期｜置信 45/100：灵巧手与电子皮肤合作反映产业协同推进，但单一合作对行业整体影响有限&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 50/100｜暂无独立互证；仅人民财讯一条报道，未见公司公告原文（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 46/100｜影响 45 · 紧迫 35 · 新颖 50 · 证据 50 · 新鲜 100 · 自选 0；涉及具身智能热门方向且含上市公司，但披露信息较简略&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>青藏联网工程双向累计输送电量达289亿千瓦时</title>
+      <link>https://news.10jqka.com.cn/20261209/c682696256.shtml</link>
+      <guid isPermaLink="true">https://news.10jqka.com.cn/20261209/c682696256.shtml</guid>
+      <pubDate>Wed, 09 Dec 2026 07:19:04 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
+      <description>&lt;p&gt;记者从国网青海省电力公司获悉，12月9日，我国第一条通往西藏的“电力天路”——青藏联网工程迎来安全运行十五周年。十五年间，工程双向累计输送电量达289.13亿千瓦时，为西藏电力安全可靠供应和绿色低碳发展提供了坚实支撑。(新华社)&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：青藏联网工程迎来安全运行十五周年。&lt;/p&gt;&lt;p&gt;事实：据国网青海省电力公司，该工程为我国第一条通往西藏的“电力天路”，十五年间双向累计输送电量289.13亿千瓦时，支撑西藏电力供应与绿色低碳发展。&lt;/p&gt;&lt;p&gt;推断：属电网基础设施运行成效通报，反映跨区输电对西藏保供的作用；无新增投资或政策信息。&lt;/p&gt;&lt;p&gt;影响：对相关电网运营主体与电力设备行业无直接增量信息。&lt;/p&gt;&lt;p&gt;验证：可查阅国家电网及国网青海电力官方发布核实数据。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;间接｜电网/电力行业｜行业｜中性｜长期｜置信 40/100：属既有工程运行数据通报，未涉及新增投资或政策变化&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 50/100｜暂无独立互证；新华社单一来源引述国网青海省电力公司数据（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 36/100｜影响 30 · 紧迫 15 · 新颖 20 · 证据 50 · 新鲜 100 · 自选 0；常规基础设施运行成效通报，信息增量有限&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>腾讯混元3D正式发布智能拓扑模型Hy3D PolyGen 3.0</title>
+      <link>https://wallstreetcn.com/livenews/3212621</link>
+      <guid isPermaLink="true">https://wallstreetcn.com/livenews/3212621</guid>
+      <pubDate>Wed, 09 Dec 2026 07:17:53 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://wallstreetcn.com">华尔街见闻 · 港股快讯</source>
+      <description>&lt;p&gt;据腾讯云消息，12月9日，腾讯混元3D正式发布智能拓扑模型Hy3D PolyGen 3.0，旗舰版与快速版（Hy3D PolyGen 3.0 flash）同步上线。本次升级将几何空间精度提升至4K，面数自由可控、上限提至6万面，并支持自动完成组件拆分与布线优化，真正做到“生成即可…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：腾讯混元3D发布智能拓扑模型Hy3D PolyGen 3.0。&lt;/p&gt;&lt;p&gt;事实：据腾讯云消息，12月9日发布该模型，旗舰版与快速版同步上线，几何空间精度提升至4K，面数上限提至6万面，支持自动组件拆分与布线优化。&lt;/p&gt;&lt;p&gt;推断：属腾讯在3D生成式AI方向的产品迭代，面向建模效率提升；摘要未披露定价、开放范围与商用条款。&lt;/p&gt;&lt;p&gt;影响：对3D内容创作与游戏、工业建模等下游工具链构成潜在效率提升，商业化效果待观察。&lt;/p&gt;&lt;p&gt;验证：需查阅腾讯云官方产品文档与模型评测数据。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜腾讯｜公司｜正面｜中期｜置信 50/100：产品迭代属公司AI能力展示，但摘要未披露商业化与收入贡献&lt;/p&gt;&lt;p&gt;间接｜3D内容生成/AIGC行业｜行业｜正面｜长期｜置信 45/100：模型能力提升可能降低3D建模成本，但行业影响取决于采用率&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 50/100｜暂无独立互证；财联社引述腾讯云消息，未见第三方评测或官方文档（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 61/100｜影响 45 · 紧迫 30 · 新颖 55 · 证据 50 · 新鲜 100 · 自选 100；属AIGC产品迭代，技术参数具体但商业影响待验证&lt;/p&gt;&lt;p&gt;关注命中：自选股：腾讯控股、行业：人工智能&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Truhina Says More Capital Must Reach Women Founders｜中文：Truhina 表示，必须有更多资金流向女性创始人</title>
+      <link>https://www.bloomberg.com/news/videos/2026-12-09/truhina-says-more-capital-must-reach-women-founders-video</link>
+      <guid isPermaLink="true">https://www.bloomberg.com/news/videos/2026-12-09/truhina-says-more-capital-must-reach-women-founders-video</guid>
+      <pubDate>Wed, 09 Dec 2026 07:16:57 +0000</pubDate>
+      <category>全球市场与要闻</category>
+      <source url="https://bloomberg.com">彭博社 · 市场</source>
+      <description>&lt;p&gt;中文：Utopia Capital Management的创始人兼管理合伙人Alina Truhina表示，流向女性或女性创始人的风险投资“少得可怜”，而在新兴市场，这一数字甚至更低。“我们需要改变……
+原文：Alina Truhina, founder and managing…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：BLOOMBERG 报道 Utopia Capital Management 创始人兼管理合伙人 Alina Truhina 称流向女性创始人的风险投资“少得可怜”，新兴市场更低；&lt;/p&gt;&lt;p&gt;事实：这是单一受访者观点，摘要未给出具体统计数字或政策方案；&lt;/p&gt;&lt;p&gt;推断：报道指向风投资金配置中的性别差距议题，但缺乏量化依据；&lt;/p&gt;&lt;p&gt;影响：可能推动对女性创始人融资难度的讨论，但短期不构成可交易事件；&lt;/p&gt;&lt;p&gt;验证：需查阅原始采访全文及风投行业性别配置统计数据。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜Utopia Capital Management｜公司｜中性｜不明｜置信 40/100：受访机构为观点来源，非经营或财务事件&lt;/p&gt;&lt;p&gt;间接｜风险投资行业｜行业｜中性｜长期｜置信 35/100：若资金配置讨论转化为实践，才影响女性创始人融资环境&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 35/100｜暂无独立互证；仅一条 Bloomberg 采访摘要，无数据与第三方来源（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 34/100｜影响 30 · 紧迫 15 · 新颖 30 · 证据 35 · 新鲜 100 · 自选 0；行业议题性报道，无具体数据或政策变化&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Fed Hawkishness Is Peaking and Looks Priced In: Taking Stock｜中文：美联储的鹰派立场已达顶峰，且似乎已反映在价格中：总结回顾</title>
+      <link>https://www.bloomberg.com/news/articles/2026-12-09/fed-hawkishness-is-peaking-and-looks-priced-in-taking-stock</link>
+      <guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-12-09/fed-hawkishness-is-peaking-and-looks-priced-in-taking-stock</guid>
+      <pubDate>Wed, 09 Dec 2026 07:16:08 +0000</pubDate>
+      <category>全球市场与要闻</category>
+      <source url="https://bloomberg.com">彭博社 · 市场</source>
+      <description>&lt;p&gt;中文：对美国货币政策收紧的担忧可能已达到顶峰，特别是在考虑到在今天会议召开前，股市的估值下调幅度之大前所未有
+原文：The worries about tight US monetary policy are probably at a peak, especially cons…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：BLOOMBERG 评论称对美联储紧缩的担忧可能见顶，股市在会议前估值下调幅度罕见；&lt;/p&gt;&lt;p&gt;事实：这是媒体评论观点，摘要未给出具体估值数据或政策信号；&lt;/p&gt;&lt;p&gt;推断：报道认为鹰派预期已被市场消化，但属分析判断而非事实；&lt;/p&gt;&lt;p&gt;影响：若预期成立，利率敏感资产波动可能缓和，但需会议结果验证；&lt;/p&gt;&lt;p&gt;验证：需对照 FOMC 决议、点阵图及市场估值指标。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜美联储｜机构｜中性｜短期｜置信 45/100：报道围绕 FOMC 会议前的政策预期展开&lt;/p&gt;&lt;p&gt;间接｜美国股市｜资产｜不确定｜短期｜置信 40/100：估值下调与鹰派预期定价的判断需会议结果验证&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 40/100｜暂无独立互证；仅一条 Bloomberg 评论摘要，无具体数据支撑（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 55/100｜影响 45 · 紧迫 50 · 新颖 30 · 证据 40 · 新鲜 100 · 自选 65；涉及美联储会议前的市场预期判断，时效性较强但为评论观点&lt;/p&gt;&lt;p&gt;关注命中：主题：美联储与美元利率&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>华硕11月销售额960.6亿元台币，同比增长43.6％</title>
+      <link>https://news.10jqka.com.cn/20261209/c682695997.shtml</link>
+      <guid isPermaLink="true">https://news.10jqka.com.cn/20261209/c682695997.shtml</guid>
+      <pubDate>Wed, 09 Dec 2026 07:16:04 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://10jqka.com.cn">同花顺 · 实时财经新闻</source>
+      <description>&lt;p&gt;华硕11月销售额960.6亿元台币，同比增长43.6％。&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：同花顺快讯称华硕11月销售额960.6亿元台币，同比增长43.6%；&lt;/p&gt;&lt;p&gt;事实：仅提供单月营收与同比增速，无利润、区域或产品结构信息；&lt;/p&gt;&lt;p&gt;推断：营收同比高增显示当月出货或需求较强，但单月数据不足以判断趋势；&lt;/p&gt;&lt;p&gt;影响：对华硕及相关 PC/硬件供应链构成短期正面信号，需结合后续月度数据；&lt;/p&gt;&lt;p&gt;验证：核对华硕官方月度营收公告及同比基数。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜华硕｜公司｜正面｜短期｜置信 55/100：单月营收同比高增直接反映公司销售表现&lt;/p&gt;&lt;p&gt;间接｜PC及硬件供应链｜行业｜不确定｜短期｜置信 30/100：需确认增长来自哪些产品线才能判断供应链传导&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 50/100｜暂无独立互证；仅一条快讯，未附官方公告链接（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 46/100｜影响 45 · 紧迫 40 · 新颖 35 · 证据 50 · 新鲜 100 · 自选 0；单月营收数据具体，但缺乏结构性信息&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>CPI缺席、鹰派不缺：美联储会否在1月继续收紧？</title>
+      <link>https://wallstreetcn.com/member/articles/3787590</link>
+      <guid isPermaLink="true">https://wallstreetcn.com/member/articles/3787590</guid>
+      <pubDate>Wed, 09 Dec 2026 07:06:33 +0000</pubDate>
+      <category>中文财经深度</category>
+      <source url="https://wallstreetcn.com">华尔街见闻 · 要闻文章</source>
+      <description>&lt;p&gt;北京时间12月10日凌晨，美联储将公布12月份FOMC利率决议。鉴于加息25个基点已无悬念，市场当前的关注焦点已转向1月份是否会连续加息。 本次会议的另一特殊之处在于时点提前。会议由通常的15日左右前移至9日，使美联储在决策前无法获得11月CPI报告。受汽油价格下跌影响，11月整…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：华尔街见闻深度文章称美联储12月加息25个基点无悬念，焦点转向1月是否连续加息；会议提前至9日导致无法获得11月CPI；11月非农意外减少0.6万人，远低于预期9万人，前值下修7.8万人；&lt;/p&gt;&lt;p&gt;事实：上述为报道引述的数据与市场预期；&lt;/p&gt;&lt;p&gt;推断：就业走弱与CPI缺失使政策路径不确定性上升，但“1月继续收紧”属市场讨论而非定论；&lt;/p&gt;&lt;p&gt;影响：利率路径预期可能加大美债与美元短期波动；&lt;/p&gt;&lt;p&gt;验证：需对照 FOMC 声明、官方非农与 CPI 数据。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜美联储｜机构｜不确定｜短期｜置信 55/100：会议时点与数据缺失影响政策沟通与预期&lt;/p&gt;&lt;p&gt;间接｜美国国债｜资产｜双向｜短期｜置信 45/100：加息路径预期变化会传导至利率与债券价格&lt;/p&gt;&lt;p&gt;间接｜美元｜资产｜不确定｜短期｜置信 40/100：政策预期分歧可能加大汇率波动&lt;/p&gt;&lt;p&gt;证据与共识：报道引述多方｜强度 55/100｜报道内一致；文章整合市场预期与就业数据，但为单一媒体深度稿（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 68/100｜影响 65 · 紧迫 70 · 新颖 45 · 证据 55 · 新鲜 100 · 自选 65；涉及即将公布的 FOMC 决议与政策路径判断，时效性强&lt;/p&gt;&lt;p&gt;关注命中：主题：美联储与美元利率&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>农发行发行3年期债券，规模60亿元，发行利率1.3632%，预期1.3500%，投标倍数4.08倍，边际倍数2.28倍； 农发行发行5年期债券，规模50亿元，发行利率1.4244%，预期...</title>
+      <link>https://wallstreetcn.com/livenews/3212616</link>
+      <guid isPermaLink="true">https://wallstreetcn.com/livenews/3212616</guid>
+      <pubDate>Wed, 09 Dec 2026 07:06:00 +0000</pubDate>
       <category>中文财经快讯</category>
       <source url="https://wallstreetcn.com">华尔街见闻 · 要闻快讯</source>
-      <description>华尔街延长交易时间受到亚洲投资者欢迎，周一首个交易时段，部分金融机构的交易活动超出预期。星展集团旗下各财富管理客群的交易量，超过该行原先预估首日交易量的两倍。韩国券商Toss Securities Co.表示，首个交易时段的投资者参与情况符合其预期。首日交易也初步显示，美股在亚洲…</description>
+      <description>&lt;p&gt;农发行发行3年期债券，规模60亿元，发行利率1.3632%，预期1.3500%，投标倍数4.08倍，边际倍数2.28倍； 农发行发行5年期债券，规模50亿元，发行利率1.4244%，预期1.4400%，投标倍数5.51倍，边际倍数2.48倍； 农发行发行10年期债券，规模70亿元…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：农发行发行3年、5年、10年期债券，规模分别为60亿、50亿、70亿元；3年期利率1.3632%高于预期1.3500%，5年期1.4244%低于预期1.4400%，10年期1.6658%低于预期1.6800%；投标倍数分别为4.08、5.51、4.29倍；&lt;/p&gt;&lt;p&gt;事实：上述为 qeubee 终端数据；&lt;/p&gt;&lt;p&gt;推断：中长端需求较强、短端略不及预期，显示配置需求整体尚可；&lt;/p&gt;&lt;p&gt;影响：反映政策性金融债发行市场情绪，对利率债曲线有参考意义；&lt;/p&gt;&lt;p&gt;验证：核对农发行发行公告与中标结果。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜中国农业发展银行｜机构｜中性｜短期｜置信 55/100：发行人为债券直接主体，利率与倍数反映需求&lt;/p&gt;&lt;p&gt;间接｜中国利率债市场｜资产｜中性｜短期｜置信 45/100：发行结果可作为债市配置情绪的参考&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 55/100｜暂无独立互证；仅一条快讯引述 qeubee 终端数据，未附官方公告（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 43/100｜影响 40 · 紧迫 35 · 新颖 25 · 证据 55 · 新鲜 100 · 自选 0；常规政策性金融债发行数据，信息具体但影响面有限&lt;/p&gt;</description>
     </item>
     <item>
-      <title>国防部：反对任何无端渲染所谓“中国太空威胁”的行为</title>
-      <link>https://wallstreetcn.com/livenews/3211994</link>
-      <guid isPermaLink="true">https://wallstreetcn.com/livenews/3211994</guid>
-      <pubDate>Tue, 08 Dec 2026 07:08:39 +0000</pubDate>
-      <category>中文财经快讯</category>
-      <source url="https://wallstreetcn.com">华尔街见闻 · A 股快讯</source>
-      <description>12月8日下午，国防部新闻发言人蒋斌大校就近期涉军问题发布消息。 记者：有外媒报道称，今年10月中国在近地轨道实施太空武器试验，请问能否予以证实？美方称中方在太空使用武器的行为令人惊讶，天基武器的面纱已被揭开；有分析认为，中方此举是针对美方今年9月宣称拥有太空武器而进行的回应。请…</description>
-    </item>
-    <item>
-      <title>German Production Slumps the Most Since 2024 on Car Woes｜中文：受汽车行业困境影响，德国工业产值创 2024 年以来最大跌幅</title>
-      <link>https://www.bloomberg.com/news/articles/2026-12-08/german-production-slumps-most-since-2024-on-car-industry-woes</link>
-      <guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-12-08/german-production-slumps-most-since-2024-on-car-industry-woes</guid>
-      <pubDate>Tue, 08 Dec 2026 07:08:21 +0000</pubDate>
-      <category>全球市场与要闻</category>
-      <source url="https://bloomberg.com">彭博社 · 经济</source>
-      <description>中文：德国工业生产录得2年半以来的最大降幅，为欧洲最大经济体的第四季度开局蒙上阴影
-原文：German industrial production declined the most in 2 1/2 years, a dismal start to the final quar…</description>
+      <title>逆势涨停潮！资金抢跑</title>
+      <link>https://www.gelonghui.com/p/7707496</link>
+      <guid isPermaLink="true">https://www.gelonghui.com/p/7707496</guid>
+      <pubDate>Wed, 09 Dec 2026 07:04:52 +0000</pubDate>
+      <category>中文财经深度</category>
+      <source url="https://gelonghui.com">格隆汇 · 推荐</source>
+      <description>&lt;p&gt;提前押注 12月9日，A股整体震荡调整，半日成交额9115亿元。 但旅游酒店板块逆势拉升，西藏旅游、华天酒店午后涨停，此前西安饮食、峨眉山A已先后封板，陕西旅游、曲江文旅、九华旅游跟涨。 西安饮食迎来6天4板，截至上午收盘封单仍逾22万手，前一天，这只股票已经一字涨停拿下2连板，…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：GELONGHUI报道A股震荡调整中旅游酒店板块逆势拉升，西安饮食6天4板、封单逾22万手，西藏旅游、华天酒店等涨停，并提及政策与行业数据密集落地。&lt;/p&gt;&lt;p&gt;事实：报道给出具体个股涨停与封单数据，半日成交额9115亿元；但摘要未展开具体政策内容与行业数据。&lt;/p&gt;&lt;p&gt;推断：资金可能围绕年底消费与旅游政策预期进行题材轮动，封单规模显示短期博弈情绪较强。&lt;/p&gt;&lt;p&gt;影响：旅游酒店板块短期情绪面偏正面，但个股连板后波动风险上升。&lt;/p&gt;&lt;p&gt;验证：需核对交易所涨停与封单数据、后续政策文件原文及板块成交持续性。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜旅游酒店板块｜行业｜正面｜短期｜置信 60/100：报道显示板块逆势拉升且多股涨停，情绪面直接受益，但持续性依赖政策与资金跟进&lt;/p&gt;&lt;p&gt;直接｜西安饮食｜公司｜双向｜短期｜置信 55/100：6天4板且封单较大，短期资金关注度高，但连板后回调风险同样存在&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 45/100｜暂无独立互证；仅一个RSS来源，个股数据未与其他来源交叉核对（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 60/100｜影响 45 · 紧迫 55 · 新颖 40 · 证据 45 · 新鲜 100 · 自选 80；涉及具体涨停个股与板块异动，短期交易关注度较高但缺乏政策细节&lt;/p&gt;&lt;p&gt;关注命中：行业：消费&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
