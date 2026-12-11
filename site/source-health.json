@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10T11:11:15+00:00",
+  "checked": "2026-12-11T11:57:48+00:00",
   "providers": [
     "direct",
     "rsshub",
@@ -10,12 +10,10 @@
   "summary": {
     "ok": 24,
     "total": 25,
-    "items": 225,
+    "items": 220,
     "by_provider": {
       "direct": 2,
-      "rsshub": 19,
-      "bridge": 1,
-      "mirror": 1,
+      "rsshub": 21,
       "native": 1
     }
   },
@@ -66,7 +64,7 @@
       "group": "flash",
       "ok": true,
       "provider": "direct",
-      "count": 11,
+      "count": 9,
       "error": "",
       "attempts": [
         {
@@ -83,7 +81,7 @@
       "group": "flash",
       "ok": true,
       "provider": "rsshub",
-      "count": 9,
+      "count": 11,
       "error": "",
       "attempts": [
         {
@@ -106,7 +104,7 @@
       "group": "flash",
       "ok": true,
       "provider": "rsshub",
-      "count": 12,
+      "count": 11,
       "error": "",
       "attempts": [
         {
@@ -157,7 +155,7 @@
       "group": "depth",
       "ok": true,
       "provider": "rsshub",
-      "count": 11,
+      "count": 12,
       "error": "",
       "attempts": [
         {
@@ -207,37 +205,13 @@
       "name": "格隆汇 · 日热文",
       "group": "depth",
       "ok": true,
-      "provider": "bridge",
+      "provider": "rsshub",
       "count": 10,
       "error": "",
       "attempts": [
         {
           "provider": "rsshub",
           "label": "https://rsshub.rss.tips",
-          "ok": false,
-          "error": "HTTP Error 502: Bad Gateway"
-        },
-        {
-          "provider": "mirror",
-          "label": "https://rsshub.cups.moe",
-          "ok": false,
-          "error": "XML 解析失败：syntax error: line 1, column 0"
-        },
-        {
-          "provider": "mirror",
-          "label": "https://rsshub.app",
-          "ok": false,
-          "error": "HTTP Error 403: Forbidden"
-        },
-        {
-          "provider": "mirror",
-          "label": "https://rsshub.isrss.com",
-          "ok": false,
-          "error": "The read operation timed out"
-        },
-        {
-          "provider": "bridge",
-          "label": "RSS-Bridge rss-bridge.org/bridge01",
           "ok": true,
           "error": ""
         }
@@ -282,19 +256,13 @@
       "name": "华尔街见闻 · 港股快讯",
       "group": "flash",
       "ok": true,
-      "provider": "mirror",
-      "count": 10,
+      "provider": "rsshub",
+      "count": 11,
       "error": "",
       "attempts": [
         {
           "provider": "rsshub",
           "label": "https://rsshub.rss.tips",
-          "ok": false,
-          "error": "The read operation timed out"
-        },
-        {
-          "provider": "mirror",
-          "label": "https://rsshub.cups.moe",
           "ok": true,
           "error": ""
         }
@@ -306,7 +274,7 @@
       "group": "global",
       "ok": true,
       "provider": "native",
-      "count": 7,
+      "count": 2,
       "error": "",
       "attempts": [
         {
@@ -323,7 +291,7 @@
       "group": "global",
       "ok": true,
       "provider": "rsshub",
-      "count": 2,
+      "count": 3,
       "error": "",
       "attempts": [
         {
@@ -375,7 +343,7 @@
       "ok": false,
       "provider": "",
       "count": 0,
-      "error": "rsshub/https://rsshub.rss.tips: 解析出 20 条，7 天窗口内 0 条；mirror/https://rsshub.cups.moe: 解析出 20 条，7 天窗口内 0 条；mirror/https://rsshub.app: HTTP Error 403: Forbidden",
+      "error": "rsshub/https://rsshub.rss.tips: 解析出 20 条，7 天窗口内 0 条；mirror/https://rsshub.cups.moe: XML 解析失败：syntax error: line 1, column 0；mirror/https://rsshub.app: HTTP Error 403: Forbidden",
       "attempts": [
         {
           "provider": "rsshub",
@@ -387,7 +355,7 @@
           "provider": "mirror",
           "label": "https://rsshub.cups.moe",
           "ok": false,
-          "error": "解析出 20 条，窗口内 0 条"
+          "error": "XML 解析失败：syntax error: line 1, column 0"
         },
         {
           "provider": "mirror",
@@ -433,7 +401,7 @@
       "group": "politics",
       "ok": true,
       "provider": "rsshub",
-      "count": 2,
+      "count": 1,
       "error": "",
       "attempts": [
         {
@@ -501,7 +469,7 @@
       "group": "thought",
       "ok": true,
       "provider": "rsshub",
-      "count": 4,
+      "count": 3,
       "error": "",
       "attempts": [
         {
