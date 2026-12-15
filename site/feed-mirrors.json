@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14T10:47:22+00:00",
+  "checked": "2026-12-15T16:47:24+00:00",
   "ok": 28,
   "total": 28,
   "results": [
@@ -7,19 +7,19 @@
       "url": "https://k-macao.github.io/04-kindle/site/news.xml",
       "ok": true,
       "status": 200,
-      "bytes": 266525,
-      "items": 103,
+      "bytes": 379121,
+      "items": 137,
       "error": "",
       "koreader": {
         "ok": true,
         "notes": [],
-        "content_length": "266525",
-        "bytes": 266525,
+        "content_length": "379121",
+        "bytes": 379121,
         "content_encoding": "",
         "transfer_encoding": "",
         "content_type": "application/xml",
         "issuer": "Let's Encrypt",
-        "seconds": 0.314
+        "seconds": 0.06
       },
       "key": "pages/news.xml",
       "label": "GitHub Pages · news.xml"
@@ -28,19 +28,19 @@
       "url": "https://k-macao.github.io/04-kindle/site/news-lite.xml",
       "ok": true,
       "status": 200,
-      "bytes": 149391,
+      "bytes": 152377,
       "items": 60,
       "error": "",
       "koreader": {
         "ok": true,
         "notes": [],
-        "content_length": "149391",
-        "bytes": 149391,
+        "content_length": "152377",
+        "bytes": 152377,
         "content_encoding": "",
         "transfer_encoding": "",
         "content_type": "application/xml",
         "issuer": "Let's Encrypt",
-        "seconds": 0.168
+        "seconds": 0.071
       },
       "key": "pages/news-lite.xml",
       "label": "GitHub Pages · news-lite.xml"
@@ -49,19 +49,19 @@
       "url": "https://k-macao.github.io/04-kindle/site/news-test.xml",
       "ok": true,
       "status": 200,
-      "bytes": 8764,
+      "bytes": 10058,
       "items": 3,
       "error": "",
       "koreader": {
         "ok": true,
         "notes": [],
-        "content_length": "8764",
-        "bytes": 8764,
+        "content_length": "10058",
+        "bytes": 10058,
         "content_encoding": "",
         "transfer_encoding": "",
         "content_type": "application/xml",
         "issuer": "Let's Encrypt",
-        "seconds": 0.089
+        "seconds": 0.04
       },
       "key": "pages/news-test.xml",
       "label": "GitHub Pages · news-test.xml"
@@ -82,7 +82,7 @@
         "transfer_encoding": "",
         "content_type": "application/xml",
         "issuer": "Let's Encrypt",
-        "seconds": 0.107
+        "seconds": 0.083
       },
       "key": "pages/eqn-news.xml",
       "label": "GitHub Pages · eqn-news.xml"
@@ -91,19 +91,19 @@
       "url": "https://raw.githubusercontent.com/k-macao/04-kindle/main/site/news.xml",
       "ok": true,
       "status": 200,
-      "bytes": 379121,
-      "items": 137,
+      "bytes": 515410,
+      "items": 195,
       "error": "",
       "koreader": {
         "ok": true,
         "notes": [],
-        "content_length": "379121",
-        "bytes": 379121,
+        "content_length": "515410",
+        "bytes": 515410,
         "content_encoding": "",
         "transfer_encoding": "",
         "content_type": "text/plain; charset=utf-8",
         "issuer": "Let's Encrypt",
-        "seconds": 0.202
+        "seconds": 0.156
       },
       "key": "raw/news.xml",
       "label": "raw.githubusercontent.com · news.xml"
@@ -112,19 +112,19 @@
       "url": "https://raw.githubusercontent.com/k-macao/04-kindle/main/site/news-lite.xml",
       "ok": true,
       "status": 200,
-      "bytes": 152377,
+      "bytes": 145227,
       "items": 60,
       "error": "",
       "koreader": {
         "ok": true,
         "notes": [],
-        "content_length": "152377",
-        "bytes": 152377,
+        "content_length": "145227",
+        "bytes": 145227,
         "content_encoding": "",
         "transfer_encoding": "",
         "content_type": "text/plain; charset=utf-8",
         "issuer": "Let's Encrypt",
-        "seconds": 0.19
+        "seconds": 0.09
       },
       "key": "raw/news-lite.xml",
       "label": "raw.githubusercontent.com · news-lite.xml"
@@ -133,19 +133,19 @@
       "url": "https://raw.githubusercontent.com/k-macao/04-kindle/main/site/news-test.xml",
       "ok": true,
       "status": 200,
-      "bytes": 10058,
+      "bytes": 9465,
       "items": 3,
       "error": "",
       "koreader": {
         "ok": true,
         "notes": [],
-        "content_length": "10058",
-        "bytes": 10058,
+        "content_length": "9465",
+        "bytes": 9465,
         "content_encoding": "",
         "transfer_encoding": "",
         "content_type": "text/plain; charset=utf-8",
         "issuer": "Let's Encrypt",
-        "seconds": 0.158
+        "seconds": 0.072
       },
       "key": "raw/news-test.xml",
       "label": "raw.githubusercontent.com · news-test.xml"
@@ -154,19 +154,19 @@
       "url": "https://raw.githubusercontent.com/k-macao/04-kindle/main/site/eqn-news.xml",
       "ok": true,
       "status": 200,
-      "bytes": 3356,
-      "items": 1,
+      "bytes": 8071,
+      "items": 3,
       "error": "",
       "koreader": {
         "ok": true,
         "notes": [],
-        "content_length": "3356",
-        "bytes": 3356,
+        "content_length": "8071",
+        "bytes": 8071,
         "content_encoding": "",
         "transfer_encoding": "",
         "content_type": "text/plain; charset=utf-8",
         "issuer": "Let's Encrypt",
-        "seconds": 0.135
+        "seconds": 0.075
       },
       "key": "raw/eqn-news.xml",
       "label": "raw.githubusercontent.com · eqn-news.xml"
@@ -175,19 +175,19 @@
       "url": "https://github.com/k-macao/04-kindle/releases/download/news-feed/news.xml",
       "ok": true,
       "status": 200,
-      "bytes": 379121,
-      "items": 137,
+      "bytes": 515410,
+      "items": 195,
       "error": "",
       "koreader": {
         "ok": true,
         "notes": [],
-        "content_length": "379121",
-        "bytes": 379121,
+        "content_length": "515410",
+        "bytes": 515410,
         "content_encoding": "",
         "transfer_encoding": "",
         "content_type": "application/octet-stream",
         "issuer": "Sectigo Limited",
-        "seconds": 0.337
+        "seconds": 2.902
       },
       "key": "release/news.xml",
       "label": "GitHub Release 资产 · news.xml"
@@ -196,19 +196,19 @@
       "url": "https://github.com/k-macao/04-kindle/releases/download/news-feed/news-lite.xml",
       "ok": true,
       "status": 200,
-      "bytes": 152377,
+      "bytes": 145227,
       "items": 60,
       "error": "",
       "koreader": {
         "ok": true,
         "notes": [],
-        "content_length": "152377",
-        "bytes": 152377,
+        "content_length": "145227",
+        "bytes": 145227,
         "content_encoding": "",
         "transfer_encoding": "",
         "content_type": "application/octet-stream",
         "issuer": "Sectigo Limited",
-        "seconds": 0.313
+        "seconds": 2.764
       },
       "key": "release/news-lite.xml",
       "label": "GitHub Release 资产 · news-lite.xml"
@@ -217,19 +217,19 @@
       "url": "https://github.com/k-macao/04-kindle/releases/download/news-feed/news-test.xml",
       "ok": true,
       "status": 200,
-      "bytes": 10058,
+      "bytes": 9465,
       "items": 3,
       "error": "",
       "koreader": {
         "ok": true,
         "notes": [],
-        "content_length": "10058",
-        "bytes": 10058,
+        "content_length": "9465",
+        "bytes": 9465,
         "content_encoding": "",
         "transfer_encoding": "",
         "content_type": "application/octet-stream",
         "issuer": "Sectigo Limited",
-        "seconds": 0.272
+        "seconds": 3.673
       },
       "key": "release/news-test.xml",
       "label": "GitHub Release 资产 · news-test.xml"
@@ -238,19 +238,19 @@
       "url": "https://github.com/k-macao/04-kindle/releases/download/news-feed/eqn-news.xml",
       "ok": true,
       "status": 200,
-      "bytes": 3356,
-      "items": 1,
+      "bytes": 8071,
+      "items": 3,
       "error": "",
       "koreader": {
         "ok": true,
         "notes": [],
-        "content_length": "3356",
-        "bytes": 3356,
+        "content_length": "8071",
+        "bytes": 8071,
         "content_encoding": "",
         "transfer_encoding": "",
         "content_type": "application/octet-stream",
         "issuer": "Sectigo Limited",
-        "seconds": 0.288
+        "seconds": 3.089
       },
       "key": "release/eqn-news.xml",
       "label": "GitHub Release 资产 · eqn-news.xml"
@@ -259,8 +259,8 @@
       "url": "https://cdn.jsdelivr.net/gh/k-macao/04-kindle@main/site/news.xml",
       "ok": true,
       "status": 200,
-      "bytes": 379121,
-      "items": 137,
+      "bytes": 515410,
+      "items": 195,
       "error": "",
       "koreader": {
         "ok": false,
@@ -268,12 +268,12 @@
           "Transfer-Encoding: chunked（LuaSocket 会把分块头算进正文）"
         ],
         "content_length": null,
-        "bytes": 379121,
+        "bytes": 515410,
         "content_encoding": "",
         "transfer_encoding": "chunked",
         "content_type": "application/xml",
         "issuer": "Sectigo Limited",
-        "seconds": 0.782
+        "seconds": 0.552
       },
       "key": "jsdelivr/news.xml",
       "label": "jsDelivr（Cloudflare） · news.xml"
@@ -282,7 +282,7 @@
       "url": "https://cdn.jsdelivr.net/gh/k-macao/04-kindle@main/site/news-lite.xml",
       "ok": true,
       "status": 200,
-      "bytes": 152377,
+      "bytes": 145227,
       "items": 60,
       "error": "",
       "koreader": {
@@ -291,12 +291,12 @@
           "Transfer-Encoding: chunked（LuaSocket 会把分块头算进正文）"
         ],
         "content_length": null,
-        "bytes": 152377,
+        "bytes": 145227,
         "content_encoding": "",
         "transfer_encoding": "chunked",
         "content_type": "application/xml",
         "issuer": "Sectigo Limited",
-        "seconds": 0.44
+        "seconds": 0.492
       },
       "key": "jsdelivr/news-lite.xml",
       "label": "jsDelivr（Cloudflare） · news-lite.xml"
@@ -305,7 +305,7 @@
       "url": "https://cdn.jsdelivr.net/gh/k-macao/04-kindle@main/site/news-test.xml",
       "ok": true,
       "status": 200,
-      "bytes": 10058,
+      "bytes": 9465,
       "items": 3,
       "error": "",
       "koreader": {
@@ -314,12 +314,12 @@
           "Transfer-Encoding: chunked（LuaSocket 会把分块头算进正文）"
         ],
         "content_length": null,
-        "bytes": 10058,
+        "bytes": 9465,
         "content_encoding": "",
         "transfer_encoding": "chunked",
         "content_type": "application/xml",
         "issuer": "Sectigo Limited",
-        "seconds": 0.54
+        "seconds": 0.404
       },
       "key": "jsdelivr/news-test.xml",
       "label": "jsDelivr（Cloudflare） · news-test.xml"
@@ -328,8 +328,8 @@
       "url": "https://cdn.jsdelivr.net/gh/k-macao/04-kindle@main/site/eqn-news.xml",
       "ok": true,
       "status": 200,
-      "bytes": 3356,
-      "items": 1,
+      "bytes": 8071,
+      "items": 3,
       "error": "",
       "koreader": {
         "ok": false,
@@ -337,12 +337,12 @@
           "Transfer-Encoding: chunked（LuaSocket 会把分块头算进正文）"
         ],
         "content_length": null,
-        "bytes": 3356,
+        "bytes": 8071,
         "content_encoding": "",
         "transfer_encoding": "chunked",
         "content_type": "application/xml",
         "issuer": "Sectigo Limited",
-        "seconds": 0.395
+        "seconds": 0.332
       },
       "key": "jsdelivr/eqn-news.xml",
       "label": "jsDelivr（Cloudflare） · eqn-news.xml"
@@ -351,19 +351,19 @@
       "url": "https://fastly.jsdelivr.net/gh/k-macao/04-kindle@main/site/news.xml",
       "ok": true,
       "status": 200,
-      "bytes": 379121,
-      "items": 137,
+      "bytes": 515410,
+      "items": 195,
       "error": "",
       "koreader": {
         "ok": true,
         "notes": [],
-        "content_length": "379121",
-        "bytes": 379121,
+        "content_length": "515410",
+        "bytes": 515410,
         "content_encoding": "",
         "transfer_encoding": "",
         "content_type": "application/xml",
         "issuer": "GlobalSign nv-sa",
-        "seconds": 3.082
+        "seconds": 0.631
       },
       "key": "jsdelivr-fastly/news.xml",
       "label": "jsDelivr（Fastly） · news.xml"
@@ -372,19 +372,19 @@
       "url": "https://fastly.jsdelivr.net/gh/k-macao/04-kindle@main/site/news-lite.xml",
       "ok": true,
       "status": 200,
-      "bytes": 152377,
+      "bytes": 145227,
       "items": 60,
       "error": "",
       "koreader": {
         "ok": true,
         "notes": [],
-        "content_length": "152377",
-        "bytes": 152377,
+        "content_length": "145227",
+        "bytes": 145227,
         "content_encoding": "",
         "transfer_encoding": "",
         "content_type": "application/xml",
         "issuer": "GlobalSign nv-sa",
-        "seconds": 0.4
+        "seconds": 0.485
       },
       "key": "jsdelivr-fastly/news-lite.xml",
       "label": "jsDelivr（Fastly） · news-lite.xml"
@@ -393,19 +393,19 @@
       "url": "https://fastly.jsdelivr.net/gh/k-macao/04-kindle@main/site/news-test.xml",
       "ok": true,
       "status": 200,
-      "bytes": 10058,
+      "bytes": 9465,
       "items": 3,
       "error": "",
       "koreader": {
         "ok": true,
         "notes": [],
-        "content_length": "10058",
-        "bytes": 10058,
+        "content_length": "9465",
+        "bytes": 9465,
         "content_encoding": "",
         "transfer_encoding": "",
         "content_type": "application/xml",
         "issuer": "GlobalSign nv-sa",
-        "seconds": 0.14
+        "seconds": 0.346
       },
       "key": "jsdelivr-fastly/news-test.xml",
       "label": "jsDelivr（Fastly） · news-test.xml"
@@ -414,19 +414,19 @@
       "url": "https://fastly.jsdelivr.net/gh/k-macao/04-kindle@main/site/eqn-news.xml",
       "ok": true,
       "status": 200,
-      "bytes": 3356,
-      "items": 1,
+      "bytes": 8071,
+      "items": 3,
       "error": "",
       "koreader": {
         "ok": true,
         "notes": [],
-        "content_length": "3356",
-        "bytes": 3356,
+        "content_length": "8071",
+        "bytes": 8071,
         "content_encoding": "",
         "transfer_encoding": "",
         "content_type": "application/xml",
         "issuer": "GlobalSign nv-sa",
-        "seconds": 0.301
+        "seconds": 0.111
       },
       "key": "jsdelivr-fastly/eqn-news.xml",
       "label": "jsDelivr（Fastly） · eqn-news.xml"
@@ -435,8 +435,8 @@
       "url": "https://gcore.jsdelivr.net/gh/k-macao/04-kindle@main/site/news.xml",
       "ok": true,
       "status": 200,
-      "bytes": 379121,
-      "items": 137,
+      "bytes": 515410,
+      "items": 195,
       "error": "",
       "koreader": {
         "ok": false,
@@ -444,12 +444,12 @@
           "Transfer-Encoding: chunked（LuaSocket 会把分块头算进正文）"
         ],
         "content_length": null,
-        "bytes": 379121,
+        "bytes": 515410,
         "content_encoding": "",
         "transfer_encoding": "chunked",
         "content_type": "application/xml",
         "issuer": "Sectigo Limited",
-        "seconds": 0.464
+        "seconds": 0.384
       },
       "key": "jsdelivr-gcore/news.xml",
       "label": "jsDelivr（Gcore） · news.xml"
@@ -458,7 +458,7 @@
       "url": "https://gcore.jsdelivr.net/gh/k-macao/04-kindle@main/site/news-lite.xml",
       "ok": true,
       "status": 200,
-      "bytes": 152377,
+      "bytes": 145227,
       "items": 60,
       "error": "",
       "koreader": {
@@ -467,12 +467,12 @@
           "Transfer-Encoding: chunked（LuaSocket 会把分块头算进正文）"
         ],
         "content_length": null,
-        "bytes": 152377,
+        "bytes": 145227,
         "content_encoding": "",
         "transfer_encoding": "chunked",
         "content_type": "application/xml",
         "issuer": "Sectigo Limited",
-        "seconds": 0.229
+        "seconds": 0.518
       },
       "key": "jsdelivr-gcore/news-lite.xml",
       "label": "jsDelivr（Gcore） · news-lite.xml"
@@ -481,7 +481,7 @@
       "url": "https://gcore.jsdelivr.net/gh/k-macao/04-kindle@main/site/news-test.xml",
       "ok": true,
       "status": 200,
-      "bytes": 10058,
+      "bytes": 9465,
       "items": 3,
       "error": "",
       "koreader": {
@@ -490,12 +490,12 @@
           "Transfer-Encoding: chunked（LuaSocket 会把分块头算进正文）"
         ],
         "content_length": null,
-        "bytes": 10058,
+        "bytes": 9465,
         "content_encoding": "",
         "transfer_encoding": "chunked",
         "content_type": "application/xml",
         "issuer": "Sectigo Limited",
-        "seconds": 0.353
+        "seconds": 0.175
       },
       "key": "jsdelivr-gcore/news-test.xml",
       "label": "jsDelivr（Gcore） · news-test.xml"
@@ -504,76 +504,7 @@
       "url": "https://gcore.jsdelivr.net/gh/k-macao/04-kindle@main/site/eqn-news.xml",
       "ok": true,
       "status": 200,
-      "bytes": 3356,
-      "items": 1,
-      "error": "",
-      "koreader": {
-        "ok": false,
-        "notes": [
-          "Transfer-Encoding: chunked（LuaSocket 会把分块头算进正文）"
-        ],
-        "content_length": null,
-        "bytes": 3356,
-        "content_encoding": "",
-        "transfer_encoding": "chunked",
-        "content_type": "application/xml",
-        "issuer": "Sectigo Limited",
-        "seconds": 0.451
-      },
-      "key": "jsdelivr-gcore/eqn-news.xml",
-      "label": "jsDelivr（Gcore） · eqn-news.xml"
-    },
-    {
-      "url": "https://testingcf.jsdelivr.net/gh/k-macao/04-kindle@main/site/news.xml",
-      "ok": true,
-      "status": 200,
-      "bytes": 379121,
-      "items": 137,
-      "error": "",
-      "koreader": {
-        "ok": false,
-        "notes": [
-          "Transfer-Encoding: chunked（LuaSocket 会把分块头算进正文）"
-        ],
-        "content_length": null,
-        "bytes": 379121,
-        "content_encoding": "",
-        "transfer_encoding": "chunked",
-        "content_type": "application/xml",
-        "issuer": "Sectigo Limited",
-        "seconds": 0.372
-      },
-      "key": "jsdelivr-testingcf/news.xml",
-      "label": "jsDelivr（TestingCF） · news.xml"
-    },
-    {
-      "url": "https://testingcf.jsdelivr.net/gh/k-macao/04-kindle@main/site/news-lite.xml",
-      "ok": true,
-      "status": 200,
-      "bytes": 152377,
-      "items": 60,
-      "error": "",
-      "koreader": {
-        "ok": false,
-        "notes": [
-          "Transfer-Encoding: chunked（LuaSocket 会把分块头算进正文）"
-        ],
-        "content_length": null,
-        "bytes": 152377,
-        "content_encoding": "",
-        "transfer_encoding": "chunked",
-        "content_type": "application/xml",
-        "issuer": "Sectigo Limited",
-        "seconds": 0.323
-      },
-      "key": "jsdelivr-testingcf/news-lite.xml",
-      "label": "jsDelivr（TestingCF） · news-lite.xml"
-    },
-    {
-      "url": "https://testingcf.jsdelivr.net/gh/k-macao/04-kindle@main/site/news-test.xml",
-      "ok": true,
-      "status": 200,
-      "bytes": 10058,
+      "bytes": 8071,
       "items": 3,
       "error": "",
       "koreader": {
@@ -582,12 +513,81 @@
           "Transfer-Encoding: chunked（LuaSocket 会把分块头算进正文）"
         ],
         "content_length": null,
-        "bytes": 10058,
+        "bytes": 8071,
         "content_encoding": "",
         "transfer_encoding": "chunked",
         "content_type": "application/xml",
         "issuer": "Sectigo Limited",
-        "seconds": 0.248
+        "seconds": 0.159
+      },
+      "key": "jsdelivr-gcore/eqn-news.xml",
+      "label": "jsDelivr（Gcore） · eqn-news.xml"
+    },
+    {
+      "url": "https://testingcf.jsdelivr.net/gh/k-macao/04-kindle@main/site/news.xml",
+      "ok": true,
+      "status": 200,
+      "bytes": 515410,
+      "items": 195,
+      "error": "",
+      "koreader": {
+        "ok": false,
+        "notes": [
+          "Transfer-Encoding: chunked（LuaSocket 会把分块头算进正文）"
+        ],
+        "content_length": null,
+        "bytes": 515410,
+        "content_encoding": "",
+        "transfer_encoding": "chunked",
+        "content_type": "application/xml",
+        "issuer": "Sectigo Limited",
+        "seconds": 0.357
+      },
+      "key": "jsdelivr-testingcf/news.xml",
+      "label": "jsDelivr（TestingCF） · news.xml"
+    },
+    {
+      "url": "https://testingcf.jsdelivr.net/gh/k-macao/04-kindle@main/site/news-lite.xml",
+      "ok": true,
+      "status": 200,
+      "bytes": 145227,
+      "items": 60,
+      "error": "",
+      "koreader": {
+        "ok": false,
+        "notes": [
+          "Transfer-Encoding: chunked（LuaSocket 会把分块头算进正文）"
+        ],
+        "content_length": null,
+        "bytes": 145227,
+        "content_encoding": "",
+        "transfer_encoding": "chunked",
+        "content_type": "application/xml",
+        "issuer": "Sectigo Limited",
+        "seconds": 0.168
+      },
+      "key": "jsdelivr-testingcf/news-lite.xml",
+      "label": "jsDelivr（TestingCF） · news-lite.xml"
+    },
+    {
+      "url": "https://testingcf.jsdelivr.net/gh/k-macao/04-kindle@main/site/news-test.xml",
+      "ok": true,
+      "status": 200,
+      "bytes": 9465,
+      "items": 3,
+      "error": "",
+      "koreader": {
+        "ok": false,
+        "notes": [
+          "Transfer-Encoding: chunked（LuaSocket 会把分块头算进正文）"
+        ],
+        "content_length": null,
+        "bytes": 9465,
+        "content_encoding": "",
+        "transfer_encoding": "chunked",
+        "content_type": "application/xml",
+        "issuer": "Sectigo Limited",
+        "seconds": 0.322
       },
       "key": "jsdelivr-testingcf/news-test.xml",
       "label": "jsDelivr（TestingCF） · news-test.xml"
@@ -596,8 +596,8 @@
       "url": "https://testingcf.jsdelivr.net/gh/k-macao/04-kindle@main/site/eqn-news.xml",
       "ok": true,
       "status": 200,
-      "bytes": 3356,
-      "items": 1,
+      "bytes": 8071,
+      "items": 3,
       "error": "",
       "koreader": {
         "ok": false,
@@ -605,12 +605,12 @@
           "Transfer-Encoding: chunked（LuaSocket 会把分块头算进正文）"
         ],
         "content_length": null,
-        "bytes": 3356,
+        "bytes": 8071,
         "content_encoding": "",
         "transfer_encoding": "chunked",
         "content_type": "application/xml",
         "issuer": "Sectigo Limited",
-        "seconds": 0.352
+        "seconds": 0.326
       },
       "key": "jsdelivr-testingcf/eqn-news.xml",
       "label": "jsDelivr（TestingCF） · eqn-news.xml"
