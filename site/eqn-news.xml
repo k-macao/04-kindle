@@ -4,19 +4,28 @@
     <title>方程式新闻</title>
     <link>https://eqn.news/</link>
     <atom:link href="https://raw.githubusercontent.com/k-macao/04-kindle/main/site/eqn-news.xml" rel="self" type="application/rss+xml"/>
-    <description>每天 07:00（北京时间）从 RSSHub 抓取并合并的财经、政治与哲学思想新闻，英文条目附中文译文，本次 1 条。</description>
+    <description>每天 07:00（北京时间）从 RSSHub 抓取并合并的财经、政治与哲学思想新闻，英文条目附中文译文，本次 2 条。 本期 AI 线索分析未生成（分析接口调用失败），只保留原文与中文译文。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 16 Dec 2026 10:17:44 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:12:53 +0000</lastBuildDate>
     <generator>04-kindle tools/build_feed.py</generator>
     <ttl>60</ttl>
     <item>
-      <title>【方程式新闻】Binance将于2026年12月16日下架PNUT</title>
-      <link>https://eqn.news/main/22965</link>
-      <guid isPermaLink="true">https://eqn.news/main/22965</guid>
-      <pubDate>Tue, 15 Dec 2026 17:13:05 +0000</pubDate>
+      <title>【方程式新闻】NOT、AEON、COOKIE 新增交易支持公告</title>
+      <link>https://eqn.news/main/23375</link>
+      <guid isPermaLink="true">https://eqn.news/main/23375</guid>
+      <pubDate>Thu, 17 Dec 2026 02:30:12 +0000</pubDate>
       <category>全球市场与要闻</category>
       <source url="https://eqn.news">方程式新闻 · 加密快讯</source>
-      <description>&lt;p&gt;Binance将于2026年12月16日下架PNUT AI 摘要 • 12-16 12:00 (UTC) 下架 PNUT（Peanut the Squirrel）全部现货交易对并停止交易，所有挂单自动撤销，现货交易机器人服务同时终止。 • 现货跟单将于 12-16 11:00 (UTC) 下架 PNUT 交易对，届时未处理资产按市价强制卖出，无法卖出的部分转入现货账户。 • 12-15 17:00 (UTC) 后 PNUT 充值不再入账…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：方程式新闻关于Binance下架PNUT的报道；&lt;/p&gt;&lt;p&gt;事实：Binance将于2026年12月16日12:00（UTC）下架PNUT全部现货交易对并停止交易，挂单自动撤销，现货交易机器人服务终止；现货跟单于12月16日11:00（UTC）下架PNUT交易对，未处理资产按市价强制卖出，无法卖出的转入现货账户；12月15日17:00（UTC）后PNUT充值不再入账；&lt;/p&gt;&lt;p&gt;推断：下架将显著削弱PNUT在主要交易所的流动性与可交易性，强制卖出可能带来短期抛压；&lt;/p&gt;&lt;p&gt;影响：PNUT持有者面临流动性与价格风险，相关交易机器人及跟单用户需处理资产；&lt;/p&gt;&lt;p&gt;验证：核对Binance官方公告原文及PNUT其他交易所挂牌情况。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜PNUT｜资产｜负面｜短期｜置信 75/100：Binance下架全部现货交易对并强制卖出未处理资产，直接削弱流动性与可交易性&lt;/p&gt;&lt;p&gt;直接｜Binance｜公司｜中性｜短期｜置信 60/100：交易所执行下架与资产处理流程，对平台整体影响有限&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 60/100｜暂无独立互证；仅方程式新闻一条RSS，未附Binance官方公告链接，需以官方公告核验（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：总分 64/100｜影响 55 · 紧迫 80 · 新颖 50 · 证据 60 · 新鲜 65 · 自选 80；下架与强制卖出时点临近，对持有者操作时效要求高&lt;/p&gt;&lt;p&gt;关注命中：行业：人工智能&lt;/p&gt;</description>
+      <description>NOT、AEON、COOKIE 新增交易支持公告 AI 摘要 • 12-17 13:00 (KST) NOT 上线 KRW、USDT 市场，网络为 The Open Network，充提在公告发布后 1 小时内开放。 • 12-17 14:00 (KST) AEON、COOKIE 上线 BTC、USDT 市场，两者网络均为 BNB Smart Chain，充提在公告发布后 2 小时内开放。 • 上线后约 5 分钟内禁止买入，并限制低于前…</description>
+    </item>
+    <item>
+      <title>【方程式新闻】AI LABS COGNITION 收购加密货币审计公司 ZELLIC：TechCrunch</title>
+      <link>https://eqn.news/main/23310</link>
+      <guid isPermaLink="true">https://eqn.news/main/23310</guid>
+      <pubDate>Wed, 16 Dec 2026 18:09:40 +0000</pubDate>
+      <category>全球市场与要闻</category>
+      <source url="https://eqn.news">方程式新闻 · 加密快讯</source>
+      <description>AI LABS COGNITION 收购加密货币审计公司 ZELLIC：TechCrunch AI 信息总览 AI编程公司Cognition于10月26日升级了Devin Security。两天后，它又收购了代码安全公司Corridor。（Cognition、TechCrunch） 完整内容：https://eqn.news/main/23310 AI 生成，仅供参考</description>
     </item>
   </channel>
 </rss>
