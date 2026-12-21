@@ -4,38 +4,36 @@
     <title>004 新闻订阅（连通性测试）</title>
     <link>https://github.com/k-macao/04-kindle</link>
     <atom:link href="https://raw.githubusercontent.com/k-macao/04-kindle/main/site/news-test.xml" rel="self" type="application/rss+xml"/>
-    <description>每天 07:00（北京时间）从 RSSHub 抓取并合并的财经、政治与哲学思想新闻，英文条目附中文译文，本次 3 条。 AI 已按资产影响、证据、新鲜度与自选相关性将 3 条每日精选置顶。</description>
+    <description>每天 07:00（北京时间）从 RSSHub 抓取并合并的财经、政治与哲学思想新闻，英文条目附中文译文，本次 3 条。 本期 AI 线索分析未生成（分析接口调用失败），只保留原文与中文译文。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 20 Dec 2026 01:52:22 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 02:03:13 +0000</lastBuildDate>
     <generator>04-kindle tools/build_feed.py</generator>
     <ttl>60</ttl>
     <item>
-      <title>【精选01·75】汇丰银行、宜家等178个机构官网被注入恶意代码，攻击者钱包已收到加密货币，国安部：警惕正牌官网藏“毒”</title>
-      <link>https://finance.sina.com.cn/wm/2026-12-20/doc-inketuut9776933.shtml</link>
-      <guid isPermaLink="true">https://finance.sina.com.cn/wm/2026-12-20/doc-inketuut9776933.shtml</guid>
-      <pubDate>Sun, 20 Dec 2026 00:42:18 +0000</pubDate>
+      <title>A股CRO板块持续上扬，义翘神州涨超18%，皓元医药、近岸蛋白涨超10%，万邦医药、南模生物、百奥赛图等纷纷上涨。</title>
+      <link>https://flash.jin10.com/detail/20261221095546394800</link>
+      <guid isPermaLink="true">https://flash.jin10.com/detail/20261221095546394800</guid>
+      <pubDate>Mon, 21 Dec 2026 01:55:46 +0000</pubDate>
       <category>中文财经快讯</category>
-      <source url="https://sina.com.cn">新浪 · 股市滚动</source>
-      <description>&lt;p&gt;来源：财联社 据国家安全部，近日，有攻击者利用网站优化平台Optimizely的漏洞，向BBC、CNN、汇丰银行、Zoom、宜家等178个机构的官网注入了恶意代…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：国家安全部通报称，攻击者利用网站优化平台Optimizely的漏洞，向BBC、CNN、汇丰银行、Zoom、宜家等178个机构官网注入恶意代码；摘要称受害网站服务器未被攻破，恶意脚本经第三方服务进入用户浏览器，链上记录显示攻击者钱包已收到多笔加密货币，泄露凭据数量不明。&lt;/p&gt;&lt;p&gt;事实：上述为国家安全部通报及财联社转述的内容，具体受影响机构名单、漏洞细节和损失规模未在摘要中给出。&lt;/p&gt;&lt;p&gt;推断：风险主要来自第三方脚本供应链，而非各机构自有服务器被入侵；攻击者已实现资金变现，说明恶意代码具备一定有效性。&lt;/p&gt;&lt;p&gt;影响：涉及金融、媒体、科技、零售等多行业官网的访问者可能面临凭据或支付信息被窃取的风险，相关机构可能面临合规与声誉压力。&lt;/p&gt;&lt;p&gt;验证：需查阅国家安全部原始通报、Optimizely官方说明及各涉事机构公告，并核对链上地址与交易记录。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜Optimizely｜公司｜负面｜短期｜置信 70/100：通报指漏洞位于其网站优化平台，若属实将直接影响其客户信任与安全整改压力&lt;/p&gt;&lt;p&gt;直接｜汇丰银行｜公司｜负面｜短期｜置信 60/100：被列为被注入恶意代码的官网之一，访问者凭据可能受影响，但服务器未被攻破&lt;/p&gt;&lt;p&gt;间接｜网站第三方脚本供应链｜行业｜负面｜中期｜置信 55/100：事件显示第三方服务可绕过网站自有防护，可能推动行业加强脚本审计与供应链安全投入&lt;/p&gt;&lt;p&gt;证据与共识：官方材料｜强度 65/100｜暂无独立互证；摘要称来源为国家安全部通报、财联社转述，属官方材料经单一媒体呈现，未见其他独立来源交叉验证（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：精选第 1 名｜总分 75/100｜影响 70 · 紧迫 65 · 新颖 60 · 证据 65 · 新鲜 90 · 自选 100；涉及178个知名机构官网的供应链攻击且已有资金变现，但摘要未给出损失规模与漏洞细节&lt;/p&gt;&lt;p&gt;关注命中：自选股：汇丰控股、行业：消费、主题：加密资产&lt;/p&gt;</description>
+      <source url="https://jin10.com">金十数据 · 快讯</source>
     </item>
     <item>
-      <title>【精选02·74】002269，出手自救！股价首次跌破1元</title>
-      <link>https://finance.sina.com.cn/stock/marketresearch/2026-12-20/doc-inketuvx8309914.shtml</link>
-      <guid isPermaLink="true">https://finance.sina.com.cn/stock/marketresearch/2026-12-20/doc-inketuvx8309914.shtml</guid>
-      <pubDate>Sun, 20 Dec 2026 01:00:26 +0000</pubDate>
+      <title>四部门：加快推动人工智能、区块链等先进技术应用 培育“人工智能+”联运新场景</title>
+      <link>https://www.cls.cn/detail/2567316</link>
+      <guid isPermaLink="true">https://www.cls.cn/detail/2567316</guid>
+      <pubDate>Mon, 21 Dec 2026 01:55:17 +0000</pubDate>
       <category>中文财经快讯</category>
-      <source url="https://sina.com.cn">新浪 · 股市滚动</source>
-      <description>&lt;p&gt;炒股就看 金麒麟分析师研报 ，权威，专业，及时，全面，助您挖掘潜力主题机会！ “美特斯邦威——不走寻常路”的广告词，曾经风靡一时，该品牌也一度成为年轻群体的热门…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：美邦服饰（002269）12月18日晚公告，当日收盘价0.93元/股首次低于1元，存在因股价低于面值被终止上市的风险；同日发布2027战略调整及市场关切补充说明。&lt;/p&gt;&lt;p&gt;事实：公司公告确认收盘价首次跌破1元并提示退市风险。&lt;/p&gt;&lt;p&gt;推断：公司进入面值退市风险警示阶段，自救措施效果待观察。&lt;/p&gt;&lt;p&gt;影响：公司融资与经营承压，可能影响供应链与债权人预期。&lt;/p&gt;&lt;p&gt;验证：关注后续交易日收盘价、交易所是否实施退市风险警示及公司自救公告。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜美邦服饰（002269）｜公司｜负面｜短期｜置信 75/100：公告确认股价首次低于1元并提示可能因面值退市，直接构成退市风险。&lt;/p&gt;&lt;p&gt;间接｜服装零售行业｜行业｜中性｜中期｜置信 30/100：单一公司退市风险对行业整体传导有限，仅反映部分品牌经营压力。&lt;/p&gt;&lt;p&gt;证据与共识：官方材料｜强度 80/100｜报道内一致；摘要引述公司公告内容，属上市公司官方披露经媒体转述。（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：精选第 2 名｜总分 74/100｜影响 65 · 紧迫 70 · 新颖 45 · 证据 80 · 新鲜 100 · 自选 80；面值退市风险属实质性公司事件，时效性强。&lt;/p&gt;&lt;p&gt;关注命中：行业：消费&lt;/p&gt;</description>
+      <source url="https://cls.cn">财联社 · 电报</source>
+      <description>【四部门：加快推动人工智能、区块链等先进技术应用 培育“人工智能+”联运新场景】财联社12月21日电，国家发展改革委等四部门印发《集装箱铁水联运高质量发展行动方…</description>
     </item>
     <item>
-      <title>【精选03·72】World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes｜中文：世界经济最新消息：欧洲央行、日本央行年底加息</title>
-      <link>https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes</link>
-      <guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes</guid>
-      <pubDate>Sat, 19 Dec 2026 10:00:00 +0000</pubDate>
-      <category>全球市场与要闻</category>
-      <source url="https://bloomberg.com">彭博社 · 经济</source>
-      <description>&lt;p&gt;中文：欧洲央行和日本央行在美联储采取类似举措一周后加息，因为世界主要经济体的货币官员旨在抑制通胀
-原文：The European Central Bank an…&lt;/p&gt;&lt;p&gt;AI 线索分析&lt;/p&gt;&lt;p&gt;线索：彭博经济报道称欧洲央行与日本央行加息，此前一周美联储已采取类似举措。&lt;/p&gt;&lt;p&gt;事实：欧洲央行和日本央行加息，目的是抑制通胀；美联储一周前已加息。&lt;/p&gt;&lt;p&gt;推断：主要经济体同步收紧货币政策，反映通胀压力仍存；具体加息幅度与后续路径摘要未提供。&lt;/p&gt;&lt;p&gt;影响：全球利率上行可能影响债券收益率、汇率及风险资产估值，对利率敏感行业构成压力。&lt;/p&gt;&lt;p&gt;验证：需核对欧洲央行、日本央行与美联储的官方利率决议及幅度。&lt;/p&gt;&lt;p&gt;资产影响矩阵&lt;/p&gt;&lt;p&gt;直接｜欧洲央行｜机构｜中性｜中期｜置信 70/100：报道称其加息以抑制通胀，政策收紧方向明确但幅度未披露&lt;/p&gt;&lt;p&gt;直接｜日本央行｜机构｜中性｜中期｜置信 70/100：报道称其加息以抑制通胀，可能影响日元与日本利率环境&lt;/p&gt;&lt;p&gt;间接｜美联储｜机构｜中性｜中期｜置信 60/100：报道称其一周前已加息，构成主要经济体同步收紧的背景&lt;/p&gt;&lt;p&gt;证据与共识：单一报道｜强度 65/100｜暂无独立互证；彭博经济栏目单一报道，未提供其他独立来源交叉验证（当前输入 1 个 RSS 来源）。跨源线索：未在本期发现不同发布方的相近标题。&lt;/p&gt;&lt;p&gt;每日优先级：精选第 3 名｜总分 72/100｜影响 75 · 紧迫 65 · 新颖 55 · 证据 65 · 新鲜 65 · 自选 100；主要经济体央行同步加息，对全球利率与资产定价影响较大&lt;/p&gt;&lt;p&gt;关注命中：主题：美联储与美元利率、主题：中国政策&lt;/p&gt;</description>
+      <title>网络安全方向持续走高 盛邦安全等十余股涨停</title>
+      <link>https://www.cls.cn/detail/2567314</link>
+      <guid isPermaLink="true">https://www.cls.cn/detail/2567314</guid>
+      <pubDate>Mon, 21 Dec 2026 01:55:02 +0000</pubDate>
+      <category>中文财经快讯</category>
+      <source url="https://cls.cn">财联社 · 电报</source>
+      <description>【网络安全方向持续走高 盛邦安全等十余股涨停】财联社12月21日电，网络安全方向盘中持续走高，盛邦安全、启明星辰涨停，此前三未信安、亚信集团、安恒信息、三六零、…</description>
     </item>
   </channel>
 </rss>
