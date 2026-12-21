@@ -1,13 +1,13 @@
 {
   "schema": 2,
-  "generated": "2026-12-21T07:03:49Z",
+  "generated": "2026-12-21T07:20:35Z",
   "doc": "stocks.txt",
   "epub": "stocks.epub",
   "title": "同花顺行情面板",
-  "data_timestamp": 1797836400000,
-  "data_time": "2026-12-21T07:00:00Z",
+  "data_timestamp": 1797836733000,
+  "data_time": "2026-12-21T07:05:33Z",
   "data_time_kind": "exact",
-  "data_hash": "1cd97adf7e68ea2c",
+  "data_hash": "3819c8bcdfb131f6",
   "demo": false,
   "view": null,
   "counts": {
@@ -1720,59 +1720,59 @@
     "total": 5587
   },
   "hk": {
-    "generated": "2026-12-21T07:03:48.409997+00:00",
-    "data_timestamp": 1797835722000,
+    "generated": "2026-12-21T07:20:34.456305+00:00",
+    "data_timestamp": 1797836733000,
     "rows": [
       {
         "thscode": "hkHSI",
         "name": "恒生指数",
-        "last_price": 22202.56,
+        "last_price": 22204.65,
         "prev_price": 22006.64,
         "open_price": 22037.53,
         "high_price": 22242.07,
         "low_price": 22037.53,
-        "price_change": 195.92,
-        "price_change_ratio_pct": 0.89,
-        "volume": 14314730.9631,
-        "turnover": 14314730.963,
-        "quote_time": "2026/12/21 14:48:42",
+        "price_change": 198.01,
+        "price_change_ratio_pct": 0.9,
+        "volume": 14838855.8899,
+        "turnover": 14838855.89,
+        "quote_time": "2026/12/21 15:05:33",
         "currency": "HKD",
         "is_index": true,
-        "quote_ms": 1797835722000
+        "quote_ms": 1797836733000
       },
       {
         "thscode": "hkHSCEI",
         "name": "国企指数",
-        "last_price": 7593.95,
+        "last_price": 7594.19,
         "prev_price": 7514.94,
         "open_price": 7525.83,
         "high_price": 7605.57,
         "low_price": 7525.83,
-        "price_change": 79.01,
+        "price_change": 79.25,
         "price_change_ratio_pct": 1.05,
-        "volume": 5582768.327,
-        "turnover": 5582768.327,
-        "quote_time": "2026/12/21 14:48:42",
+        "volume": 5806095.5338,
+        "turnover": 5806095.534,
+        "quote_time": "2026/12/21 15:05:32",
         "currency": "HKD",
         "is_index": true,
-        "quote_ms": 1797835722000
+        "quote_ms": 1797836732000
       },
       {
         "thscode": "hkHSTECH",
         "name": "恒生科技指数",
-        "last_price": 3640.58,
+        "last_price": 3643.26,
         "prev_price": 3552.74,
         "open_price": 3570.01,
         "high_price": 3657.28,
         "low_price": 3570.01,
-        "price_change": 87.84,
-        "price_change_ratio_pct": 2.47,
-        "volume": 5418965.0619,
-        "turnover": 5418965.062,
-        "quote_time": "2026/12/21 14:48:42",
+        "price_change": 90.52,
+        "price_change_ratio_pct": 2.55,
+        "volume": 5612288.8114,
+        "turnover": 5612288.811,
+        "quote_time": "2026/12/21 15:05:32",
         "currency": "HKD",
         "is_index": true,
-        "quote_ms": 1797835722000
+        "quote_ms": 1797836732000
       },
       {
         "thscode": "hk00700",
@@ -1784,63 +1784,63 @@
         "low_price": 341.0,
         "price_change": 8.6,
         "price_change_ratio_pct": 2.52,
-        "volume": 18146128.0,
-        "turnover": 6310491434.484,
-        "quote_time": "2026/12/21 14:48:38",
+        "volume": 18818957.0,
+        "turnover": 6546007735.184,
+        "quote_time": "2026/12/21 15:05:28",
         "currency": "HKD",
         "is_index": false,
-        "quote_ms": 1797835718000
+        "quote_ms": 1797836728000
       },
       {
         "thscode": "hk09988",
         "name": "阿里巴巴-W",
-        "last_price": 84.35,
+        "last_price": 84.45,
         "prev_price": 81.45,
         "open_price": 81.45,
         "high_price": 85.2,
         "low_price": 81.45,
-        "price_change": 2.9,
-        "price_change_ratio_pct": 3.56,
-        "volume": 59385052.0,
-        "turnover": 4983610880.98,
-        "quote_time": "2026/12/21 14:48:42",
+        "price_change": 3.0,
+        "price_change_ratio_pct": 3.68,
+        "volume": 61697652.0,
+        "turnover": 5179084677.88,
+        "quote_time": "2026/12/21 15:05:29",
         "currency": "HKD",
         "is_index": false,
-        "quote_ms": 1797835722000
+        "quote_ms": 1797836729000
       },
       {
         "thscode": "hk03690",
         "name": "美团-W",
-        "last_price": 69.45,
+        "last_price": 69.25,
         "prev_price": 67.35,
         "open_price": 67.35,
         "high_price": 70.2,
         "low_price": 67.35,
-        "price_change": 2.1,
-        "price_change_ratio_pct": 3.12,
-        "volume": 21101398.0,
-        "turnover": 1459706047.74,
-        "quote_time": "2026/12/21 14:48:39",
+        "price_change": 1.9,
+        "price_change_ratio_pct": 2.82,
+        "volume": 21576208.0,
+        "turnover": 1492678745.24,
+        "quote_time": "2026/12/21 15:05:27",
         "currency": "HKD",
         "is_index": false,
-        "quote_ms": 1797835719000
+        "quote_ms": 1797836727000
       },
       {
         "thscode": "hk01810",
         "name": "小米集团-W",
-        "last_price": 24.64,
+        "last_price": 24.68,
         "prev_price": 24.22,
         "open_price": 24.26,
         "high_price": 24.78,
         "low_price": 24.26,
-        "price_change": 0.42,
-        "price_change_ratio_pct": 1.73,
-        "volume": 76842291.0,
-        "turnover": 1888114768.54,
-        "quote_time": "2026/12/21 14:48:42",
+        "price_change": 0.46,
+        "price_change_ratio_pct": 1.9,
+        "volume": 82127773.0,
+        "turnover": 2018621358.72,
+        "quote_time": "2026/12/21 15:05:29",
         "currency": "HKD",
         "is_index": false,
-        "quote_ms": 1797835722000
+        "quote_ms": 1797836729000
       },
       {
         "thscode": "hk09618",
@@ -1852,12 +1852,12 @@
         "low_price": 103.2,
         "price_change": 1.1,
         "price_change_ratio_pct": 1.06,
-        "volume": 2412093.0,
-        "turnover": 251819154.7,
-        "quote_time": "2026/12/21 14:48:29",
+        "volume": 2507427.0,
+        "turnover": 261800009.3,
+        "quote_time": "2026/12/21 15:05:30",
         "currency": "HKD",
         "is_index": false,
-        "quote_ms": 1797835709000
+        "quote_ms": 1797836730000
       },
       {
         "thscode": "hk09999",
@@ -1869,63 +1869,63 @@
         "low_price": 166.4,
         "price_change": 2.4,
         "price_change_ratio_pct": 1.45,
-        "volume": 2819780.0,
-        "turnover": 477311042.74,
-        "quote_time": "2026/12/21 14:48:42",
+        "volume": 2943480.0,
+        "turnover": 498154034.44,
+        "quote_time": "2026/12/21 15:05:23",
         "currency": "HKD",
         "is_index": false,
-        "quote_ms": 1797835722000
+        "quote_ms": 1797836723000
       },
       {
         "thscode": "hk01024",
         "name": "快手-W",
-        "last_price": 24.18,
+        "last_price": 24.14,
         "prev_price": 21.32,
         "open_price": 21.52,
         "high_price": 24.38,
         "low_price": 21.46,
-        "price_change": 2.86,
-        "price_change_ratio_pct": 13.41,
-        "volume": 110772976.0,
-        "turnover": 2581979792.38,
-        "quote_time": "2026/12/21 14:48:42",
+        "price_change": 2.82,
+        "price_change_ratio_pct": 13.23,
+        "volume": 115080318.0,
+        "turnover": 2686098589.84,
+        "quote_time": "2026/12/21 15:05:30",
         "currency": "HKD",
         "is_index": false,
-        "quote_ms": 1797835722000
+        "quote_ms": 1797836730000
       },
       {
         "thscode": "hk00981",
         "name": "中芯国际",
-        "last_price": 48.7,
+        "last_price": 48.9,
         "prev_price": 50.1,
         "open_price": 50.1,
         "high_price": 50.3,
         "low_price": 48.68,
-        "price_change": -1.4,
-        "price_change_ratio_pct": -2.79,
-        "volume": 46081008.0,
-        "turnover": 2273736244.32,
-        "quote_time": "2026/12/21 14:48:42",
+        "price_change": -1.2,
+        "price_change_ratio_pct": -2.4,
+        "volume": 48331134.0,
+        "turnover": 2383552936.54,
+        "quote_time": "2026/12/21 15:05:27",
         "currency": "HKD",
         "is_index": false,
-        "quote_ms": 1797835722000
+        "quote_ms": 1797836727000
       },
       {
         "thscode": "hk01211",
         "name": "比亚迪股份",
-        "last_price": 56.45,
+        "last_price": 56.4,
         "prev_price": 54.95,
         "open_price": 55.0,
         "high_price": 56.7,
         "low_price": 55.0,
-        "price_change": 1.5,
-        "price_change_ratio_pct": 2.73,
-        "volume": 15749783.0,
-        "turnover": 884276632.62,
-        "quote_time": "2026/12/21 14:48:24",
+        "price_change": 1.45,
+        "price_change_ratio_pct": 2.64,
+        "volume": 16825083.0,
+        "turnover": 945026948.92,
+        "quote_time": "2026/12/21 15:05:29",
         "currency": "HKD",
         "is_index": false,
-        "quote_ms": 1797835704000
+        "quote_ms": 1797836729000
       },
       {
         "thscode": "hk02020",
@@ -1937,12 +1937,12 @@
         "low_price": 77.1,
         "price_change": -0.45,
         "price_change_ratio_pct": -0.57,
-        "volume": 3267970.0,
-        "turnover": 254426965.06,
-        "quote_time": "2026/12/21 14:48:40",
+        "volume": 3369770.0,
+        "turnover": 262380248.86,
+        "quote_time": "2026/12/21 15:05:28",
         "currency": "HKD",
         "is_index": false,
-        "quote_ms": 1797835720000
+        "quote_ms": 1797836728000
       },
       {
         "thscode": "hk00388",
@@ -1954,29 +1954,29 @@
         "low_price": 351.2,
         "price_change": 1.0,
         "price_change_ratio_pct": 0.28,
-        "volume": 1601261.0,
-        "turnover": 563789202.1,
-        "quote_time": "2026/12/21 14:48:37",
+        "volume": 1651338.0,
+        "turnover": 581447570.4,
+        "quote_time": "2026/12/21 15:05:28",
         "currency": "HKD",
         "is_index": false,
-        "quote_ms": 1797835717000
+        "quote_ms": 1797836728000
       },
       {
         "thscode": "hk00005",
         "name": "汇丰控股",
-        "last_price": 119.8,
+        "last_price": 119.7,
         "prev_price": 118.8,
         "open_price": 119.8,
         "high_price": 120.8,
         "low_price": 119.3,
-        "price_change": 1.0,
-        "price_change_ratio_pct": 0.84,
-        "volume": 6936530.0,
-        "turnover": 832242670.7,
-        "quote_time": "2026/12/21 14:48:23",
+        "price_change": 0.9,
+        "price_change_ratio_pct": 0.76,
+        "volume": 7178049.0,
+        "turnover": 861162424.1,
+        "quote_time": "2026/12/21 15:05:20",
         "currency": "HKD",
         "is_index": false,
-        "quote_ms": 1797835703000
+        "quote_ms": 1797836720000
       },
       {
         "thscode": "hk00939",
@@ -1988,135 +1988,135 @@
         "low_price": 10.01,
         "price_change": 0.01,
         "price_change_ratio_pct": 0.1,
-        "volume": 138406148.0,
-        "turnover": 1392728388.72,
-        "quote_time": "2026/12/21 14:48:42",
+        "volume": 143849218.0,
+        "turnover": 1447430093.02,
+        "quote_time": "2026/12/21 15:05:30",
         "currency": "HKD",
         "is_index": false,
-        "quote_ms": 1797835722000
+        "quote_ms": 1797836730000
       },
       {
         "thscode": "hk01398",
         "name": "工商银行",
-        "last_price": 7.695,
+        "last_price": 7.68,
         "prev_price": 7.64,
         "open_price": 7.65,
         "high_price": 7.775,
         "low_price": 7.63,
-        "price_change": 0.055,
-        "price_change_ratio_pct": 0.72,
-        "volume": 132352130.0,
-        "turnover": 1017320349.29,
-        "quote_time": "2026/12/21 14:48:38",
+        "price_change": 0.04,
+        "price_change_ratio_pct": 0.52,
+        "volume": 140748494.0,
+        "turnover": 1081869498.08,
+        "quote_time": "2026/12/21 15:05:30",
         "currency": "HKD",
         "is_index": false,
-        "quote_ms": 1797835718000
+        "quote_ms": 1797836730000
       },
       {
         "thscode": "hk02318",
         "name": "中国平安",
-        "last_price": 49.6,
+        "last_price": 49.62,
         "prev_price": 49.62,
         "open_price": 49.5,
         "high_price": 50.05,
         "low_price": 49.38,
-        "price_change": -0.02,
-        "price_change_ratio_pct": -0.04,
-        "volume": 16201744.0,
-        "turnover": 803781044.96,
-        "quote_time": "2026/12/21 14:48:39",
+        "price_change": 0.0,
+        "price_change_ratio_pct": 0.0,
+        "volume": 16873744.0,
+        "turnover": 837103873.96,
+        "quote_time": "2026/12/21 15:05:26",
         "currency": "HKD",
         "is_index": false,
-        "quote_ms": 1797835719000
+        "quote_ms": 1797836726000
       },
       {
         "thscode": "hk00883",
         "name": "中国海洋石油",
-        "last_price": 21.4,
+        "last_price": 21.38,
         "prev_price": 21.66,
         "open_price": 21.7,
         "high_price": 21.82,
         "low_price": 21.36,
-        "price_change": -0.26,
-        "price_change_ratio_pct": -1.2,
-        "volume": 42897681.0,
-        "turnover": 923022837.1,
-        "quote_time": "2026/12/21 14:48:40",
+        "price_change": -0.28,
+        "price_change_ratio_pct": -1.29,
+        "volume": 45501681.0,
+        "turnover": 978706577.1,
+        "quote_time": "2026/12/21 15:05:27",
         "currency": "HKD",
         "is_index": false,
-        "quote_ms": 1797835720000
+        "quote_ms": 1797836727000
       },
       {
         "thscode": "hk00857",
         "name": "中国石油股份",
-        "last_price": 9.405,
+        "last_price": 9.375,
         "prev_price": 9.31,
         "open_price": 9.25,
         "high_price": 9.42,
         "low_price": 9.23,
-        "price_change": 0.095,
-        "price_change_ratio_pct": 1.02,
-        "volume": 94725866.0,
-        "turnover": 883205850.785,
-        "quote_time": "2026/12/21 14:48:37",
+        "price_change": 0.065,
+        "price_change_ratio_pct": 0.7,
+        "volume": 100401866.0,
+        "turnover": 936379490.785,
+        "quote_time": "2026/12/21 15:05:23",
         "currency": "HKD",
         "is_index": false,
-        "quote_ms": 1797835717000
+        "quote_ms": 1797836723000
       },
       {
         "thscode": "hk00386",
         "name": "中国石油化工股份",
-        "last_price": 4.57,
+        "last_price": 4.555,
         "prev_price": 4.505,
         "open_price": 4.51,
         "high_price": 4.57,
         "low_price": 4.505,
-        "price_change": 0.065,
-        "price_change_ratio_pct": 1.44,
-        "volume": 56406836.0,
-        "turnover": 256309813.15,
-        "quote_time": "2026/12/21 14:48:31",
+        "price_change": 0.05,
+        "price_change_ratio_pct": 1.11,
+        "volume": 61460836.0,
+        "turnover": 279354153.15,
+        "quote_time": "2026/12/21 15:05:25",
         "currency": "HKD",
         "is_index": false,
-        "quote_ms": 1797835711000
+        "quote_ms": 1797836725000
       },
       {
         "thscode": "hk00762",
         "name": "中国联通",
-        "last_price": 4.995,
+        "last_price": 4.99,
         "prev_price": 5.105,
         "open_price": 5.13,
         "high_price": 5.13,
         "low_price": 4.96,
-        "price_change": -0.11,
-        "price_change_ratio_pct": -2.15,
-        "volume": 93407954.0,
-        "turnover": 468722928.24,
-        "quote_time": "2026/12/21 14:48:40",
+        "price_change": -0.115,
+        "price_change_ratio_pct": -2.25,
+        "volume": 99045954.0,
+        "turnover": 496857158.24,
+        "quote_time": "2026/12/21 15:05:29",
         "currency": "HKD",
         "is_index": false,
-        "quote_ms": 1797835720000
+        "quote_ms": 1797836729000
       },
       {
         "thscode": "hk01088",
         "name": "中国神华",
-        "last_price": 40.84,
+        "last_price": 40.8,
         "prev_price": 41.04,
         "open_price": 40.88,
         "high_price": 41.44,
         "low_price": 40.26,
-        "price_change": -0.2,
-        "price_change_ratio_pct": -0.49,
-        "volume": 8094821.0,
-        "turnover": 329512581.74,
-        "quote_time": "2026/12/21 14:48:28",
+        "price_change": -0.24,
+        "price_change_ratio_pct": -0.58,
+        "volume": 8534321.0,
+        "turnover": 347447011.74,
+        "quote_time": "2026/12/21 15:05:09",
         "currency": "HKD",
         "is_index": false,
-        "quote_ms": 1797835708000
+        "quote_ms": 1797836709000
       }
     ],
     "errors": [],
-    "data_time": "2026-12-21T06:48:42Z"
+    "data_time": "2026-12-21T07:05:33Z"
   },
   "limit_up": [
     {
@@ -2127,7 +2127,7 @@
       "limit_up_time": "14:48",
       "limit_up_reason": "人形机器人+冶金装备+海外拓展",
       "continue_day_text": "首板",
-      "seal_money": 11549304.0
+      "seal_money": 506412.0
     },
     {
       "thscode": "300921.SZ",
@@ -2137,7 +2137,7 @@
       "limit_up_time": "14:46",
       "limit_up_reason": "网络安全+AI安全+算力设备供应",
       "continue_day_text": "首板",
-      "seal_money": 39879598.0
+      "seal_money": 986084.0
     },
     {
       "thscode": "300465.SZ",
@@ -2145,9 +2145,9 @@
       "last_price": 11.8,
       "price_change_ratio_pct": 20.0407,
       "limit_up_time": "14:44",
-      "limit_up_reason": "金融科技+AI应用+软件开发",
+      "limit_up_reason": "金融科技+AI应用+软件开发+数据安全",
       "continue_day_text": "首板",
-      "seal_money": 74362656.0
+      "seal_money": 1844340.0
     },
     {
       "thscode": "600446.SH",
@@ -2157,7 +2157,7 @@
       "limit_up_time": "14:37",
       "limit_up_reason": "金融科技+AI智能体+数据安全",
       "continue_day_text": "首板",
-      "seal_money": 38082842.0
+      "seal_money": 1296864.0
     },
     {
       "thscode": "000058.SZ",
@@ -2167,7 +2167,7 @@
       "limit_up_time": "14:25",
       "limit_up_reason": "检验检测+商业航天+深圳国资",
       "continue_day_text": "首板",
-      "seal_money": 24816007.0
+      "seal_money": 906216.0
     },
     {
       "thscode": "002104.SZ",
@@ -2177,7 +2177,7 @@
       "limit_up_time": "14:17",
       "limit_up_reason": "量子科技+数字货币+数据安全+量子SIM",
       "continue_day_text": "首板",
-      "seal_money": 78274438.0
+      "seal_money": 4574490.0
     },
     {
       "thscode": "001311.SZ",
@@ -2187,7 +2187,7 @@
       "limit_up_time": "13:55",
       "limit_up_reason": "机器人零部件+谐波减速器+汽车冲压",
       "continue_day_text": "首板",
-      "seal_money": 16040801.0
+      "seal_money": 357380.0
     },
     {
       "thscode": "300027.SZ",
@@ -2197,7 +2197,7 @@
       "limit_up_time": "13:48",
       "limit_up_reason": "华人文化增持+预重整+影视娱乐",
       "continue_day_text": "首板",
-      "seal_money": 14901542.0
+      "seal_money": 1262656.0
     },
     {
       "thscode": "001220.SZ",
@@ -2207,7 +2207,7 @@
       "limit_up_time": "13:08",
       "limit_up_reason": "募投项目+供应链物流+北京奔驰+次新股",
       "continue_day_text": "首板",
-      "seal_money": 15688270.0
+      "seal_money": 537716.0
     },
     {
       "thscode": "000525.SZ",
@@ -2217,7 +2217,7 @@
       "limit_up_time": "13:05",
       "limit_up_reason": "吡啶碱+百草枯+合成生物+“羊”字辈",
       "continue_day_text": "首板",
-      "seal_money": 17057307.0
+      "seal_money": 1721324.0
     },
     {
       "thscode": "000066.SZ",
@@ -2227,7 +2227,7 @@
       "limit_up_time": "13:03",
       "limit_up_reason": "国产CPU+太空算力+自主智算+服务器电源",
       "continue_day_text": "首板",
-      "seal_money": 164681650.0
+      "seal_money": 18002898.0
     },
     {
       "thscode": "002530.SZ",
@@ -2237,7 +2237,7 @@
       "limit_up_time": "13:02",
       "limit_up_reason": "人形机器人+热处理+机器人轴承",
       "continue_day_text": "首板",
-      "seal_money": 15210969.0
+      "seal_money": 489711.0
     },
     {
       "thscode": "000736.SZ",
@@ -2247,7 +2247,7 @@
       "limit_up_time": "13:00",
       "limit_up_reason": "轻资产运营+物业服务+数据中心+中交集团协同",
       "continue_day_text": "首板",
-      "seal_money": 22245016.0
+      "seal_money": 1553394.0
     },
     {
       "thscode": "603578.SH",
@@ -2257,7 +2257,7 @@
       "limit_up_time": "13:00",
       "limit_up_reason": "光伏玻璃关停+低温储藏玻璃门体",
       "continue_day_text": "3连板",
-      "seal_money": 10868627.9
+      "seal_money": 1513945.0
     },
     {
       "thscode": "600996.SH",
@@ -2267,7 +2267,7 @@
       "limit_up_time": "11:21",
       "limit_up_reason": "算力+广电5G+有线网络+贵州国资",
       "continue_day_text": "首板",
-      "seal_money": 32127032.0
+      "seal_money": 1678866.0
     },
     {
       "thscode": "301080.SZ",
@@ -2277,7 +2277,7 @@
       "limit_up_time": "11:20",
       "limit_up_reason": "AI制药+重组蛋白+创新药",
       "continue_day_text": "首板",
-      "seal_money": 55291918.0
+      "seal_money": 2005318.0
     },
     {
       "thscode": "600391.SH",
@@ -2287,7 +2287,7 @@
       "limit_up_time": "11:19",
       "limit_up_reason": "军工+航空发动机+外贸转包",
       "continue_day_text": "首板",
-      "seal_money": 36544200.0
+      "seal_money": 2263800.0
     },
     {
       "thscode": "603956.SH",
@@ -2297,7 +2297,7 @@
       "limit_up_time": "11:19",
       "limit_up_reason": "PCB钻针+华为昇腾+拟收购臻璟新材",
       "continue_day_text": "首板",
-      "seal_money": 18055378.0
+      "seal_money": 1062442.0
     },
     {
       "thscode": "002139.SZ",
@@ -2307,7 +2307,7 @@
       "limit_up_time": "11:18",
       "limit_up_reason": "人形机器人+空心杯电机+回购",
       "continue_day_text": "首板",
-      "seal_money": 16316807.0
+      "seal_money": 1307718.0
     },
     {
       "thscode": "002432.SZ",
@@ -2317,7 +2317,7 @@
       "limit_up_time": "11:18",
       "limit_up_reason": "大模型投资+DeepSeek拟IPO+AI医疗",
       "continue_day_text": "首板",
-      "seal_money": 101071763.0
+      "seal_money": 9925685.0
     }
   ],
   "rrg": {
@@ -5908,10 +5908,10 @@
         "name": "软件开发",
         "members": 139,
         "priced": 139,
-        "momentum": 8.020129247257616,
-        "emotion_diff": 0.9443459907443206,
+        "momentum": 7.927991476579652,
+        "emotion_diff": 0.9314598005365029,
         "s_score": 1.1517163600424871,
-        "final_score": 8.722842762925543,
+        "final_score": 8.504970804912936,
         "up_count": 139,
         "limit_up_count": 12,
         "max_streak": 1,
@@ -5923,10 +5923,10 @@
         "name": "生物制品",
         "members": 57,
         "priced": 57,
-        "momentum": 9.167243212896075,
-        "emotion_diff": 0.7884113378691044,
+        "momentum": 8.887498272211682,
+        "emotion_diff": 0.7700317079342296,
         "s_score": 1.1517163600424871,
-        "final_score": 8.324097351548687,
+        "final_score": 7.881949971685529,
         "up_count": 53,
         "limit_up_count": 3,
         "max_streak": 1,
@@ -5938,10 +5938,10 @@
         "name": "消费电子",
         "members": 96,
         "priced": 96,
-        "momentum": 4.220424612841056,
-        "emotion_diff": 0.705530815546226,
+        "momentum": 4.213237073508873,
+        "emotion_diff": 0.7032300629334374,
         "s_score": 2.244918662403709,
-        "final_score": 6.684558750716029,
+        "final_score": 6.651413319813408,
         "up_count": 86,
         "limit_up_count": 2,
         "max_streak": 4,
@@ -5953,10 +5953,10 @@
         "name": "IT服务",
         "members": 129,
         "priced": 129,
-        "momentum": 5.072953555143511,
-        "emotion_diff": 0.7298086619546374,
+        "momentum": 4.981950216345807,
+        "emotion_diff": 0.7171289203897363,
         "s_score": 1.7550813375962908,
-        "final_score": 6.497812093145452,
+        "final_score": 6.270380112923961,
         "up_count": 123,
         "limit_up_count": 8,
         "max_streak": 3,
@@ -5968,10 +5968,10 @@
         "name": "文化传媒",
         "members": 85,
         "priced": 85,
-        "momentum": 5.904546728745153,
-        "emotion_diff": 0.8960229338493736,
+        "momentum": 5.889930066258952,
+        "emotion_diff": 0.8938662716771778,
         "s_score": 1.1517163600424871,
-        "final_score": 6.093281265755747,
+        "final_score": 6.06356761230252,
         "up_count": 79,
         "limit_up_count": 4,
         "max_streak": 1,
@@ -5983,10 +5983,10 @@
         "name": "影视院线",
         "members": 20,
         "priced": 20,
-        "momentum": 5.605040977146997,
-        "emotion_diff": 0.9346658354845004,
+        "momentum": 5.543370831342128,
+        "emotion_diff": 0.9289825508649003,
         "s_score": 1.1517163600424871,
-        "final_score": 6.0336580901777825,
+        "final_score": 5.93098772192715,
         "up_count": 20,
         "limit_up_count": 2,
         "max_streak": 1,
@@ -5998,10 +5998,10 @@
         "name": "计算机设备",
         "members": 83,
         "priced": 83,
-        "momentum": 5.602536058960294,
-        "emotion_diff": 0.7742423030041969,
+        "momentum": 5.521878854252701,
+        "emotion_diff": 0.7648607029630423,
         "s_score": 1.1517163600424871,
-        "final_score": 4.995823574102502,
+        "final_score": 4.864237355421438,
         "up_count": 81,
         "limit_up_count": 5,
         "max_streak": 1,
@@ -6013,10 +6013,10 @@
         "name": "医疗服务",
         "members": 56,
         "priced": 56,
-        "momentum": 6.199422838132091,
-        "emotion_diff": 0.6820595214109508,
+        "momentum": 6.165478196137603,
+        "emotion_diff": 0.6800476710084024,
         "s_score": 1.1517163600424871,
-        "final_score": 4.869889094637138,
+        "final_score": 4.828938338274844,
         "up_count": 56,
         "limit_up_count": 1,
         "max_streak": 1,
@@ -6028,10 +6028,10 @@
         "name": "旅游及酒店",
         "members": 35,
         "priced": 35,
-        "momentum": 3.901779396502637,
-        "emotion_diff": 0.7787593336931184,
+        "momentum": 3.684785413931842,
+        "emotion_diff": 0.7355862742017857,
         "s_score": 1.3648510476127127,
-        "final_score": 4.147164224098915,
+        "final_score": 3.6993981562234226,
         "up_count": 29,
         "limit_up_count": 2,
         "max_streak": 2,
@@ -6043,10 +6043,10 @@
         "name": "军工装备",
         "members": 82,
         "priced": 82,
-        "momentum": 4.4719910404837755,
-        "emotion_diff": 0.7028664463895344,
+        "momentum": 4.464171149210162,
+        "emotion_diff": 0.7017382147671357,
         "s_score": 1.1517163600424871,
-        "final_score": 3.6200892028030593,
+        "final_score": 3.6079582224680684,
         "up_count": 76,
         "limit_up_count": 1,
         "max_streak": 1,
@@ -6058,10 +6058,10 @@
         "name": "汽车零部件",
         "members": 277,
         "priced": 277,
-        "momentum": 4.653448562479628,
-        "emotion_diff": 0.6564601282671098,
+        "momentum": 4.622940777287831,
+        "emotion_diff": 0.6531531247732645,
         "s_score": 1.1517163600424871,
-        "final_score": 3.5182670988036686,
+        "final_score": 3.477593975396217,
         "up_count": 265,
         "limit_up_count": 5,
         "max_streak": 1,
@@ -6073,10 +6073,10 @@
         "name": "通信服务",
         "members": 43,
         "priced": 43,
-        "momentum": 4.282889216568652,
-        "emotion_diff": 0.7041625784200898,
+        "momentum": 4.244861611696672,
+        "emotion_diff": 0.7022407025138766,
         "s_score": 1.1517163600424871,
-        "final_score": 3.4734041458733413,
+        "final_score": 3.4331681130228398,
         "up_count": 40,
         "limit_up_count": 1,
         "max_streak": 1,
@@ -6088,10 +6088,10 @@
         "name": "医疗器械",
         "members": 142,
         "priced": 142,
-        "momentum": 4.289871399995132,
-        "emotion_diff": 0.64638070492055,
+        "momentum": 4.260362463894742,
+        "emotion_diff": 0.6419693511670568,
         "s_score": 1.1517163600424871,
-        "final_score": 3.193582892248535,
+        "final_score": 3.1499697283789967,
         "up_count": 131,
         "limit_up_count": 1,
         "max_streak": 1,
@@ -6103,10 +6103,10 @@
         "name": "光学光电子",
         "members": 106,
         "priced": 106,
-        "momentum": 3.1898716925321353,
-        "emotion_diff": 0.4957836380804619,
+        "momentum": 3.15633077659797,
+        "emotion_diff": 0.48852836489008233,
         "s_score": 1.7550813375962908,
-        "final_score": 2.775636902532711,
+        "final_score": 2.7062601530032886,
         "up_count": 97,
         "limit_up_count": 3,
         "max_streak": 3,
@@ -6133,10 +6133,10 @@
         "name": "光伏设备",
         "members": 73,
         "priced": 73,
-        "momentum": 3.9458015897976706,
-        "emotion_diff": 0.5502925541839875,
+        "momentum": 3.931171525308979,
+        "emotion_diff": 0.5480724105875089,
         "s_score": 1.1517163600424871,
-        "final_score": 2.50077383062601,
+        "final_score": 2.4814496645697575,
         "up_count": 69,
         "limit_up_count": 1,
         "max_streak": 1,
@@ -6148,10 +6148,10 @@
         "name": "军工电子",
         "members": 62,
         "priced": 62,
-        "momentum": 3.595032906879744,
-        "emotion_diff": 0.5940259450909787,
+        "momentum": 3.571998464564757,
+        "emotion_diff": 0.5907588206933014,
         "s_score": 1.1517163600424871,
-        "final_score": 2.459539603529282,
+        "final_score": 2.4303398856235185,
         "up_count": 59,
         "limit_up_count": 1,
         "max_streak": 1,
@@ -6163,10 +6163,10 @@
         "name": "塑料制品",
         "members": 77,
         "priced": 77,
-        "momentum": 3.6591293842174597,
-        "emotion_diff": 0.5796814155255324,
+        "momentum": 3.6481063384294217,
+        "emotion_diff": 0.578083540104387,
         "s_score": 1.1517163600424871,
-        "final_score": 2.4429393177666276,
+        "final_score": 2.428866410062479,
         "up_count": 69,
         "limit_up_count": 1,
         "max_streak": 1,
@@ -6193,10 +6193,10 @@
         "name": "白色家电",
         "members": 44,
         "priced": 44,
-        "momentum": 2.242637294098184,
-        "emotion_diff": 0.5626126392837082,
+        "momentum": 2.236587038732968,
+        "emotion_diff": 0.5611124031182391,
         "s_score": 1.7550813375962908,
-        "final_score": 2.214449459245555,
+        "final_score": 2.2025862345823795,
         "up_count": 37,
         "limit_up_count": 1,
         "max_streak": 3,
@@ -6238,10 +6238,10 @@
         "name": "通用设备",
         "members": 255,
         "priced": 255,
-        "momentum": 3.423348440352244,
-        "emotion_diff": 0.5126481429237417,
+        "momentum": 3.398433709963843,
+        "emotion_diff": 0.5089414931356221,
         "s_score": 1.1517163600424871,
-        "final_score": 2.021231369517934,
+        "final_score": 1.992013138741212,
         "up_count": 234,
         "limit_up_count": 3,
         "max_streak": 1,
@@ -6268,10 +6268,10 @@
         "name": "燃气",
         "members": 27,
         "priced": 27,
-        "momentum": 2.950430128444326,
-        "emotion_diff": 0.5508627194156603,
+        "momentum": 2.9085082023651814,
+        "emotion_diff": 0.5452184512346803,
         "s_score": 1.1517163600424871,
-        "final_score": 1.8718638276216342,
+        "final_score": 1.8263599443980054,
         "up_count": 13,
         "limit_up_count": 1,
         "max_streak": 1,
@@ -6298,10 +6298,10 @@
         "name": "自动化设备",
         "members": 103,
         "priced": 103,
-        "momentum": 2.9663803185138575,
-        "emotion_diff": 0.49570893779360464,
+        "momentum": 2.9650269347164286,
+        "emotion_diff": 0.49551625593577436,
         "s_score": 1.1517163600424871,
-        "final_score": 1.693554263210552,
+        "final_score": 1.6921236111185753,
         "up_count": 96,
         "limit_up_count": 1,
         "max_streak": 1,
@@ -6313,30 +6313,15 @@
         "name": "橡胶制品",
         "members": 22,
         "priced": 22,
-        "momentum": 3.4948786527143514,
-        "emotion_diff": 0.3951138540135671,
+        "momentum": 3.397878939893237,
+        "emotion_diff": 0.378638582740506,
         "s_score": 1.1517163600424871,
-        "final_score": 1.5903762984799397,
+        "final_score": 1.4817614900643732,
         "up_count": 21,
         "limit_up_count": 1,
         "max_streak": 1,
         "amount": 1174595636.2,
         "code": "881266.TI",
-        "status": "ok"
-      },
-      {
-        "name": "农化制品",
-        "members": 61,
-        "priced": 61,
-        "momentum": 2.4039042263495234,
-        "emotion_diff": 0.4244905047390448,
-        "s_score": 1.3648510476127127,
-        "final_score": 1.3927411214412606,
-        "up_count": 47,
-        "limit_up_count": 2,
-        "max_streak": 2,
-        "amount": 7509341412.2,
-        "code": "881263.TI",
         "status": "ok"
       },
       {
@@ -6385,18 +6370,18 @@
         "status": "ok"
       },
       {
-        "name": "家居用品",
-        "members": 99,
-        "priced": 99,
-        "momentum": 2.056019261351104,
-        "emotion_diff": 0.42974043818587804,
-        "s_score": 1.1517163600424871,
-        "final_score": 1.0176043088775637,
-        "up_count": 86,
-        "limit_up_count": 1,
-        "max_streak": 1,
-        "amount": 6324015443.0,
-        "code": "881139.TI",
+        "name": "农化制品",
+        "members": 61,
+        "priced": 61,
+        "momentum": 2.3452133076705546,
+        "emotion_diff": 0.4132893183867795,
+        "s_score": 1.3648510476127127,
+        "final_score": 1.3228840744882164,
+        "up_count": 47,
+        "limit_up_count": 2,
+        "max_streak": 2,
+        "amount": 7509341412.2,
+        "code": "881263.TI",
         "status": "ok"
       },
       {
@@ -6415,28 +6400,28 @@
         "status": "ok"
       },
       {
-        "name": "医药商业",
-        "members": 32,
-        "priced": 32,
-        "momentum": 2.4154499219403447,
-        "emotion_diff": 0.347048837236203,
+        "name": "家居用品",
+        "members": 99,
+        "priced": 99,
+        "momentum": 2.020471726181873,
+        "emotion_diff": 0.4249512662750378,
         "s_score": 1.1517163600424871,
-        "final_score": 0.9654597385624812,
-        "up_count": 26,
+        "final_score": 0.9888659914879592,
+        "up_count": 86,
         "limit_up_count": 1,
         "max_streak": 1,
-        "amount": 3128097553.0,
-        "code": "881143.TI",
+        "amount": 6324015443.0,
+        "code": "881139.TI",
         "status": "ok"
       },
       {
         "name": "化学制品",
         "members": 184,
         "priced": 184,
-        "momentum": 2.4871449550006535,
-        "emotion_diff": 0.3363752313509793,
+        "momentum": 2.4519369045860615,
+        "emotion_diff": 0.3309611616752895,
         "s_score": 1.1517163600424871,
-        "final_score": 0.9635419843593467,
+        "final_score": 0.9346130883546455,
         "up_count": 174,
         "limit_up_count": 2,
         "max_streak": 1,
@@ -6475,6 +6460,21 @@
         "status": "ok"
       },
       {
+        "name": "医药商业",
+        "members": 32,
+        "priced": 32,
+        "momentum": 2.274260683224109,
+        "emotion_diff": 0.32550862496972144,
+        "s_score": 1.1517163600424871,
+        "final_score": 0.8526057946869844,
+        "up_count": 26,
+        "limit_up_count": 1,
+        "max_streak": 1,
+        "amount": 3128097553.0,
+        "code": "881143.TI",
+        "status": "ok"
+      },
+      {
         "name": "汽车服务及其他",
         "members": 26,
         "priced": 26,
@@ -6508,30 +6508,15 @@
         "name": "建筑装饰",
         "members": 144,
         "priced": 144,
-        "momentum": 1.9514898166587593,
-        "emotion_diff": 0.31098453435872503,
+        "momentum": 1.8520268439866427,
+        "emotion_diff": 0.2963757831691471,
         "s_score": 1.1517163600424871,
-        "final_score": 0.6989572547227781,
+        "final_score": 0.6321723952884701,
         "up_count": 119,
         "limit_up_count": 6,
         "max_streak": 1,
         "amount": 16533054858.5,
         "code": "881116.TI",
-        "status": "ok"
-      },
-      {
-        "name": "专用设备",
-        "members": 203,
-        "priced": 203,
-        "momentum": 1.858876371083986,
-        "emotion_diff": 0.27821053089323494,
-        "s_score": 1.1517163600424871,
-        "final_score": 0.5956204603862189,
-        "up_count": 183,
-        "limit_up_count": 5,
-        "max_streak": 1,
-        "amount": 25567935978.4,
-        "code": "881118.TI",
         "status": "ok"
       },
       {
@@ -6565,18 +6550,18 @@
         "status": "ok"
       },
       {
-        "name": "房地产",
-        "members": 88,
-        "priced": 88,
-        "momentum": 1.0353706918001737,
-        "emotion_diff": 0.30182917247606034,
-        "s_score": 1.7550813375962908,
-        "final_score": 0.5484718322535457,
-        "up_count": 66,
-        "limit_up_count": 2,
-        "max_streak": 3,
-        "amount": 10478508355.5,
-        "code": "881153.TI",
+        "name": "专用设备",
+        "members": 203,
+        "priced": 203,
+        "momentum": 1.7899493105182767,
+        "emotion_diff": 0.27184745960992335,
+        "s_score": 1.1517163600424871,
+        "final_score": 0.5604173179080704,
+        "up_count": 183,
+        "limit_up_count": 5,
+        "max_streak": 1,
+        "amount": 25567935978.4,
+        "code": "881118.TI",
         "status": "ok"
       },
       {
@@ -6613,10 +6598,10 @@
         "name": "化学制药",
         "members": 161,
         "priced": 161,
-        "momentum": 1.5463087173576753,
-        "emotion_diff": 0.2764528863862391,
+        "momentum": 1.520889514097288,
+        "emotion_diff": 0.2728106559902834,
         "s_score": 1.1517163600424871,
-        "final_score": 0.49233744656089645,
+        "final_score": 0.4778642392311554,
         "up_count": 139,
         "limit_up_count": 1,
         "max_streak": 1,
@@ -6628,10 +6613,10 @@
         "name": "零售",
         "members": 71,
         "priced": 71,
-        "momentum": 1.8632249148520552,
-        "emotion_diff": 0.2176485946306045,
+        "momentum": 1.8435170179291371,
+        "emotion_diff": 0.21452216629628382,
         "s_score": 1.1517163600424871,
-        "final_score": 0.4670535593711155,
+        "final_score": 0.4554753318751769,
         "up_count": 65,
         "limit_up_count": 1,
         "max_streak": 1,
@@ -6640,48 +6625,18 @@
         "status": "ok"
       },
       {
-        "name": "通信设备",
-        "members": 93,
-        "priced": 93,
-        "momentum": 1.28740501004418,
-        "emotion_diff": 0.20443464307788844,
+        "name": "房地产",
+        "members": 88,
+        "priced": 88,
+        "momentum": 0.9153100954162737,
+        "emotion_diff": 0.274500424917131,
         "s_score": 1.7550813375962908,
-        "final_score": 0.46192017969440474,
-        "up_count": 80,
-        "limit_up_count": 4,
-        "max_streak": 3,
-        "amount": 72766230320.0,
-        "code": "881129.TI",
-        "status": "ok"
-      },
-      {
-        "name": "物流",
-        "members": 50,
-        "priced": 50,
-        "momentum": 1.3966832276027952,
-        "emotion_diff": 0.2558849436064598,
-        "s_score": 1.1517163600424871,
-        "final_score": 0.41161215054509964,
-        "up_count": 40,
-        "limit_up_count": 1,
-        "max_streak": 1,
-        "amount": 5283717015.0,
-        "code": "881152.TI",
-        "status": "ok"
-      },
-      {
-        "name": "公路铁路运输",
-        "members": 32,
-        "priced": 32,
-        "momentum": 1.0898152742459735,
-        "emotion_diff": 0.3243672588220919,
-        "s_score": 1.1517163600424871,
-        "final_score": 0.4071321860488258,
-        "up_count": 12,
+        "final_score": 0.44096946908125473,
+        "up_count": 66,
         "limit_up_count": 2,
-        "max_streak": 1,
-        "amount": 4066739264.0,
-        "code": "881149.TI",
+        "max_streak": 3,
+        "amount": 10478508355.5,
+        "code": "881153.TI",
         "status": "ok"
       },
       {
@@ -6697,6 +6652,36 @@
         "max_streak": 0,
         "amount": 1739027500.0,
         "code": "881165.TI",
+        "status": "ok"
+      },
+      {
+        "name": "物流",
+        "members": 50,
+        "priced": 50,
+        "momentum": 1.3720270479439647,
+        "emotion_diff": 0.2523179254925286,
+        "s_score": 1.1517163600424871,
+        "final_score": 0.39870925279109526,
+        "up_count": 40,
+        "limit_up_count": 1,
+        "max_streak": 1,
+        "amount": 5283717015.0,
+        "code": "881152.TI",
+        "status": "ok"
+      },
+      {
+        "name": "通信设备",
+        "members": 93,
+        "priced": 93,
+        "momentum": 1.1917136736845217,
+        "emotion_diff": 0.18245421393160058,
+        "s_score": 1.7550813375962908,
+        "final_score": 0.38161291913654694,
+        "up_count": 80,
+        "limit_up_count": 4,
+        "max_streak": 3,
+        "amount": 72766230320.0,
+        "code": "881129.TI",
         "status": "ok"
       },
       {
@@ -6760,18 +6745,18 @@
         "status": "ok"
       },
       {
-        "name": "中药",
-        "members": 68,
-        "priced": 68,
-        "momentum": 1.025333133552716,
-        "emotion_diff": 0.22406304004755498,
+        "name": "公路铁路运输",
+        "members": 32,
+        "priced": 32,
+        "momentum": 0.8463221586967911,
+        "emotion_diff": 0.29223636065033026,
         "s_score": 1.1517163600424871,
-        "final_score": 0.264594463094382,
-        "up_count": 44,
-        "limit_up_count": 1,
+        "final_score": 0.2848495243831141,
+        "up_count": 12,
+        "limit_up_count": 2,
         "max_streak": 1,
-        "amount": 7625385913.0,
-        "code": "881141.TI",
+        "amount": 4066739264.0,
+        "code": "881149.TI",
         "status": "ok"
       },
       {
@@ -6817,6 +6802,21 @@
         "max_streak": 0,
         "amount": 4255705831.0,
         "code": "881180.TI",
+        "status": "ok"
+      },
+      {
+        "name": "中药",
+        "members": 68,
+        "priced": 68,
+        "momentum": 0.891240413739209,
+        "emotion_diff": 0.20495687656190728,
+        "s_score": 1.1517163600424871,
+        "final_score": 0.21037924955417245,
+        "up_count": 44,
+        "limit_up_count": 1,
+        "max_streak": 1,
+        "amount": 7625385913.0,
+        "code": "881141.TI",
         "status": "ok"
       },
       {
@@ -6895,21 +6895,6 @@
         "status": "ok"
       },
       {
-        "name": "食品加工制造",
-        "members": 66,
-        "priced": 66,
-        "momentum": 0.8117241263418823,
-        "emotion_diff": 0.10716559038967124,
-        "s_score": 1.1517163600424871,
-        "final_score": 0.10018653378183105,
-        "up_count": 48,
-        "limit_up_count": 2,
-        "max_streak": 1,
-        "amount": 7620984209.4,
-        "code": "881134.TI",
-        "status": "ok"
-      },
-      {
         "name": "电网设备",
         "members": 140,
         "priced": 140,
@@ -6922,6 +6907,21 @@
         "max_streak": 0,
         "amount": 18786379206.6,
         "code": "881278.TI",
+        "status": "ok"
+      },
+      {
+        "name": "食品加工制造",
+        "members": 66,
+        "priced": 66,
+        "momentum": 0.7930978018230468,
+        "emotion_diff": 0.10436726167569348,
+        "s_score": 1.1517163600424871,
+        "final_score": 0.09533153172485545,
+        "up_count": 48,
+        "limit_up_count": 2,
+        "max_streak": 1,
+        "amount": 7620984209.4,
+        "code": "881134.TI",
         "status": "ok"
       },
       {
@@ -7000,21 +7000,6 @@
         "status": "ok"
       },
       {
-        "name": "工业金属",
-        "members": 55,
-        "priced": 55,
-        "momentum": 0.20679244629225155,
-        "emotion_diff": 0.034322253900488986,
-        "s_score": 1.3648510476127127,
-        "final_score": 0.009687143383353207,
-        "up_count": 40,
-        "limit_up_count": 1,
-        "max_streak": 2,
-        "amount": 11191777493.0,
-        "code": "881168.TI",
-        "status": "ok"
-      },
-      {
         "name": "元件",
         "members": 63,
         "priced": 63,
@@ -7027,6 +7012,21 @@
         "max_streak": 0,
         "amount": 41317695363.0,
         "code": "881270.TI",
+        "status": "ok"
+      },
+      {
+        "name": "工业金属",
+        "members": 55,
+        "priced": 55,
+        "momentum": 0.18684674398651682,
+        "emotion_diff": 0.030369869332204057,
+        "s_score": 1.3648510476127127,
+        "final_score": 0.007744862556035048,
+        "up_count": 40,
+        "limit_up_count": 1,
+        "max_streak": 2,
+        "amount": 11191777493.0,
+        "code": "881168.TI",
         "status": "ok"
       },
       {
@@ -9449,11 +9449,11 @@
       "first_board_count": 19,
       "early_count": 0,
       "afternoon_count": 12,
-      "total_seal_yi": 8.03,
-      "median_seal_wan": 2353.0
+      "total_seal_yi": 0.54,
+      "median_seal_wan": 141.0
     },
     "sentiment": {
-      "score": 65,
+      "score": 61,
       "level": "活跃",
       "divergence": "",
       "components": {
@@ -9461,7 +9461,7 @@
         "extremes": 21.5,
         "support": 8.4,
         "ladder": 8.5,
-        "seal": 5.0
+        "seal": 0.7
       }
     },
     "narrative": [
@@ -9472,7 +9472,7 @@
       "成交额前 20 平均 +2.57%、后 20 平均 +1.42%——钱留在成交活跃的板块里，量价互相印证；最大的一块是半导体，占两市成交 12.0%，今日 +0.83%。",
       "涨停 20 只里，5 只集中在「其他」（高伟达、金证股份、恒宝股份）；其次 机器人 4 只、算力/液冷/数据中心 4 只——赚钱效应就看这几条链。",
       "隔夜 vs 日内（APM 日内动量拆分）：盘中低开走阳真承接：软件开发（隔夜 +0.97% → 日内 +5.90%，分位 0.87）、医疗服务（隔夜 -0.37% → 日内 +5.22%，分位 0.90）、影视院线（隔夜 +0.24% → 日内 +5.18%，分位 0.96）。",
-      "情绪温度 65/100（活跃：宽度 22/25 · 极值 22/25 · 日内承接 8/20 · 连板 8/15 · 封板 5/15）；最高 3 连板（三星新材），连板 1 / 首板 19，封单合计 8.03 亿。"
+      "情绪温度 61/100（活跃：宽度 22/25 · 极值 22/25 · 日内承接 8/20 · 连板 8/15 · 封板 1/15）；最高 3 连板（三星新材），连板 1 / 首板 19，封单合计 0.54 亿。"
     ]
   },
   "decision": {
@@ -9481,11 +9481,11 @@
     "risk": {
       "mode": "neutral",
       "label": "中性",
-      "score": 59,
+      "score": 56,
       "max_position_pct": 30,
       "stance": "只看最强方向，小仓等待确认",
       "reasons": [
-        "盘面情绪 65/100 · 活跃",
+        "盘面情绪 61/100 · 活跃",
         "RRG 领先/改善 45/91",
         "全 A 上涨/下跌 4714/777"
       ],
@@ -9915,27 +9915,27 @@
           "quote": {
             "thscode": "hk02714",
             "name": "牧原股份",
-            "last_price": 37.52,
+            "last_price": 37.66,
             "prev_price": 37.56,
             "open_price": 37.56,
             "high_price": 37.66,
             "low_price": 36.58,
-            "price_change": -0.04,
-            "price_change_ratio_pct": -0.11,
-            "volume": 1191400.0,
-            "turnover": 44293900.0,
-            "quote_time": "2026/12/21 14:44:36",
+            "price_change": 0.1,
+            "price_change_ratio_pct": 0.27,
+            "volume": 1245700.0,
+            "turnover": 46333354.0,
+            "quote_time": "2026/12/21 15:03:48",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835476000
+            "quote_ms": 1797836628000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": 22.20779220779221,
+            "return_6m_pct": 22.337662337662323,
             "max_drawdown_pct": -13.590772316950861,
-            "return_20d_pct": -5.899999999999994,
-            "avg_turnover_20": 59983884.0,
-            "volume_ratio_20": 0.9428871492437922,
+            "return_20d_pct": -5.800000000000005,
+            "avg_turnover_20": 60072164.0,
+            "volume_ratio_20": 0.9443128608243458,
             "signal": "量价平稳"
           },
           "weekly": [
@@ -10167,11 +10167,11 @@
             [
               1797811200000,
               37.56,
-              37.66,
+              37.68,
               36.58,
-              37.64,
-              1235900.0,
-              45964500.0
+              37.68,
+              1282800.0,
+              47730100.0
             ]
           ]
         }
@@ -10455,27 +10455,27 @@
           "quote": {
             "thscode": "hk01088",
             "name": "中国神华",
-            "last_price": 40.82,
+            "last_price": 40.8,
             "prev_price": 41.04,
             "open_price": 40.88,
             "high_price": 41.44,
             "low_price": 40.26,
-            "price_change": -0.22,
-            "price_change_ratio_pct": -0.54,
-            "volume": 7984321.0,
-            "turnover": 324997521.74,
-            "quote_time": "2026/12/21 14:46:28",
+            "price_change": -0.24,
+            "price_change_ratio_pct": -0.58,
+            "volume": 8526821.0,
+            "turnover": 347141011.74,
+            "quote_time": "2026/12/21 15:02:23",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835588000
+            "quote_ms": 1797836543000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": 0.05885815185402432,
+            "return_6m_pct": 0.35314891112419033,
             "max_drawdown_pct": -16.143566413682976,
-            "return_20d_pct": -2.7181688125894166,
-            "avg_turnover_20": 922392185.5,
-            "volume_ratio_20": 1.630167800016834,
+            "return_20d_pct": -2.4320457796852546,
+            "avg_turnover_20": 923466630.5,
+            "volume_ratio_20": 1.6320093855469102,
             "signal": "价跌量增"
           },
           "weekly": [
@@ -10709,9 +10709,9 @@
               40.88,
               41.44,
               40.26,
-              40.8,
-              8526821.0,
-              347141000.0
+              40.92,
+              9052321.0,
+              368629900.0
             ]
           ]
         }
@@ -10996,20 +10996,20 @@
             "low_price": 0.57,
             "price_change": 0.005,
             "price_change_ratio_pct": 0.88,
-            "volume": 8624000.0,
-            "turnover": 4950390.0,
-            "quote_time": "2026/12/21 14:46:40",
+            "volume": 9336000.0,
+            "turnover": 5360010.0,
+            "quote_time": "2026/12/21 15:03:13",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835600000
+            "quote_ms": 1797836593000
           },
           "metrics": {
             "bars": 130,
             "return_6m_pct": -8.730158730158733,
             "max_drawdown_pct": -19.718309859154935,
             "return_20d_pct": -4.166666666666674,
-            "avg_turnover_20": 6029046.0,
-            "volume_ratio_20": 0.6023348780767531,
+            "avg_turnover_20": 6031691.0,
+            "volume_ratio_20": 0.6026036108945209,
             "signal": "价跌量缩"
           },
           "weekly": [
@@ -11244,8 +11244,8 @@
               0.58,
               0.57,
               0.575,
-              9326000.0,
-              5354299.999999999
+              9418000.0,
+              5407200.0
             ]
           ]
         }
@@ -11523,27 +11523,27 @@
           "quote": {
             "thscode": "hk06745",
             "name": "滨化股份",
-            "last_price": 2.055,
+            "last_price": 2.06,
             "prev_price": 2.025,
             "open_price": 2.025,
             "high_price": 2.07,
             "low_price": 2.025,
-            "price_change": 0.03,
-            "price_change_ratio_pct": 1.48,
-            "volume": 999000.0,
-            "turnover": 2051975.0,
-            "quote_time": "2026/12/21 14:45:43",
+            "price_change": 0.035,
+            "price_change_ratio_pct": 1.73,
+            "volume": 1008000.0,
+            "turnover": 2070475.0,
+            "quote_time": "2026/12/21 14:57:08",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835543000
+            "quote_ms": 1797836228000
           },
           "metrics": {
             "bars": 115,
             "return_6m_pct": -26.612041325258286,
             "max_drawdown_pct": -49.688936975926424,
             "return_20d_pct": 1.980198019801982,
-            "avg_turnover_20": 19060819.0,
-            "volume_ratio_20": 4.456359452775297,
+            "avg_turnover_20": 19061229.0,
+            "volume_ratio_20": 4.456465238584687,
             "signal": "量价平稳"
           },
           "weekly": [
@@ -11769,8 +11769,8 @@
               2.07,
               2.025,
               2.06,
-              1008000.0,
-              2070500.0
+              1012000.0,
+              2078700.0
             ]
           ]
         }
@@ -12054,27 +12054,27 @@
           "quote": {
             "thscode": "hk02899",
             "name": "紫金矿业",
-            "last_price": 24.54,
+            "last_price": 24.6,
             "prev_price": 25.04,
             "open_price": 24.96,
             "high_price": 25.06,
             "low_price": 24.48,
-            "price_change": -0.5,
-            "price_change_ratio_pct": -2.0,
-            "volume": 13019007.0,
-            "turnover": 321890029.61,
-            "quote_time": "2026/12/21 14:46:45",
+            "price_change": -0.44,
+            "price_change_ratio_pct": -1.76,
+            "volume": 14181307.0,
+            "turnover": 350480072.11,
+            "quote_time": "2026/12/21 15:03:53",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835605000
+            "quote_ms": 1797836633000
           },
           "metrics": {
             "bars": 130,
             "return_6m_pct": -24.576894775570267,
             "max_drawdown_pct": -41.39004149377593,
             "return_20d_pct": 2.4146544546211457,
-            "avg_turnover_20": 1154027502.5,
-            "volume_ratio_20": 0.6890507570220707,
+            "avg_turnover_20": 1155360007.5,
+            "volume_ratio_20": 0.6898493365937988,
             "signal": "价升量缩"
           },
           "weekly": [
@@ -12309,8 +12309,8 @@
               25.06,
               24.48,
               24.6,
-              14148307.0,
-              349668200.0
+              15231928.0,
+              376318300.0
             ]
           ]
         }
@@ -12588,27 +12588,27 @@
           "quote": {
             "thscode": "hk00323",
             "name": "马鞍山钢铁股份",
-            "last_price": 1.035,
+            "last_price": 1.03,
             "prev_price": 1.035,
             "open_price": 1.055,
             "high_price": 1.055,
             "low_price": 1.015,
-            "price_change": 0.0,
-            "price_change_ratio_pct": 0.0,
-            "volume": 2844000.0,
-            "turnover": 2912860.0,
-            "quote_time": "2026/12/21 14:46:13",
+            "price_change": -0.005,
+            "price_change_ratio_pct": -0.48,
+            "volume": 2878000.0,
+            "turnover": 2947890.0,
+            "quote_time": "2026/12/21 15:03:17",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835573000
+            "quote_ms": 1797836597000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": -41.47727272727273,
+            "return_6m_pct": -41.19318181818182,
             "max_drawdown_pct": -42.89693593314764,
-            "return_20d_pct": -6.7873303167420795,
-            "avg_turnover_20": 4226359.0,
-            "volume_ratio_20": 0.7742049991902461,
+            "return_20d_pct": -6.334841628959287,
+            "avg_turnover_20": 4229964.0,
+            "volume_ratio_20": 0.774888789135875,
             "signal": "价跌量缩"
           },
           "weekly": [
@@ -12842,9 +12842,9 @@
               1.055,
               1.055,
               1.015,
-              1.03,
-              2870000.0,
-              2939700.0000000005
+              1.035,
+              2940000.0,
+              3011800.0
             ]
           ]
         }
@@ -13122,27 +13122,27 @@
           "quote": {
             "thscode": "hk06680",
             "name": "金力永磁",
-            "last_price": 14.63,
+            "last_price": 14.7,
             "prev_price": 14.3,
             "open_price": 14.3,
             "high_price": 14.82,
             "low_price": 14.3,
-            "price_change": 0.33,
-            "price_change_ratio_pct": 2.31,
-            "volume": 1978640.0,
-            "turnover": 28906168.0,
-            "quote_time": "2026/12/21 14:46:44",
+            "price_change": 0.4,
+            "price_change_ratio_pct": 2.8,
+            "volume": 2270040.0,
+            "turnover": 33194340.0,
+            "quote_time": "2026/12/21 15:02:28",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835604000
+            "quote_ms": 1797836548000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": -22.712933753943222,
+            "return_6m_pct": -22.818086225026292,
             "max_drawdown_pct": -38.71134020618556,
-            "return_20d_pct": 10.44327573253192,
-            "avg_turnover_20": 68787647.5,
-            "volume_ratio_20": 2.09602718883609,
+            "return_20d_pct": 10.293012772351616,
+            "avg_turnover_20": 68809402.5,
+            "volume_ratio_20": 2.096636479079649,
             "signal": "价升量增"
           },
           "weekly": [
@@ -13376,9 +13376,9 @@
               14.3,
               14.82,
               14.3,
-              14.7,
-              2270040.0,
-              33194300.0
+              14.68,
+              2299640.0,
+              33629400.0
             ]
           ]
         }
@@ -13656,27 +13656,27 @@
           "quote": {
             "thscode": "hk00914",
             "name": "海螺水泥",
-            "last_price": 17.23,
+            "last_price": 17.26,
             "prev_price": 17.34,
             "open_price": 17.34,
             "high_price": 17.35,
             "low_price": 17.07,
-            "price_change": -0.11,
-            "price_change_ratio_pct": -0.63,
-            "volume": 2235933.0,
-            "turnover": 38484412.46,
-            "quote_time": "2026/12/21 14:46:27",
+            "price_change": -0.08,
+            "price_change_ratio_pct": -0.46,
+            "volume": 2334433.0,
+            "turnover": 40183712.46,
+            "quote_time": "2026/12/21 15:03:59",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835587000
+            "quote_ms": 1797836639000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": -2.540937323546011,
+            "return_6m_pct": -2.7667984189723382,
             "max_drawdown_pct": -16.32,
-            "return_20d_pct": 2.4940617577197344,
-            "avg_turnover_20": 104513438.0,
-            "volume_ratio_20": 0.8721726373150408,
+            "return_20d_pct": 2.25653206650831,
+            "avg_turnover_20": 104626163.0,
+            "volume_ratio_20": 0.8731246207184762,
             "signal": "价升量缩"
           },
           "weekly": [
@@ -13910,9 +13910,9 @@
               17.34,
               17.35,
               17.07,
-              17.26,
-              2331933.0,
-              40140600.0
+              17.22,
+              2462892.0,
+              42395100.0
             ]
           ]
         }
@@ -14190,27 +14190,27 @@
           "quote": {
             "thscode": "hk00390",
             "name": "中国中铁",
-            "last_price": 2.87,
+            "last_price": 2.865,
             "prev_price": 2.905,
             "open_price": 2.905,
             "high_price": 2.915,
             "low_price": 2.835,
-            "price_change": -0.035,
-            "price_change_ratio_pct": -1.2,
-            "volume": 10052048.0,
-            "turnover": 28697662.04,
-            "quote_time": "2026/12/21 14:44:58",
+            "price_change": -0.04,
+            "price_change_ratio_pct": -1.38,
+            "volume": 10473048.0,
+            "turnover": 29904142.04,
+            "quote_time": "2026/12/21 15:00:41",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835498000
+            "quote_ms": 1797836441000
           },
           "metrics": {
             "bars": 130,
             "return_6m_pct": -18.07263368601658,
             "max_drawdown_pct": -27.432885906040262,
             "return_20d_pct": 3.8043478260869623,
-            "avg_turnover_20": 66439068.0,
-            "volume_ratio_20": 0.9668764315483176,
+            "avg_turnover_20": 66491643.0,
+            "volume_ratio_20": 0.9676100124080904,
             "signal": "量价平稳"
           },
           "weekly": [
@@ -14445,8 +14445,8 @@
               2.915,
               2.835,
               2.865,
-              10473048.0,
-              29904100.0
+              10840048.0,
+              30955600.0
             ]
           ]
         }
@@ -14724,27 +14724,27 @@
           "quote": {
             "thscode": "hk01377",
             "name": "鼎泰高科",
-            "last_price": 102.9,
+            "last_price": 103.1,
             "prev_price": 100.9,
             "open_price": 111.7,
             "high_price": 111.7,
             "low_price": 101.0,
-            "price_change": 2.0,
-            "price_change_ratio_pct": 1.98,
-            "volume": 135600.0,
-            "turnover": 13989420.0,
-            "quote_time": "2026/12/21 14:46:06",
+            "price_change": 2.2,
+            "price_change_ratio_pct": 2.18,
+            "volume": 136900.0,
+            "turnover": 14123280.0,
+            "quote_time": "2026/12/21 15:03:32",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835566000
+            "quote_ms": 1797836612000
           },
           "metrics": {
             "bars": 116,
-            "return_6m_pct": -72.3150281015904,
+            "return_6m_pct": -72.36878532857762,
             "max_drawdown_pct": -81.69032891773776,
-            "return_20d_pct": 15.019542155220545,
-            "avg_turnover_20": 33305004.5,
-            "volume_ratio_20": 1.223738335575062,
+            "return_20d_pct": 14.796203238414286,
+            "avg_turnover_20": 33316309.5,
+            "volume_ratio_20": 1.2241569353322361,
             "signal": "价升量增"
           },
           "weekly": [
@@ -14969,9 +14969,9 @@
               111.7,
               111.7,
               101.0,
-              103.0,
-              136800.0,
-              14113000.0
+              102.8,
+              139000.0,
+              14339100.0
             ]
           ]
         }
@@ -15249,27 +15249,27 @@
           "quote": {
             "thscode": "hk09630",
             "name": "芯碁微装",
-            "last_price": 173.4,
+            "last_price": 173.2,
             "prev_price": 182.0,
             "open_price": 181.9,
             "high_price": 182.7,
             "low_price": 170.2,
-            "price_change": -8.6,
-            "price_change_ratio_pct": -4.73,
-            "volume": 1214650.0,
-            "turnover": 211925140.0,
-            "quote_time": "2026/12/21 14:46:29",
+            "price_change": -8.8,
+            "price_change_ratio_pct": -4.84,
+            "volume": 1270400.0,
+            "turnover": 221623635.0,
+            "quote_time": "2026/12/21 15:03:48",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835589000
+            "quote_ms": 1797836628000
           },
           "metrics": {
             "bars": 124,
-            "return_6m_pct": -66.25242718446603,
+            "return_6m_pct": -66.31067961165049,
             "max_drawdown_pct": -73.57815442561206,
-            "return_20d_pct": 16.958277254374178,
-            "avg_turnover_20": 241879800.0,
-            "volume_ratio_20": 1.826774491995936,
+            "return_20d_pct": 16.756393001345906,
+            "avg_turnover_20": 242160480.0,
+            "volume_ratio_20": 1.8292526725341416,
             "signal": "价升量增"
           },
           "weekly": [
@@ -15503,9 +15503,9 @@
               181.9,
               182.7,
               170.2,
-              173.8,
-              1268650.0,
-              221319700.0
+              173.5,
+              1301050.0,
+              226933300.00000003
             ]
           ]
         }
@@ -15783,27 +15783,27 @@
           "quote": {
             "thscode": "hk03986",
             "name": "兆易创新",
-            "last_price": 254.2,
+            "last_price": 255.0,
             "prev_price": 253.0,
             "open_price": 251.2,
             "high_price": 261.6,
             "low_price": 251.2,
-            "price_change": 1.2,
-            "price_change_ratio_pct": 0.47,
-            "volume": 1036335.0,
-            "turnover": 265375526.9,
-            "quote_time": "2026/12/21 14:46:33",
+            "price_change": 2.0,
+            "price_change_ratio_pct": 0.79,
+            "volume": 1064435.0,
+            "turnover": 272532828.1,
+            "quote_time": "2026/12/21 15:03:49",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835593000
+            "quote_ms": 1797836629000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": -69.7508896797153,
+            "return_6m_pct": -69.84578884934757,
             "max_drawdown_pct": -83.48106365834005,
-            "return_20d_pct": 6.694560669456062,
-            "avg_turnover_20": 681094479.5,
-            "volume_ratio_20": 1.2715188061165137,
+            "return_20d_pct": 6.3598326359832535,
+            "avg_turnover_20": 681458194.5,
+            "volume_ratio_20": 1.2721956000819725,
             "signal": "价升量增"
           },
           "weekly": [
@@ -16037,9 +16037,9 @@
               251.2,
               261.6,
               251.2,
-              255.0,
-              1062535.0,
-              272048400.0
+              254.2,
+              1091135.0,
+              279322700.0
             ]
           ]
         }
@@ -16323,27 +16323,27 @@
           "quote": {
             "thscode": "hk09981",
             "name": "沃尔核材",
-            "last_price": 7.19,
+            "last_price": 7.195,
             "prev_price": 7.13,
             "open_price": 7.17,
             "high_price": 7.235,
             "low_price": 7.115,
-            "price_change": 0.06,
-            "price_change_ratio_pct": 0.84,
-            "volume": 920800.0,
-            "turnover": 6617971.0,
-            "quote_time": "2026/12/21 14:46:22",
+            "price_change": 0.065,
+            "price_change_ratio_pct": 0.91,
+            "volume": 955000.0,
+            "turnover": 6864089.0,
+            "quote_time": "2026/12/21 15:03:40",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835582000
+            "quote_ms": 1797836620000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": -45.44419134396356,
+            "return_6m_pct": -45.33029612756264,
             "max_drawdown_pct": -47.114654517843576,
-            "return_20d_pct": 0.0,
-            "avg_turnover_20": 10983784.5,
-            "volume_ratio_20": 0.6230973656652307,
+            "return_20d_pct": 0.20876826722338038,
+            "avg_turnover_20": 10986014.5,
+            "volume_ratio_20": 0.623226960805831,
             "signal": "量价平稳"
           },
           "weekly": [
@@ -16577,9 +16577,9 @@
               7.17,
               7.235,
               7.115,
-              7.185,
-              954400.0,
-              6859800.0
+              7.2,
+              960600.0,
+              6904400.000000001
             ]
           ]
         }
@@ -16857,27 +16857,27 @@
           "quote": {
             "thscode": "hk02475",
             "name": "立讯精密",
-            "last_price": 45.8,
+            "last_price": 45.9,
             "prev_price": 44.88,
             "open_price": 45.2,
-            "high_price": 46.06,
+            "high_price": 46.08,
             "low_price": 44.38,
-            "price_change": 0.92,
-            "price_change_ratio_pct": 2.05,
-            "volume": 3623789.0,
-            "turnover": 164508915.64,
-            "quote_time": "2026/12/21 14:46:30",
+            "price_change": 1.02,
+            "price_change_ratio_pct": 2.27,
+            "volume": 3873489.0,
+            "turnover": 175968441.64,
+            "quote_time": "2026/12/21 15:04:00",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835590000
+            "quote_ms": 1797836640000
           },
           "metrics": {
             "bars": 116,
-            "return_6m_pct": -26.058322464293195,
+            "return_6m_pct": -26.090527027679823,
             "max_drawdown_pct": -35.47679827102876,
-            "return_20d_pct": -1.2473118279569873,
-            "avg_turnover_20": 250201167.0,
-            "volume_ratio_20": 1.5879692205616716,
+            "return_20d_pct": -1.2903225806451646,
+            "avg_turnover_20": 250639887.0,
+            "volume_ratio_20": 1.5907262016434636,
             "signal": "量价平稳"
           },
           "weekly": [
@@ -17102,9 +17102,9 @@
               45.2,
               46.08,
               44.38,
-              45.92,
-              3860689.0,
-              175380900.0
+              45.9,
+              4051989.0,
+              184155300.0
             ]
           ]
         }
@@ -17382,27 +17382,27 @@
           "quote": {
             "thscode": "hk01211",
             "name": "比亚迪股份",
-            "last_price": 56.4,
+            "last_price": 56.5,
             "prev_price": 54.95,
             "open_price": 55.0,
             "high_price": 56.7,
             "low_price": 55.0,
-            "price_change": 1.45,
-            "price_change_ratio_pct": 2.64,
-            "volume": 15693383.0,
-            "turnover": 881095112.62,
-            "quote_time": "2026/12/21 14:46:35",
+            "price_change": 1.55,
+            "price_change_ratio_pct": 2.82,
+            "volume": 16753883.0,
+            "turnover": 941007738.92,
+            "quote_time": "2026/12/21 15:03:28",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835595000
+            "quote_ms": 1797836608000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": -31.013431013431013,
+            "return_6m_pct": -31.074481074481074,
             "max_drawdown_pct": -43.67755532139094,
-            "return_20d_pct": -7.67973856209151,
-            "avg_turnover_20": 1871437758.5,
-            "volume_ratio_20": 1.4317295272825274,
+            "return_20d_pct": -7.761437908496727,
+            "avg_turnover_20": 1872791128.5,
+            "volume_ratio_20": 1.4327704942521375,
             "signal": "价跌量增"
           },
           "weekly": [
@@ -17636,9 +17636,9 @@
               55.0,
               56.7,
               55.0,
-              56.5,
-              16522983.0,
-              927964900.0
+              56.45,
+              17002483.0,
+              955032300.0
             ]
           ]
         }
@@ -17916,28 +17916,28 @@
           "quote": {
             "thscode": "hk02338",
             "name": "潍柴动力",
-            "last_price": 21.28,
+            "last_price": 21.26,
             "prev_price": 21.14,
             "open_price": 20.88,
             "high_price": 21.38,
             "low_price": 20.88,
-            "price_change": 0.14,
-            "price_change_ratio_pct": 0.66,
-            "volume": 5187219.0,
-            "turnover": 109655638.76,
-            "quote_time": "2026/12/21 14:46:21",
+            "price_change": 0.12,
+            "price_change_ratio_pct": 0.57,
+            "volume": 5800219.0,
+            "turnover": 122701278.76,
+            "quote_time": "2026/12/21 15:03:35",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835581000
+            "quote_ms": 1797836615000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": -43.18788008108396,
+            "return_6m_pct": -43.241224794622845,
             "max_drawdown_pct": -49.91494045832082,
-            "return_20d_pct": 2.011494252873569,
-            "avg_turnover_20": 335666212.5,
-            "volume_ratio_20": 0.7204978218001413,
-            "signal": "价升量缩"
+            "return_20d_pct": 1.9157088122605526,
+            "avg_turnover_20": 336424142.5,
+            "volume_ratio_20": 0.7221276514556697,
+            "signal": "量价平稳"
           },
           "weekly": [
             [
@@ -18170,9 +18170,9 @@
               20.88,
               21.38,
               20.88,
-              21.3,
-              5689219.0,
-              120339900.0
+              21.28,
+              6401745.0,
+              135498500.0
             ]
           ]
         }
@@ -18463,20 +18463,20 @@
             "low_price": 529.0,
             "price_change": 0.0,
             "price_change_ratio_pct": 0.0,
-            "volume": 1560664.0,
-            "turnover": 839281649.5,
-            "quote_time": "2026/12/21 14:46:33",
+            "volume": 1588114.0,
+            "turnover": 853937837.0,
+            "quote_time": "2026/12/21 15:03:46",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835593000
+            "quote_ms": 1797836626000
           },
           "metrics": {
             "bars": 101,
-            "return_6m_pct": -44.24230032588784,
+            "return_6m_pct": -44.39877656444943,
             "max_drawdown_pct": -61.95842385221013,
-            "return_20d_pct": 4.089581304771173,
-            "avg_turnover_20": 2003618178.5,
-            "volume_ratio_20": 1.0349740386360202,
+            "return_20d_pct": 3.797468354430378,
+            "avg_turnover_20": 2004896013.5,
+            "volume_ratio_20": 1.03564917335926,
             "signal": "量价平稳"
           },
           "weekly": [
@@ -18674,9 +18674,9 @@
               533.0,
               550.0,
               529.0,
-              534.5,
-              1586514.0,
-              853082700.0
+              533.0,
+              1634364.0,
+              878639400.0
             ]
           ]
         }
@@ -18960,27 +18960,27 @@
           "quote": {
             "thscode": "hk00300",
             "name": "美的集团",
-            "last_price": 101.8,
+            "last_price": 101.7,
             "prev_price": 102.0,
             "open_price": 102.5,
             "high_price": 102.7,
             "low_price": 100.8,
-            "price_change": -0.2,
-            "price_change_ratio_pct": -0.2,
-            "volume": 2589528.0,
-            "turnover": 263030756.1,
-            "quote_time": "2026/12/21 14:46:37",
+            "price_change": -0.3,
+            "price_change_ratio_pct": -0.29,
+            "volume": 2766728.0,
+            "turnover": 281036338.6,
+            "quote_time": "2026/12/21 15:03:19",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835597000
+            "quote_ms": 1797836599000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": 20.665083135391903,
+            "return_6m_pct": 20.783847980997617,
             "max_drawdown_pct": -10.861155745997742,
-            "return_20d_pct": -1.263362487852293,
-            "avg_turnover_20": 584896693.5,
-            "volume_ratio_20": 1.000307275689221,
+            "return_20d_pct": -1.1661807580174988,
+            "avg_turnover_20": 585585643.5,
+            "volume_ratio_20": 1.001475640710252,
             "signal": "量价平稳"
           },
           "weekly": [
@@ -19214,9 +19214,9 @@
               102.5,
               102.7,
               100.8,
-              101.6,
-              2742128.0,
-              278534500.0
+              101.7,
+              2877628.0,
+              292313500.0
             ]
           ]
         }
@@ -19500,27 +19500,27 @@
           "quote": {
             "thscode": "hk09980",
             "name": "东鹏饮料",
-            "last_price": 101.3,
+            "last_price": 101.2,
             "prev_price": 101.3,
             "open_price": 101.5,
             "high_price": 103.1,
             "low_price": 100.3,
-            "price_change": 0.0,
-            "price_change_ratio_pct": 0.0,
-            "volume": 163723.0,
-            "turnover": 16662419.9,
-            "quote_time": "2026/12/21 14:46:24",
+            "price_change": -0.1,
+            "price_change_ratio_pct": -0.1,
+            "volume": 168323.0,
+            "turnover": 17127699.3,
+            "quote_time": "2026/12/21 15:03:50",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835584000
+            "quote_ms": 1797836630000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": -11.872022850574304,
+            "return_6m_pct": -11.95910583194727,
             "max_drawdown_pct": -27.523741515024668,
-            "return_20d_pct": 7.659574468085117,
-            "avg_turnover_20": 37725891.0,
-            "volume_ratio_20": 0.5043036094048104,
+            "return_20d_pct": 7.553191489361688,
+            "avg_turnover_20": 37733476.0,
+            "volume_ratio_20": 0.5044042849106076,
             "signal": "价升量缩"
           },
           "weekly": [
@@ -19754,9 +19754,9 @@
               101.5,
               103.1,
               100.3,
-              101.2,
-              168123.0,
-              17107500.0
+              101.1,
+              169623.0,
+              17259200.0
             ]
           ]
         }
@@ -20034,27 +20034,27 @@
           "quote": {
             "thscode": "hk03288",
             "name": "海天味业",
-            "last_price": 28.06,
+            "last_price": 28.1,
             "prev_price": 28.28,
             "open_price": 28.26,
             "high_price": 28.6,
             "low_price": 27.84,
-            "price_change": -0.22,
-            "price_change_ratio_pct": -0.78,
-            "volume": 421593.0,
-            "turnover": 11817678.04,
-            "quote_time": "2026/12/21 14:46:07",
+            "price_change": -0.18,
+            "price_change_ratio_pct": -0.64,
+            "volume": 431493.0,
+            "turnover": 12095808.04,
+            "quote_time": "2026/12/21 15:02:22",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835567000
+            "quote_ms": 1797836542000
           },
           "metrics": {
             "bars": 130,
             "return_6m_pct": -6.333333333333324,
             "max_drawdown_pct": -25.518058022498526,
             "return_20d_pct": 1.2247838616714635,
-            "avg_turnover_20": 36871068.0,
-            "volume_ratio_20": 0.5188421015573736,
+            "avg_turnover_20": 36902173.0,
+            "volume_ratio_20": 0.5192836619575016,
             "signal": "量价平稳"
           },
           "weekly": [
@@ -20289,8 +20289,8 @@
               28.6,
               27.84,
               28.1,
-              431493.0,
-              12095800.0
+              453593.0,
+              12717900.0
             ]
           ]
         }
@@ -21126,27 +21126,27 @@
           "quote": {
             "thscode": "hk01276",
             "name": "恒瑞医药",
-            "last_price": 44.12,
+            "last_price": 44.14,
             "prev_price": 44.76,
             "open_price": 44.76,
             "high_price": 44.78,
             "low_price": 44.02,
-            "price_change": -0.64,
-            "price_change_ratio_pct": -1.43,
-            "volume": 1178407.0,
-            "turnover": 52176287.28,
-            "quote_time": "2026/12/21 14:46:45",
+            "price_change": -0.62,
+            "price_change_ratio_pct": -1.39,
+            "volume": 1262607.0,
+            "turnover": 55892618.08,
+            "quote_time": "2026/12/21 15:03:51",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835605000
+            "quote_ms": 1797836631000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": -16.71698113207547,
+            "return_6m_pct": -16.830188679245282,
             "max_drawdown_pct": -29.349794238683124,
-            "return_20d_pct": 0.6843065693430628,
-            "avg_turnover_20": 92320211.5,
-            "volume_ratio_20": 0.4762381495359226,
+            "return_20d_pct": 0.5474452554744325,
+            "avg_turnover_20": 92551386.5,
+            "volume_ratio_20": 0.47746267159024247,
             "signal": "量价平稳"
           },
           "weekly": [
@@ -21380,9 +21380,9 @@
               44.76,
               44.78,
               44.02,
-              44.14,
-              1255407.0,
-              55574900.0
+              44.08,
+              1360207.0,
+              60198400.0
             ]
           ]
         }
@@ -21660,27 +21660,27 @@
           "quote": {
             "thscode": "hk00874",
             "name": "白云山",
-            "last_price": 12.36,
+            "last_price": 12.38,
             "prev_price": 12.34,
             "open_price": 12.33,
             "high_price": 12.38,
             "low_price": 12.33,
-            "price_change": 0.02,
-            "price_change_ratio_pct": 0.16,
-            "volume": 398000.0,
-            "turnover": 4917940.0,
-            "quote_time": "2026/12/21 14:45:30",
+            "price_change": 0.04,
+            "price_change_ratio_pct": 0.32,
+            "volume": 418000.0,
+            "turnover": 5165340.0,
+            "quote_time": "2026/12/21 14:56:50",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835530000
+            "quote_ms": 1797836210000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": -15.338849757231754,
+            "return_6m_pct": -15.270464337003343,
             "max_drawdown_pct": -23.412164327372942,
-            "return_20d_pct": 0.24291497975710286,
-            "avg_turnover_20": 11511569.0,
-            "volume_ratio_20": 0.8693394427893996,
+            "return_20d_pct": 0.32388663967612974,
+            "avg_turnover_20": 11520239.0,
+            "volume_ratio_20": 0.8699863959611268,
             "signal": "量价平稳"
           },
           "weekly": [
@@ -21912,11 +21912,11 @@
             [
               1797811200000,
               12.33,
-              12.38,
+              12.39,
               12.33,
-              12.38,
-              418000.0,
-              5165300.0
+              12.39,
+              432000.0,
+              5338700.0
             ]
           ]
         }
@@ -22194,27 +22194,27 @@
           "quote": {
             "thscode": "hk09995",
             "name": "荣昌生物",
-            "last_price": 61.75,
+            "last_price": 61.8,
             "prev_price": 62.65,
             "open_price": 62.0,
             "high_price": 62.9,
             "low_price": 61.4,
-            "price_change": -0.9,
-            "price_change_ratio_pct": -1.44,
-            "volume": 901364.0,
-            "turnover": 55843582.7,
-            "quote_time": "2026/12/21 14:46:07",
+            "price_change": -0.85,
+            "price_change_ratio_pct": -1.36,
+            "volume": 940364.0,
+            "turnover": 58253332.7,
+            "quote_time": "2026/12/21 15:03:58",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835567000
+            "quote_ms": 1797836638000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": -8.382789317507422,
+            "return_6m_pct": -8.531157270029688,
             "max_drawdown_pct": -37.564029595902106,
-            "return_20d_pct": 5.285592497868707,
-            "avg_turnover_20": 126399310.0,
-            "volume_ratio_20": 0.9552765374111749,
+            "return_20d_pct": 5.115089514066495,
+            "avg_turnover_20": 126473470.0,
+            "volume_ratio_20": 0.9558327238649896,
             "signal": "量价平稳"
           },
           "weekly": [
@@ -22448,9 +22448,9 @@
               62.0,
               62.9,
               61.4,
-              61.75,
-              938864.0,
-              58160700.0
+              61.65,
+              962864.0,
+              59643900.0
             ]
           ]
         }
@@ -22728,27 +22728,27 @@
           "quote": {
             "thscode": "hk02607",
             "name": "上海医药",
-            "last_price": 10.53,
+            "last_price": 10.52,
             "prev_price": 10.52,
             "open_price": 10.5,
             "high_price": 10.63,
             "low_price": 10.5,
-            "price_change": 0.01,
-            "price_change_ratio_pct": 0.1,
-            "volume": 863500.0,
-            "turnover": 9098594.5,
-            "quote_time": "2026/12/21 14:45:21",
+            "price_change": 0.0,
+            "price_change_ratio_pct": 0.0,
+            "volume": 917200.0,
+            "turnover": 9663602.5,
+            "quote_time": "2026/12/21 15:03:47",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835521000
+            "quote_ms": 1797836627000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": -8.2816999738197,
+            "return_6m_pct": -8.107164674055333,
             "max_drawdown_pct": -14.247912015215425,
-            "return_20d_pct": -3.3118675252989838,
-            "avg_turnover_20": 18002957.0,
-            "volume_ratio_20": 0.9775258993283515,
+            "return_20d_pct": -3.1278748850046,
+            "avg_turnover_20": 18020262.0,
+            "volume_ratio_20": 0.9784741809152941,
             "signal": "量价平稳"
           },
           "weekly": [
@@ -22982,9 +22982,9 @@
               10.5,
               10.63,
               10.5,
-              10.51,
-              909300.0,
-              9580500.0
+              10.53,
+              942200.0,
+              9926600.0
             ]
           ]
         }
@@ -23262,27 +23262,27 @@
           "quote": {
             "thscode": "hk01187",
             "name": "可孚医疗",
-            "last_price": 30.92,
+            "last_price": 31.02,
             "prev_price": 31.64,
             "open_price": 30.26,
             "high_price": 32.32,
             "low_price": 30.26,
-            "price_change": -0.72,
-            "price_change_ratio_pct": -2.28,
-            "volume": 52500.0,
-            "turnover": 1650780.0,
-            "quote_time": "2026/12/21 14:41:57",
+            "price_change": -0.62,
+            "price_change_ratio_pct": -1.96,
+            "volume": 53200.0,
+            "turnover": 1672466.0,
+            "quote_time": "2026/12/21 15:01:56",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835317000
+            "quote_ms": 1797836516000
           },
           "metrics": {
             "bars": 130,
             "return_6m_pct": 10.37181996086105,
             "max_drawdown_pct": -33.06356872470957,
             "return_20d_pct": 17.500000000000004,
-            "avg_turnover_20": 3800157.5,
-            "volume_ratio_20": 0.7485462605791928,
+            "avg_turnover_20": 3803257.5,
+            "volume_ratio_20": 0.7491219989636709,
             "signal": "价升量缩"
           },
           "weekly": [
@@ -23517,8 +23517,8 @@
               32.32,
               30.26,
               31.02,
-              53200.0,
-              1672500.0
+              55200.0,
+              1734500.0
             ]
           ]
         }
@@ -23796,27 +23796,27 @@
           "quote": {
             "thscode": "hk00991",
             "name": "大唐发电",
-            "last_price": 2.445,
+            "last_price": 2.45,
             "prev_price": 2.46,
             "open_price": 2.47,
             "high_price": 2.475,
             "low_price": 2.42,
-            "price_change": -0.015,
-            "price_change_ratio_pct": -0.61,
-            "volume": 15036000.0,
-            "turnover": 36590866.0,
-            "quote_time": "2026/12/21 14:46:41",
+            "price_change": -0.01,
+            "price_change_ratio_pct": -0.41,
+            "volume": 15856000.0,
+            "turnover": 38597486.0,
+            "quote_time": "2026/12/21 15:00:53",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835601000
+            "quote_ms": 1797836453000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": -8.067542213883671,
+            "return_6m_pct": -8.25515947467168,
             "max_drawdown_pct": -21.136767317939597,
-            "return_20d_pct": 3.8135593220339103,
-            "avg_turnover_20": 54029181.5,
-            "volume_ratio_20": 0.8245212739256887,
+            "return_20d_pct": 3.601694915254239,
+            "avg_turnover_20": 54071716.5,
+            "volume_ratio_20": 0.8251527290299275,
             "signal": "价升量缩"
           },
           "weekly": [
@@ -24050,9 +24050,9 @@
               2.47,
               2.475,
               2.42,
-              2.45,
-              15856000.0,
-              38597500.0
+              2.445,
+              16204000.0,
+              39448200.0
             ]
           ]
         }
@@ -24330,27 +24330,27 @@
           "quote": {
             "thscode": "hk01635",
             "name": "大众公用",
-            "last_price": 1.65,
+            "last_price": 1.645,
             "prev_price": 1.585,
             "open_price": 1.585,
             "high_price": 1.775,
             "low_price": 1.585,
-            "price_change": 0.065,
-            "price_change_ratio_pct": 4.1,
-            "volume": 17634000.0,
-            "turnover": 29751645.0,
-            "quote_time": "2026/12/21 14:46:39",
+            "price_change": 0.06,
+            "price_change_ratio_pct": 3.79,
+            "volume": 17716000.0,
+            "turnover": 29887025.0,
+            "quote_time": "2026/12/21 15:00:55",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835599000
+            "quote_ms": 1797836455000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": -36.31436314363145,
+            "return_6m_pct": -36.50793650793651,
             "max_drawdown_pct": -41.734417344173444,
-            "return_20d_pct": 4.777070063694255,
-            "avg_turnover_20": 8331124.0,
-            "volume_ratio_20": 1.3686722423214706,
+            "return_20d_pct": 4.458598726114649,
+            "avg_turnover_20": 8341974.0,
+            "volume_ratio_20": 1.370416721434941,
             "signal": "价升量增"
           },
           "weekly": [
@@ -24584,9 +24584,9 @@
               1.585,
               1.775,
               1.585,
-              1.645,
-              17716000.0,
-              29887000.0
+              1.64,
+              17848000.0,
+              30104000.0
             ]
           ]
         }
@@ -24864,27 +24864,27 @@
           "quote": {
             "thscode": "hk01919",
             "name": "中远海控",
-            "last_price": 17.45,
+            "last_price": 17.43,
             "prev_price": 17.22,
             "open_price": 17.31,
             "high_price": 17.58,
             "low_price": 17.24,
-            "price_change": 0.23,
-            "price_change_ratio_pct": 1.34,
-            "volume": 8489821.0,
-            "turnover": 148100563.62,
-            "quote_time": "2026/12/21 14:46:43",
+            "price_change": 0.21,
+            "price_change_ratio_pct": 1.22,
+            "volume": 8906821.0,
+            "turnover": 155370763.62,
+            "quote_time": "2026/12/21 15:03:45",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835603000
+            "quote_ms": 1797836625000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": 30.947906487258514,
+            "return_6m_pct": 31.098248515372482,
             "max_drawdown_pct": -10.15625,
-            "return_20d_pct": 0.11494252873565092,
-            "avg_turnover_20": 332995723.5,
-            "volume_ratio_20": 0.900509212897841,
+            "return_20d_pct": 0.22988505747127963,
+            "avg_turnover_20": 333395378.5,
+            "volume_ratio_20": 0.9015744204728315,
             "signal": "量价平稳"
           },
           "weekly": [
@@ -25118,9 +25118,9 @@
               17.31,
               17.58,
               17.24,
-              17.42,
-              8902821.0,
-              155301000.0
+              17.44,
+              9361321.0,
+              163294100.0
             ]
           ]
         }
@@ -25398,27 +25398,27 @@
           "quote": {
             "thscode": "hk00525",
             "name": "广深铁路股份",
-            "last_price": 2.1,
+            "last_price": 2.095,
             "prev_price": 2.115,
             "open_price": 2.115,
             "high_price": 2.115,
             "low_price": 2.095,
-            "price_change": -0.015,
-            "price_change_ratio_pct": -0.71,
-            "volume": 1402000.0,
-            "turnover": 2947560.0,
-            "quote_time": "2026/12/21 14:45:42",
+            "price_change": -0.02,
+            "price_change_ratio_pct": -0.95,
+            "volume": 1424000.0,
+            "turnover": 2993704.0,
+            "quote_time": "2026/12/21 15:03:28",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835542000
+            "quote_ms": 1797836608000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": -1.869158878504673,
-            "max_drawdown_pct": -14.46028513238289,
-            "return_20d_pct": -4.109589041095885,
-            "avg_turnover_20": 6586086.0,
-            "volume_ratio_20": 0.7605468250050993,
+            "return_6m_pct": -2.102803738317749,
+            "max_drawdown_pct": -14.663951120162933,
+            "return_20d_pct": -4.337899543378986,
+            "avg_turnover_20": 6590076.0,
+            "volume_ratio_20": 0.7610201587224972,
             "signal": "价跌量缩"
           },
           "weekly": [
@@ -25652,9 +25652,9 @@
               2.115,
               2.115,
               2.095,
-              2.1,
-              1422000.0,
-              2989500.0
+              2.095,
+              1460000.0,
+              3069300.0
             ]
           ]
         }
@@ -25932,27 +25932,27 @@
           "quote": {
             "thscode": "hk00670",
             "name": "中国东方航空股份",
-            "last_price": 2.515,
+            "last_price": 2.52,
             "prev_price": 2.52,
             "open_price": 2.5,
             "high_price": 2.565,
             "low_price": 2.5,
-            "price_change": -0.005,
-            "price_change_ratio_pct": -0.2,
-            "volume": 18758000.0,
-            "turnover": 47509870.0,
-            "quote_time": "2026/12/21 14:46:35",
+            "price_change": 0.0,
+            "price_change_ratio_pct": 0.0,
+            "volume": 21842000.0,
+            "turnover": 55249580.0,
+            "quote_time": "2026/12/21 15:03:35",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835595000
+            "quote_ms": 1797836615000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": -30.76923076923077,
+            "return_6m_pct": -30.631868131868135,
             "max_drawdown_pct": -39.01098901098901,
-            "return_20d_pct": 6.779661016949157,
-            "avg_turnover_20": 44770393.5,
-            "volume_ratio_20": 0.9840308101632509,
+            "return_20d_pct": 6.991525423728806,
+            "avg_turnover_20": 44850138.5,
+            "volume_ratio_20": 0.9857058820845379,
             "signal": "量价平稳"
           },
           "weekly": [
@@ -26186,9 +26186,9 @@
               2.5,
               2.565,
               2.5,
-              2.52,
-              21534000.0,
-              54476500.0
+              2.525,
+              22168000.0,
+              56071400.0
             ]
           ]
         }
@@ -26466,27 +26466,27 @@
           "quote": {
             "thscode": "hk06936",
             "name": "顺丰控股",
-            "last_price": 29.76,
+            "last_price": 29.78,
             "prev_price": 29.76,
             "open_price": 29.76,
             "high_price": 30.26,
             "low_price": 29.7,
-            "price_change": 0.0,
-            "price_change_ratio_pct": 0.0,
-            "volume": 262600.0,
-            "turnover": 7830684.0,
-            "quote_time": "2026/12/21 14:45:44",
+            "price_change": 0.02,
+            "price_change_ratio_pct": 0.07,
+            "volume": 270200.0,
+            "turnover": 8056996.0,
+            "quote_time": "2026/12/21 15:03:20",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835544000
+            "quote_ms": 1797836600000
           },
           "metrics": {
             "bars": 130,
             "return_6m_pct": 1.7284962765593992,
             "max_drawdown_pct": -16.890721156718634,
             "return_20d_pct": -0.4679144385026812,
-            "avg_turnover_20": 16835149.0,
-            "volume_ratio_20": 0.672307509544073,
+            "avg_turnover_20": 16845574.0,
+            "volume_ratio_20": 0.6727199968792387,
             "signal": "量价平稳"
           },
           "weekly": [
@@ -26721,8 +26721,8 @@
               30.26,
               29.7,
               29.78,
-              269200.0,
-              8027200.0
+              276200.0,
+              8235700.000000001
             ]
           ]
         }
@@ -27000,27 +27000,27 @@
           "quote": {
             "thscode": "hk02202",
             "name": "万科企业",
-            "last_price": 1.925,
+            "last_price": 1.92,
             "prev_price": 1.93,
             "open_price": 1.885,
             "high_price": 1.93,
             "low_price": 1.88,
-            "price_change": -0.005,
-            "price_change_ratio_pct": -0.26,
-            "volume": 13882125.0,
-            "turnover": 26523162.35,
-            "quote_time": "2026/12/21 14:46:29",
+            "price_change": -0.01,
+            "price_change_ratio_pct": -0.52,
+            "volume": 14209825.0,
+            "turnover": 27152066.35,
+            "quote_time": "2026/12/21 15:03:34",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835589000
+            "quote_ms": 1797836614000
           },
           "metrics": {
             "bars": 130,
             "return_6m_pct": -24.409448818897637,
             "max_drawdown_pct": -38.07829181494662,
             "return_20d_pct": 2.6737967914438387,
-            "avg_turnover_20": 53979952.0,
-            "volume_ratio_20": 1.562815858706369,
+            "avg_turnover_20": 54000917.0,
+            "volume_ratio_20": 1.563421418048904,
             "signal": "价升量增"
           },
           "weekly": [
@@ -27255,8 +27255,8 @@
               1.93,
               1.88,
               1.92,
-              14206525.0,
-              27145700.0
+              14424925.0,
+              27565000.0
             ]
           ]
         }
@@ -27534,27 +27534,27 @@
           "quote": {
             "thscode": "hk03968",
             "name": "招商银行",
-            "last_price": 51.6,
+            "last_price": 51.5,
             "prev_price": 51.3,
             "open_price": 51.4,
             "high_price": 52.35,
             "low_price": 51.25,
-            "price_change": 0.3,
-            "price_change_ratio_pct": 0.58,
-            "volume": 9652444.0,
-            "turnover": 499616368.94,
-            "quote_time": "2026/12/21 14:46:42",
+            "price_change": 0.2,
+            "price_change_ratio_pct": 0.39,
+            "volume": 9986444.0,
+            "turnover": 516821981.44,
+            "quote_time": "2026/12/21 15:03:48",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835602000
+            "quote_ms": 1797836628000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": 11.83981931897151,
+            "return_6m_pct": 11.948401667824871,
             "max_drawdown_pct": -8.07852675469075,
-            "return_20d_pct": -1.3069640872331534,
-            "avg_turnover_20": 618216079.5,
-            "volume_ratio_20": 0.9083480125279518,
+            "return_20d_pct": -1.211145605764452,
+            "avg_turnover_20": 618761279.5,
+            "volume_ratio_20": 0.9091515676258415,
             "signal": "量价平稳"
           },
           "weekly": [
@@ -27788,9 +27788,9 @@
               51.4,
               52.35,
               51.25,
-              51.5,
-              9978444.0,
-              516410000.0
+              51.55,
+              10190110.0,
+              527314000.0
             ]
           ]
         }
@@ -28068,27 +28068,27 @@
           "quote": {
             "thscode": "hk02318",
             "name": "中国平安",
-            "last_price": 49.6,
+            "last_price": 49.62,
             "prev_price": 49.62,
             "open_price": 49.5,
             "high_price": 50.05,
             "low_price": 49.38,
-            "price_change": -0.02,
-            "price_change_ratio_pct": -0.04,
-            "volume": 16162244.0,
-            "turnover": 801821859.96,
-            "quote_time": "2026/12/21 14:46:35",
+            "price_change": 0.0,
+            "price_change_ratio_pct": 0.0,
+            "volume": 16835744.0,
+            "turnover": 835218318.96,
+            "quote_time": "2026/12/21 15:04:00",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835595000
+            "quote_ms": 1797836640000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": -9.691269307038763,
+            "return_6m_pct": -9.654883839394547,
             "max_drawdown_pct": -15.958795837893236,
-            "return_20d_pct": -0.12072434607646176,
-            "avg_turnover_20": 1484530326.5,
-            "volume_ratio_20": 0.8026286905646243,
+            "return_20d_pct": -0.08048289738431524,
+            "avg_turnover_20": 1486376721.5,
+            "volume_ratio_20": 0.8036650618462016,
             "signal": "量价平稳"
           },
           "weekly": [
@@ -28322,9 +28322,9 @@
               49.5,
               50.05,
               49.38,
-              49.64,
-              16801244.0,
-              833506400.0
+              49.66,
+              17545244.0,
+              870434299.9999999
             ]
           ]
         }
@@ -28602,27 +28602,27 @@
           "quote": {
             "thscode": "hk06030",
             "name": "中信证券",
-            "last_price": 19.93,
+            "last_price": 19.97,
             "prev_price": 19.681,
             "open_price": 19.78,
             "high_price": 20.14,
             "low_price": 19.72,
-            "price_change": 0.249,
-            "price_change_ratio_pct": 1.27,
-            "volume": 3773724.0,
-            "turnover": 75312176.04,
-            "quote_time": "2026/12/21 14:46:27",
+            "price_change": 0.289,
+            "price_change_ratio_pct": 1.47,
+            "volume": 3990224.0,
+            "turnover": 79629801.04,
+            "quote_time": "2026/12/21 15:02:56",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835587000
+            "quote_ms": 1797836576000
           },
           "metrics": {
             "bars": 130,
             "return_6m_pct": -26.710995187539034,
             "max_drawdown_pct": -35.95737856811946,
             "return_20d_pct": 5.4941568399344165,
-            "avg_turnover_20": 272439344.5,
-            "volume_ratio_20": 1.267877219411193,
+            "avg_turnover_20": 272642429.5,
+            "volume_ratio_20": 1.2688330900215972,
             "signal": "价升量增"
           },
           "weekly": [
@@ -28857,8 +28857,8 @@
               20.14,
               19.72,
               19.95,
-              3937224.0,
-              78572100.0
+              4140724.0,
+              82633799.99999999
             ]
           ]
         }
@@ -29136,27 +29136,27 @@
           "quote": {
             "thscode": "hk01880",
             "name": "中国中免",
-            "last_price": 39.96,
+            "last_price": 39.98,
             "prev_price": 40.24,
             "open_price": 40.26,
             "high_price": 40.44,
             "low_price": 39.8,
-            "price_change": -0.28,
-            "price_change_ratio_pct": -0.7,
-            "volume": 683800.0,
-            "turnover": 27355257.0,
-            "quote_time": "2026/12/21 14:46:05",
+            "price_change": -0.26,
+            "price_change_ratio_pct": -0.65,
+            "volume": 730300.0,
+            "turnover": 29212647.0,
+            "quote_time": "2026/12/21 15:03:25",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835565000
+            "quote_ms": 1797836605000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": -24.55537514632028,
+            "return_6m_pct": -24.442094928822257,
             "max_drawdown_pct": -28.857772006097914,
-            "return_20d_pct": -0.24962556165751826,
-            "avg_turnover_20": 52815525.0,
-            "volume_ratio_20": 1.7496990306316982,
+            "return_20d_pct": -0.09985022466300064,
+            "avg_turnover_20": 52825925.0,
+            "volume_ratio_20": 1.7500442094396313,
             "signal": "量价平稳"
           },
           "weekly": [
@@ -29390,9 +29390,9 @@
               40.26,
               40.44,
               39.8,
-              39.96,
-              730000.0,
-              29200700.0
+              40.02,
+              735200.0,
+              29408700.0
             ]
           ]
         }
@@ -29682,27 +29682,27 @@
           "quote": {
             "thscode": "hk00941",
             "name": "中国移动",
-            "last_price": 77.6,
+            "last_price": 77.65,
             "prev_price": 78.0,
             "open_price": 77.9,
             "high_price": 78.15,
             "low_price": 77.35,
-            "price_change": -0.4,
-            "price_change_ratio_pct": -0.51,
-            "volume": 7338280.0,
-            "turnover": 569387875.45,
-            "quote_time": "2026/12/21 14:46:44",
+            "price_change": -0.35,
+            "price_change_ratio_pct": -0.45,
+            "volume": 7952280.0,
+            "turnover": 617063900.45,
+            "quote_time": "2026/12/21 15:03:50",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835604000
+            "quote_ms": 1797836630000
           },
           "metrics": {
             "bars": 130,
             "return_6m_pct": -0.3209242618742003,
             "max_drawdown_pct": -5.969191270860086,
             "return_20d_pct": -1.6466117796073432,
-            "avg_turnover_20": 1041189018.0,
-            "volume_ratio_20": 0.8990941552710956,
+            "avg_turnover_20": 1043699653.0,
+            "volume_ratio_20": 0.9012683167964313,
             "signal": "量价平稳"
           },
           "weekly": [
@@ -29937,8 +29937,8 @@
               78.15,
               77.35,
               77.65,
-              7897780.0,
-              612832000.0
+              8544636.0,
+              663044700.0
             ]
           ]
         }
@@ -30223,20 +30223,20 @@
             "low_price": 8.61,
             "price_change": 0.135,
             "price_change_ratio_pct": 1.59,
-            "volume": 461000.0,
-            "turnover": 3984890.0,
-            "quote_time": "2026/12/21 14:45:05",
+            "volume": 485000.0,
+            "turnover": 4192465.0,
+            "quote_time": "2026/12/21 15:04:00",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835505000
+            "quote_ms": 1797836640000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": -3.8589857651245674,
+            "return_6m_pct": -3.9145907473309594,
             "max_drawdown_pct": -23.533561781898815,
-            "return_20d_pct": 3.470975463794135,
-            "avg_turnover_20": 9027739.5,
-            "volume_ratio_20": 0.7424680780772819,
+            "return_20d_pct": 3.411131059245953,
+            "avg_turnover_20": 9052379.5,
+            "volume_ratio_20": 0.7444511195243093,
             "signal": "价升量缩"
           },
           "weekly": [
@@ -30470,9 +30470,9 @@
               8.675,
               8.675,
               8.61,
-              8.645,
-              482000.0,
-              4166500.0
+              8.64,
+              539000.0,
+              4659300.0
             ]
           ]
         }
@@ -30756,27 +30756,27 @@
           "quote": {
             "thscode": "hk00317",
             "name": "中船防务",
-            "last_price": 11.54,
+            "last_price": 11.55,
             "prev_price": 11.45,
             "open_price": 11.45,
             "high_price": 11.65,
             "low_price": 11.43,
-            "price_change": 0.09,
-            "price_change_ratio_pct": 0.79,
-            "volume": 1050000.0,
-            "turnover": 12153220.0,
-            "quote_time": "2026/12/21 14:44:38",
+            "price_change": 0.1,
+            "price_change_ratio_pct": 0.87,
+            "volume": 1060600.0,
+            "turnover": 12275750.0,
+            "quote_time": "2026/12/21 15:02:47",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835478000
+            "quote_ms": 1797836567000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": -15.274113163295223,
+            "return_6m_pct": -15.200820873644094,
             "max_drawdown_pct": -32.345523329129875,
-            "return_20d_pct": 7.335190343546905,
-            "avg_turnover_20": 15342680.0,
-            "volume_ratio_20": 0.55286357910889,
+            "return_20d_pct": 7.4280408542247045,
+            "avg_turnover_20": 15363505.0,
+            "volume_ratio_20": 0.5535984708372916,
             "signal": "价升量缩"
           },
           "weekly": [
@@ -31010,9 +31010,9 @@
               11.45,
               11.65,
               11.43,
-              11.56,
-              1058600.0,
-              12252700.0
+              11.57,
+              1094600.0,
+              12669200.0
             ]
           ]
         }
@@ -31296,27 +31296,27 @@
           "quote": {
             "thscode": "hk03993",
             "name": "洛阳钼业",
-            "last_price": 11.24,
+            "last_price": 11.29,
             "prev_price": 11.11,
             "open_price": 11.19,
             "high_price": 11.39,
             "low_price": 11.14,
-            "price_change": 0.13,
-            "price_change_ratio_pct": 1.17,
-            "volume": 19885949.0,
-            "turnover": 223743574.64,
-            "quote_time": "2026/12/21 14:46:43",
+            "price_change": 0.18,
+            "price_change_ratio_pct": 1.62,
+            "volume": 20942949.0,
+            "turnover": 235651449.14,
+            "quote_time": "2026/12/21 15:03:56",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835603000
+            "quote_ms": 1797836636000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": -41.563146997929614,
+            "return_6m_pct": -41.511387163561075,
             "max_drawdown_pct": -48.524844720496894,
-            "return_20d_pct": 5.612722170252571,
-            "avg_turnover_20": 345584133.0,
-            "volume_ratio_20": 0.9124836189955329,
+            "return_20d_pct": 5.706267539756804,
+            "avg_turnover_20": 346155708.0,
+            "volume_ratio_20": 0.9139332258343252,
             "signal": "量价平稳"
           },
           "weekly": [
@@ -31550,9 +31550,9 @@
               11.19,
               11.39,
               11.14,
-              11.29,
-              20839449.0,
-              234483000.0
+              11.3,
+              21852449.0,
+              245914500.0
             ]
           ]
         }
@@ -31830,27 +31830,27 @@
           "quote": {
             "thscode": "hk02899",
             "name": "紫金矿业",
-            "last_price": 24.54,
+            "last_price": 24.6,
             "prev_price": 25.04,
             "open_price": 24.96,
             "high_price": 25.06,
             "low_price": 24.48,
-            "price_change": -0.5,
-            "price_change_ratio_pct": -2.0,
-            "volume": 13019007.0,
-            "turnover": 321890029.61,
-            "quote_time": "2026/12/21 14:46:45",
+            "price_change": -0.44,
+            "price_change_ratio_pct": -1.76,
+            "volume": 14181307.0,
+            "turnover": 350480072.11,
+            "quote_time": "2026/12/21 15:03:53",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835605000
+            "quote_ms": 1797836633000
           },
           "metrics": {
             "bars": 130,
             "return_6m_pct": -24.576894775570267,
             "max_drawdown_pct": -41.39004149377593,
             "return_20d_pct": 2.4146544546211457,
-            "avg_turnover_20": 1154027502.5,
-            "volume_ratio_20": 0.6890507570220707,
+            "avg_turnover_20": 1155360007.5,
+            "volume_ratio_20": 0.6898493365937988,
             "signal": "价升量缩"
           },
           "weekly": [
@@ -32085,8 +32085,8 @@
               25.06,
               24.48,
               24.6,
-              14148307.0,
-              349668200.0
+              15231928.0,
+              376318300.0
             ]
           ]
         }
@@ -32370,27 +32370,27 @@
           "quote": {
             "thscode": "hk03757",
             "name": "罗博特科",
-            "last_price": 147.9,
+            "last_price": 148.6,
             "prev_price": 147.7,
             "open_price": 145.6,
             "high_price": 150.5,
             "low_price": 145.6,
-            "price_change": 0.2,
-            "price_change_ratio_pct": 0.14,
-            "volume": 100700.0,
-            "turnover": 14962730.0,
-            "quote_time": "2026/12/21 14:42:17",
+            "price_change": 0.9,
+            "price_change_ratio_pct": 0.61,
+            "volume": 103050.0,
+            "turnover": 15311210.0,
+            "quote_time": "2026/12/21 15:03:12",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835337000
+            "quote_ms": 1797836592000
           },
           "metrics": {
             "bars": 58,
-            "return_6m_pct": -64.14092664092664,
+            "return_6m_pct": -64.23745173745175,
             "max_drawdown_pct": -69.67102298332583,
-            "return_20d_pct": 4.1345480028030845,
-            "avg_turnover_20": 88772315.0,
-            "volume_ratio_20": 1.1200338480795184,
+            "return_20d_pct": 3.854239663629988,
+            "avg_turnover_20": 88879105.0,
+            "volume_ratio_20": 1.1215712324634086,
             "signal": "价升量增"
           },
           "weekly": [
@@ -32507,9 +32507,9 @@
               145.6,
               150.5,
               145.6,
-              148.6,
-              102600.0,
-              15244300.0
+              148.2,
+              117000.0,
+              17380100.0
             ]
           ]
         }
@@ -32805,27 +32805,27 @@
           "quote": {
             "thscode": "hk02359",
             "name": "药明康德",
-            "last_price": 198.3,
+            "last_price": 199.0,
             "prev_price": 191.3,
             "open_price": 191.0,
             "high_price": 199.5,
             "low_price": 190.2,
-            "price_change": 7.0,
-            "price_change_ratio_pct": 3.66,
-            "volume": 3888596.0,
-            "turnover": 763166414.1,
-            "quote_time": "2026/12/21 14:46:44",
+            "price_change": 7.7,
+            "price_change_ratio_pct": 4.03,
+            "volume": 4048463.0,
+            "turnover": 794946876.0,
+            "quote_time": "2026/12/21 15:03:56",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835604000
+            "quote_ms": 1797836636000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": 63.39788862366807,
+            "return_6m_pct": 63.0697804135804,
             "max_drawdown_pct": -19.48764867337602,
-            "return_20d_pct": 4.952581664910416,
-            "avg_turnover_20": 1083459451.0,
-            "volume_ratio_20": 0.780786996190629,
+            "return_20d_pct": 4.741833508956805,
+            "avg_turnover_20": 1085073426.0,
+            "volume_ratio_20": 0.7819065683549216,
             "signal": "价升量缩"
           },
           "weekly": [
@@ -33059,9 +33059,9 @@
               191.0,
               199.5,
               190.2,
-              199.2,
-              4029092.0,
-              791090200.0
+              198.8,
+              4191378.0,
+              823369700.0
             ]
           ]
         }
@@ -33339,27 +33339,27 @@
           "quote": {
             "thscode": "hk02603",
             "name": "吉宏股份",
-            "last_price": 8.85,
+            "last_price": 8.875,
             "prev_price": 8.7,
             "open_price": 8.7,
             "high_price": 8.885,
             "low_price": 8.7,
-            "price_change": 0.15,
-            "price_change_ratio_pct": 1.72,
-            "volume": 821000.0,
-            "turnover": 7239760.0,
-            "quote_time": "2026/12/21 14:46:11",
+            "price_change": 0.175,
+            "price_change_ratio_pct": 2.01,
+            "volume": 857500.0,
+            "turnover": 7563425.0,
+            "quote_time": "2026/12/21 14:58:35",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835571000
+            "quote_ms": 1797836315000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": -41.75744848405303,
+            "return_6m_pct": -41.921512009450055,
             "max_drawdown_pct": -52.09207393128473,
-            "return_20d_pct": -9.346271705822263,
-            "avg_turnover_20": 8941223.5,
-            "volume_ratio_20": 0.9345095191620709,
+            "return_20d_pct": -9.601634320735442,
+            "avg_turnover_20": 8961868.5,
+            "volume_ratio_20": 0.9366809247853111,
             "signal": "量价平稳"
           },
           "weekly": [
@@ -33593,9 +33593,9 @@
               8.7,
               8.885,
               8.7,
-              8.875,
-              857500.0,
-              7563400.0
+              8.85,
+              904000.0,
+              7976300.0
             ]
           ]
         }
@@ -33886,20 +33886,20 @@
             "low_price": 0.495,
             "price_change": -0.02,
             "price_change_ratio_pct": -3.81,
-            "volume": 3142000.0,
-            "turnover": 1599020.0,
-            "quote_time": "2026/12/21 14:40:32",
+            "volume": 3168000.0,
+            "turnover": 1612150.0,
+            "quote_time": "2026/12/21 15:00:51",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835232000
+            "quote_ms": 1797836451000
           },
           "metrics": {
             "bars": 130,
             "return_6m_pct": -34.41558441558442,
             "max_drawdown_pct": -35.256410256410255,
             "return_20d_pct": -5.607476635514019,
-            "avg_turnover_20": 1504401.0,
-            "volume_ratio_20": 1.754311915080711,
+            "avg_turnover_20": 1504851.0,
+            "volume_ratio_20": 1.7548772062056404,
             "signal": "价跌量增"
           },
           "weekly": [
@@ -34134,8 +34134,8 @@
               0.52,
               0.495,
               0.505,
-              3168000.0,
-              1612200.0
+              3186000.0,
+              1621200.0
             ]
           ]
         }
@@ -34413,27 +34413,27 @@
           "quote": {
             "thscode": "hk00857",
             "name": "中国石油股份",
-            "last_price": 9.4,
+            "last_price": 9.36,
             "prev_price": 9.31,
             "open_price": 9.25,
             "high_price": 9.42,
             "low_price": 9.23,
-            "price_change": 0.09,
-            "price_change_ratio_pct": 0.97,
-            "volume": 93833866.0,
-            "turnover": 874816350.785,
-            "quote_time": "2026/12/21 14:46:37",
+            "price_change": 0.05,
+            "price_change_ratio_pct": 0.54,
+            "volume": 99591866.0,
+            "turnover": 928792848.785,
+            "quote_time": "2026/12/21 15:03:54",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835597000
+            "quote_ms": 1797836634000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": 2.4392911835484643,
+            "return_6m_pct": 2.329905928680831,
             "max_drawdown_pct": -16.635859519408513,
-            "return_20d_pct": -5.879396984924612,
-            "avg_turnover_20": 781520960.0,
-            "volume_ratio_20": 0.7296824432447376,
+            "return_20d_pct": -5.979899497487429,
+            "avg_turnover_20": 783876130.0,
+            "volume_ratio_20": 0.7319096262989304,
             "signal": "价跌量缩"
           },
           "weekly": [
@@ -34667,9 +34667,9 @@
               9.25,
               9.42,
               9.23,
-              9.365,
-              99267866.0,
-              925759800.0
+              9.355,
+              104297691.0,
+              972863200.0000001
             ]
           ]
         }
@@ -34947,27 +34947,27 @@
           "quote": {
             "thscode": "hk01330",
             "name": "绿色动力环保",
-            "last_price": 6.405,
+            "last_price": 6.4,
             "prev_price": 6.345,
             "open_price": 6.31,
             "high_price": 6.44,
             "low_price": 6.31,
-            "price_change": 0.06,
-            "price_change_ratio_pct": 0.95,
-            "volume": 277000.0,
-            "turnover": 1770480.0,
-            "quote_time": "2026/12/21 14:46:28",
+            "price_change": 0.055,
+            "price_change_ratio_pct": 0.87,
+            "volume": 288000.0,
+            "turnover": 1840880.0,
+            "quote_time": "2026/12/21 15:02:52",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835588000
+            "quote_ms": 1797836572000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": 12.438510189739983,
+            "return_6m_pct": 12.87772312016866,
             "max_drawdown_pct": -13.879128601546032,
-            "return_20d_pct": -1.7651573292402079,
-            "avg_turnover_20": 4480931.5,
-            "volume_ratio_20": 0.5781622840652285,
+            "return_20d_pct": -1.3814274750575617,
+            "avg_turnover_20": 4490221.5,
+            "volume_ratio_20": 0.5793529517596467,
             "signal": "量价平稳"
           },
           "weekly": [
@@ -35201,9 +35201,9 @@
               6.31,
               6.44,
               6.31,
-              6.4,
-              287000.0,
-              1834500.0
+              6.425,
+              316000.0,
+              2020300.0
             ]
           ]
         }
@@ -35505,27 +35505,27 @@
           "quote": {
             "thscode": "hk09607",
             "name": "彤程新材",
-            "last_price": 36.12,
+            "last_price": 36.16,
             "prev_price": 35.48,
             "open_price": 34.66,
             "high_price": 36.44,
             "low_price": 34.66,
-            "price_change": 0.64,
-            "price_change_ratio_pct": 1.8,
-            "volume": 276500.0,
-            "turnover": 9990298.4,
-            "quote_time": "2026/12/21 14:43:21",
+            "price_change": 0.68,
+            "price_change_ratio_pct": 1.92,
+            "volume": 298000.0,
+            "turnover": 10766838.4,
+            "quote_time": "2026/12/21 15:03:06",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835401000
+            "quote_ms": 1797836586000
           },
           "metrics": {
             "bars": 58,
-            "return_6m_pct": -9.554777388694347,
+            "return_6m_pct": -9.904952476238105,
             "max_drawdown_pct": -20.886699507389174,
-            "return_20d_pct": 5.299941758881754,
-            "avg_turnover_20": 14465375.0,
-            "volume_ratio_20": 0.5928849698928751,
+            "return_20d_pct": 4.892253931275481,
+            "avg_turnover_20": 14467360.0,
+            "volume_ratio_20": 0.5929655976163513,
             "signal": "价升量缩"
           },
           "weekly": [
@@ -35642,9 +35642,9 @@
               34.66,
               36.44,
               34.66,
-              36.16,
-              297900.0,
-              10763200.0
+              36.02,
+              299000.0,
+              10802900.0
             ]
           ]
         }
@@ -35922,27 +35922,27 @@
           "quote": {
             "thscode": "hk01772",
             "name": "赣锋锂业",
-            "last_price": 20.18,
+            "last_price": 20.24,
             "prev_price": 19.9,
             "open_price": 19.72,
-            "high_price": 20.24,
+            "high_price": 20.26,
             "low_price": 19.68,
-            "price_change": 0.28,
-            "price_change_ratio_pct": 1.41,
-            "volume": 5908560.0,
-            "turnover": 118280069.0,
-            "quote_time": "2026/12/21 14:46:38",
+            "price_change": 0.34,
+            "price_change_ratio_pct": 1.71,
+            "volume": 6573960.0,
+            "turnover": 131737159.0,
+            "quote_time": "2026/12/21 15:03:57",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835598000
+            "quote_ms": 1797836637000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": -66.54004954582989,
+            "return_6m_pct": -66.57308009909167,
             "max_drawdown_pct": -68.8356729975227,
-            "return_20d_pct": 1.3506753376688607,
-            "avg_turnover_20": 263838162.5,
-            "volume_ratio_20": 1.0950526879436009,
+            "return_20d_pct": 1.2506253126563394,
+            "avg_turnover_20": 264390502.5,
+            "volume_ratio_20": 1.0973116426300882,
             "signal": "量价平稳"
           },
           "weekly": [
@@ -36174,11 +36174,11 @@
             [
               1797811200000,
               19.72,
-              20.26,
+              20.3,
               19.68,
-              20.26,
-              6501960.0,
-              130279900.0
+              20.24,
+              7047360.0,
+              141326700.0
             ]
           ]
         }
@@ -36456,27 +36456,27 @@
           "quote": {
             "thscode": "hk06031",
             "name": "三一重工",
-            "last_price": 15.1,
+            "last_price": 15.11,
             "prev_price": 15.19,
             "open_price": 15.19,
             "high_price": 15.19,
             "low_price": 14.82,
-            "price_change": -0.09,
-            "price_change_ratio_pct": -0.59,
-            "volume": 3437023.0,
-            "turnover": 51437173.42,
-            "quote_time": "2026/12/21 14:46:41",
+            "price_change": -0.08,
+            "price_change_ratio_pct": -0.53,
+            "volume": 3762423.0,
+            "turnover": 56350243.42,
+            "quote_time": "2026/12/21 15:03:13",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835601000
+            "quote_ms": 1797836593000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": -29.01408450704226,
+            "return_6m_pct": -29.201877934272304,
             "max_drawdown_pct": -32.018779342723,
-            "return_20d_pct": -2.7652733118971207,
-            "avg_turnover_20": 80243220.5,
-            "volume_ratio_20": 0.7525849564121019,
+            "return_20d_pct": -3.0225080385852143,
+            "avg_turnover_20": 80336150.5,
+            "volume_ratio_20": 0.7534681078876767,
             "signal": "价跌量缩"
           },
           "weekly": [
@@ -36710,9 +36710,9 @@
               15.19,
               15.19,
               14.82,
-              15.12,
-              3762223.0,
-              56347200.0
+              15.08,
+              3885423.0,
+              58205800.0
             ]
           ]
         }
@@ -36990,27 +36990,27 @@
           "quote": {
             "thscode": "hk01766",
             "name": "中国中车",
-            "last_price": 5.71,
+            "last_price": 5.715,
             "prev_price": 5.855,
             "open_price": 5.79,
             "high_price": 5.835,
             "low_price": 5.67,
-            "price_change": -0.145,
-            "price_change_ratio_pct": -2.48,
-            "volume": 38487626.0,
-            "turnover": 219994050.73,
-            "quote_time": "2026/12/21 14:46:35",
+            "price_change": -0.14,
+            "price_change_ratio_pct": -2.39,
+            "volume": 41814276.0,
+            "turnover": 238972462.23,
+            "quote_time": "2026/12/21 15:04:03",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835595000
+            "quote_ms": 1797836643000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": 12.094395280235993,
+            "return_6m_pct": 11.799410029498514,
             "max_drawdown_pct": -14.591937069813177,
-            "return_20d_pct": 3.542234332425065,
-            "avg_turnover_20": 122918413.5,
-            "volume_ratio_20": 1.0440006232310624,
+            "return_20d_pct": 3.2697547683923744,
+            "avg_turnover_20": 124251033.5,
+            "volume_ratio_20": 1.0553280484424212,
             "signal": "量价平稳"
           },
           "weekly": [
@@ -37244,9 +37244,9 @@
               5.79,
               5.835,
               5.67,
-              5.7,
-              41555276.0,
-              237495900.0
+              5.685,
+              46235276.0,
+              264148300.00000003
             ]
           ]
         }
@@ -37524,27 +37524,27 @@
           "quote": {
             "thscode": "hk02384",
             "name": "东山精密",
-            "last_price": 73.7,
+            "last_price": 73.65,
             "prev_price": 72.65,
             "open_price": 72.75,
             "high_price": 74.75,
             "low_price": 72.5,
-            "price_change": 1.05,
-            "price_change_ratio_pct": 1.45,
-            "volume": 781900.0,
-            "turnover": 57512730.0,
-            "quote_time": "2026/12/21 14:45:12",
+            "price_change": 1.0,
+            "price_change_ratio_pct": 1.38,
+            "volume": 790700.0,
+            "turnover": 58160815.0,
+            "quote_time": "2026/12/21 15:03:51",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835512000
+            "quote_ms": 1797836631000
           },
           "metrics": {
             "bars": 39,
-            "return_6m_pct": -14.451538015089959,
+            "return_6m_pct": -14.683691236215912,
             "max_drawdown_pct": -26.754164563351846,
-            "return_20d_pct": -11.789347695990415,
-            "avg_turnover_20": 135665850.0,
-            "volume_ratio_20": 0.5977136199420789,
+            "return_20d_pct": -12.02872531418312,
+            "avg_turnover_20": 135695280.0,
+            "volume_ratio_20": 0.5978591020804137,
             "signal": "价跌量缩"
           },
           "weekly": [
@@ -37625,9 +37625,9 @@
               72.75,
               74.75,
               72.5,
-              73.7,
-              789500.0,
-              58072500.0
+              73.5,
+              797500.0,
+              58661100.0
             ]
           ]
         }
@@ -37941,27 +37941,27 @@
           "quote": {
             "thscode": "hk02692",
             "name": "兆威机电",
-            "last_price": 38.84,
+            "last_price": 38.78,
             "prev_price": 35.3,
             "open_price": 35.8,
             "high_price": 41.5,
             "low_price": 35.8,
-            "price_change": 3.54,
-            "price_change_ratio_pct": 10.03,
-            "volume": 5680300.0,
-            "turnover": 220680903.6,
-            "quote_time": "2026/12/21 14:46:40",
+            "price_change": 3.48,
+            "price_change_ratio_pct": 9.86,
+            "volume": 5769700.0,
+            "turnover": 224154763.6,
+            "quote_time": "2026/12/21 15:03:42",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835600000
+            "quote_ms": 1797836622000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": -35.663643858202796,
+            "return_6m_pct": -36.22423742786479,
             "max_drawdown_pct": -61.62469536961819,
-            "return_20d_pct": 40.15804597701151,
-            "avg_turnover_20": 136068061.5,
-            "volume_ratio_20": 1.108812542500885,
+            "return_20d_pct": 38.93678160919541,
+            "avg_turnover_20": 136234696.5,
+            "volume_ratio_20": 1.1099452431756098,
             "signal": "价升量增"
           },
           "weekly": [
@@ -38195,9 +38195,9 @@
               35.8,
               41.5,
               35.8,
-              39.02,
-              5764800.0,
-              223964500.0
+              38.68,
+              5851100.0,
+              227297200.0
             ]
           ]
         }
@@ -38481,27 +38481,27 @@
           "quote": {
             "thscode": "hk02865",
             "name": "钧达股份",
-            "last_price": 9.685,
+            "last_price": 9.69,
             "prev_price": 9.415,
             "open_price": 9.68,
             "high_price": 9.74,
             "low_price": 9.455,
-            "price_change": 0.27,
-            "price_change_ratio_pct": 2.87,
-            "volume": 2907100.0,
-            "turnover": 27970978.0,
-            "quote_time": "2026/12/21 14:46:26",
+            "price_change": 0.275,
+            "price_change_ratio_pct": 2.92,
+            "volume": 2946400.0,
+            "turnover": 28351770.5,
+            "quote_time": "2026/12/21 15:03:46",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835586000
+            "quote_ms": 1797836626000
           },
           "metrics": {
             "bars": 130,
             "return_6m_pct": -64.9602026049204,
             "max_drawdown_pct": -68.88567293777135,
             "return_20d_pct": 3.0867482703565763,
-            "avg_turnover_20": 64221385.0,
-            "volume_ratio_20": 0.44690486769598853,
+            "avg_turnover_20": 64238675.0,
+            "volume_ratio_20": 0.44702955199499417,
             "signal": "价升量缩"
           },
           "weekly": [
@@ -38736,8 +38736,8 @@
               9.74,
               9.455,
               9.685,
-              2936700.0,
-              28257800.000000004
+              2972400.0,
+              28603600.0
             ]
           ]
         }
@@ -39015,27 +39015,27 @@
           "quote": {
             "thscode": "hk02208",
             "name": "金风科技",
-            "last_price": 6.665,
+            "last_price": 6.67,
             "prev_price": 6.615,
             "open_price": 6.55,
             "high_price": 6.725,
             "low_price": 6.55,
-            "price_change": 0.05,
-            "price_change_ratio_pct": 0.76,
-            "volume": 3876400.0,
-            "turnover": 25854993.0,
-            "quote_time": "2026/12/21 14:46:18",
+            "price_change": 0.055,
+            "price_change_ratio_pct": 0.83,
+            "volume": 3974200.0,
+            "turnover": 26507024.0,
+            "quote_time": "2026/12/21 15:03:40",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835578000
+            "quote_ms": 1797836620000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": -38.46863468634686,
+            "return_6m_pct": -38.56088560885609,
             "max_drawdown_pct": -47.705627705627705,
-            "return_20d_pct": 1.3677811550151908,
-            "avg_turnover_20": 45530997.0,
-            "volume_ratio_20": 0.612974865880717,
+            "return_20d_pct": 1.2158054711246313,
+            "avg_turnover_20": 45563262.0,
+            "volume_ratio_20": 0.613397855162929,
             "signal": "量价平稳"
           },
           "weekly": [
@@ -39269,9 +39269,9 @@
               6.55,
               6.725,
               6.55,
-              6.67,
-              3973800.0,
-              26504400.0
+              6.66,
+              4070600.0,
+              27149699.999999996
             ]
           ]
         }
@@ -39549,27 +39549,27 @@
           "quote": {
             "thscode": "hk03750",
             "name": "宁德时代",
-            "last_price": 306.0,
+            "last_price": 307.0,
             "prev_price": 298.2,
             "open_price": 298.0,
-            "high_price": 306.2,
+            "high_price": 307.4,
             "low_price": 297.6,
-            "price_change": 7.8,
-            "price_change_ratio_pct": 2.62,
-            "volume": 1539403.0,
-            "turnover": 466486450.7,
-            "quote_time": "2026/12/21 14:46:41",
+            "price_change": 8.8,
+            "price_change_ratio_pct": 2.95,
+            "volume": 1671841.0,
+            "turnover": 507105504.7,
+            "quote_time": "2026/12/21 15:03:55",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835601000
+            "quote_ms": 1797836635000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": -56.694028935493556,
+            "return_6m_pct": -56.637640952336646,
             "max_drawdown_pct": -60.64135413191495,
-            "return_20d_pct": -7.302353651176818,
-            "avg_turnover_20": 1283219885.5,
-            "volume_ratio_20": 1.1042100596963011,
+            "return_20d_pct": -7.1816535908267864,
+            "avg_turnover_20": 1285041505.5,
+            "volume_ratio_20": 1.1057761889921887,
             "signal": "价跌量增"
           },
           "weekly": [
@@ -39801,11 +39801,11 @@
             [
               1797811200000,
               298.0,
-              307.4,
+              308.0,
               297.6,
-              307.2,
-              1655841.0,
-              502192200.0
+              307.6,
+              1774376.0,
+              538624600.0
             ]
           ]
         }
@@ -40083,27 +40083,27 @@
           "quote": {
             "thscode": "hk01072",
             "name": "东方电气",
-            "last_price": 14.56,
+            "last_price": 14.57,
             "prev_price": 14.34,
             "open_price": 14.44,
             "high_price": 14.65,
             "low_price": 14.43,
-            "price_change": 0.22,
-            "price_change_ratio_pct": 1.53,
-            "volume": 1958224.0,
-            "turnover": 28472348.4,
-            "quote_time": "2026/12/21 14:45:52",
+            "price_change": 0.23,
+            "price_change_ratio_pct": 1.6,
+            "volume": 2036424.0,
+            "turnover": 29611464.8,
+            "quote_time": "2026/12/21 15:03:12",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835552000
+            "quote_ms": 1797836592000
           },
           "metrics": {
             "bars": 130,
-            "return_6m_pct": -41.375286685711984,
+            "return_6m_pct": -41.41552327686798,
             "max_drawdown_pct": -46.541005029105456,
-            "return_20d_pct": 0.20632737276480295,
-            "avg_turnover_20": 42520697.0,
-            "volume_ratio_20": 0.607135817739921,
+            "return_20d_pct": 0.13755158184320937,
+            "avg_turnover_20": 42556402.0,
+            "volume_ratio_20": 0.6076389597881717,
             "signal": "量价平稳"
           },
           "weekly": [
@@ -40337,9 +40337,9 @@
               14.44,
               14.65,
               14.43,
-              14.57,
-              2036024.0,
-              29605600.0
+              14.56,
+              2085084.0,
+              30319699.999999996
             ]
           ]
         }
@@ -40617,27 +40617,27 @@
           "quote": {
             "thscode": "hk03678",
             "name": "弘业期货",
-            "last_price": 1.69,
+            "last_price": 1.7,
             "prev_price": 1.655,
             "open_price": 1.65,
             "high_price": 1.7,
             "low_price": 1.65,
-            "price_change": 0.035,
-            "price_change_ratio_pct": 2.11,
-            "volume": 1558000.0,
-            "turnover": 2623275.0,
-            "quote_time": "2026/12/21 14:41:45",
+            "price_change": 0.045,
+            "price_change_ratio_pct": 2.72,
+            "volume": 1647000.0,
+            "turnover": 2774425.0,
+            "quote_time": "2026/12/21 15:03:09",
             "currency": "HKD",
             "is_index": false,
-            "quote_ms": 1797835305000
+            "quote_ms": 1797836589000
           },
           "metrics": {
             "bars": 130,
             "return_6m_pct": -31.589537223340038,
             "max_drawdown_pct": -39.69171483622351,
             "return_20d_pct": 2.7190332326283873,
-            "avg_turnover_20": 3427641.0,
-            "volume_ratio_20": 0.8507166021550371,
+            "avg_turnover_20": 3429851.0,
+            "volume_ratio_20": 0.8512605921121457,
             "signal": "价升量缩"
           },
           "weekly": [
@@ -40872,8 +40872,8 @@
               1.7,
               1.65,
               1.7,
-              1641000.0,
-              2764200.0
+              1667000.0,
+              2808399.9999999995
             ]
           ]
         }
