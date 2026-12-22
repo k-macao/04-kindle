@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-21T01:56:04+00:00",
+  "checked": "2026-12-22T03:44:35+00:00",
   "providers": [
     "direct",
     "rsshub",
@@ -8,13 +8,13 @@
     "bridge"
   ],
   "summary": {
-    "ok": 19,
+    "ok": 17,
     "total": 25,
-    "items": 158,
+    "items": 160,
     "by_provider": {
       "direct": 2,
-      "rsshub": 13,
-      "mirror": 3,
+      "bridge": 4,
+      "mirror": 10,
       "native": 1
     }
   },
@@ -41,8 +41,8 @@
       "name": "华尔街见闻 · 要闻快讯",
       "group": "flash",
       "ok": true,
-      "provider": "rsshub",
-      "count": 12,
+      "provider": "bridge",
+      "count": 9,
       "error": "",
       "attempts": [
         {
@@ -54,6 +54,30 @@
         {
           "provider": "rsshub",
           "label": "https://rsshub.rss.tips",
+          "ok": false,
+          "error": "The read operation timed out"
+        },
+        {
+          "provider": "mirror",
+          "label": "https://rsshub.cups.moe",
+          "ok": false,
+          "error": "XML 解析失败：syntax error: line 1, column 0"
+        },
+        {
+          "provider": "mirror",
+          "label": "https://rsshub.app",
+          "ok": false,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "provider": "mirror",
+          "label": "https://rsshub.isrss.com",
+          "ok": false,
+          "error": "The read operation timed out"
+        },
+        {
+          "provider": "bridge",
+          "label": "RSS-Bridge rss-bridge.org/bridge01",
           "ok": true,
           "error": ""
         }
@@ -65,7 +89,7 @@
       "group": "flash",
       "ok": true,
       "provider": "direct",
-      "count": 12,
+      "count": 10,
       "error": "",
       "attempts": [
         {
@@ -81,8 +105,8 @@
       "name": "华尔街见闻 · A 股快讯",
       "group": "flash",
       "ok": true,
-      "provider": "rsshub",
-      "count": 6,
+      "provider": "mirror",
+      "count": 5,
       "error": "",
       "attempts": [
         {
@@ -94,6 +118,12 @@
         {
           "provider": "rsshub",
           "label": "https://rsshub.rss.tips",
+          "ok": false,
+          "error": "HTTP Error 502: Bad Gateway"
+        },
+        {
+          "provider": "mirror",
+          "label": "https://rsshub.cups.moe",
           "ok": true,
           "error": ""
         }
@@ -104,13 +134,19 @@
       "name": "同花顺 · 实时财经新闻",
       "group": "flash",
       "ok": true,
-      "provider": "rsshub",
-      "count": 12,
+      "provider": "mirror",
+      "count": 10,
       "error": "",
       "attempts": [
         {
           "provider": "rsshub",
           "label": "https://rsshub.rss.tips",
+          "ok": false,
+          "error": "HTTP Error 502: Bad Gateway"
+        },
+        {
+          "provider": "mirror",
+          "label": "https://rsshub.cups.moe",
           "ok": true,
           "error": ""
         }
@@ -121,13 +157,13 @@
       "name": "第一财经 · 简报",
       "group": "flash",
       "ok": true,
-      "provider": "rsshub",
+      "provider": "mirror",
       "count": 12,
       "error": "",
       "attempts": [
         {
-          "provider": "rsshub",
-          "label": "https://rsshub.rss.tips",
+          "provider": "mirror",
+          "label": "https://rsshub.cups.moe",
           "ok": true,
           "error": ""
         }
@@ -140,14 +176,8 @@
       "ok": false,
       "provider": "",
       "count": 0,
-      "error": "rsshub/https://rsshub.rss.tips: The read operation timed out；mirror/https://rsshub.cups.moe: The read operation timed out；mirror/https://rsshub.app: HTTP Error 403: Forbidden",
+      "error": "mirror/https://rsshub.cups.moe: The read operation timed out；mirror/https://rsshub.app: HTTP Error 403: Forbidden；mirror/https://rsshub.isrss.com: The read operation timed out",
       "attempts": [
-        {
-          "provider": "rsshub",
-          "label": "https://rsshub.rss.tips",
-          "ok": false,
-          "error": "The read operation timed out"
-        },
         {
           "provider": "mirror",
           "label": "https://rsshub.cups.moe",
@@ -197,13 +227,13 @@
       "name": "华尔街见闻 · 要闻文章",
       "group": "depth",
       "ok": true,
-      "provider": "rsshub",
+      "provider": "mirror",
       "count": 12,
       "error": "",
       "attempts": [
         {
-          "provider": "rsshub",
-          "label": "https://rsshub.rss.tips",
+          "provider": "mirror",
+          "label": "https://rsshub.cups.moe",
           "ok": true,
           "error": ""
         }
@@ -214,13 +244,13 @@
       "name": "财新 · 最新",
       "group": "depth",
       "ok": true,
-      "provider": "rsshub",
+      "provider": "mirror",
       "count": 12,
       "error": "",
       "attempts": [
         {
-          "provider": "rsshub",
-          "label": "https://rsshub.rss.tips",
+          "provider": "mirror",
+          "label": "https://rsshub.cups.moe",
           "ok": true,
           "error": ""
         }
@@ -236,12 +266,6 @@
       "error": "",
       "attempts": [
         {
-          "provider": "rsshub",
-          "label": "https://rsshub.rss.tips",
-          "ok": false,
-          "error": "The read operation timed out"
-        },
-        {
           "provider": "mirror",
           "label": "https://rsshub.cups.moe",
           "ok": true,
@@ -255,15 +279,9 @@
       "group": "depth",
       "ok": true,
       "provider": "mirror",
-      "count": 7,
+      "count": 10,
       "error": "",
       "attempts": [
-        {
-          "provider": "rsshub",
-          "label": "https://rsshub.rss.tips",
-          "ok": false,
-          "error": "The read operation timed out"
-        },
         {
           "provider": "mirror",
           "label": "https://rsshub.cups.moe",
@@ -277,13 +295,13 @@
       "name": "第一财经 · 最新",
       "group": "depth",
       "ok": true,
-      "provider": "rsshub",
-      "count": 11,
+      "provider": "mirror",
+      "count": 10,
       "error": "",
       "attempts": [
         {
-          "provider": "rsshub",
-          "label": "https://rsshub.rss.tips",
+          "provider": "mirror",
+          "label": "https://rsshub.cups.moe",
           "ok": true,
           "error": ""
         }
@@ -293,34 +311,11 @@
       "key": "CAIXIN_WEEKLY",
       "name": "财新周刊",
       "group": "depth",
-      "ok": true,
-      "provider": "rsshub",
-      "count": 1,
-      "error": "",
-      "attempts": [
-        {
-          "provider": "rsshub",
-          "label": "https://rsshub.rss.tips",
-          "ok": true,
-          "error": ""
-        }
-      ]
-    },
-    {
-      "key": "WSCN_HK",
-      "name": "华尔街见闻 · 港股快讯",
-      "group": "flash",
       "ok": false,
       "provider": "",
       "count": 0,
-      "error": "rsshub/https://rsshub.rss.tips: The read operation timed out；mirror/https://rsshub.cups.moe: XML 解析失败：syntax error: line 1, column 0；mirror/https://rsshub.app: HTTP Error 403: Forbidden",
+      "error": "mirror/https://rsshub.cups.moe: XML 解析失败：syntax error: line 1, column 0；mirror/https://rsshub.app: HTTP Error 403: Forbidden；mirror/https://rsshub.isrss.com: The read operation timed out",
       "attempts": [
-        {
-          "provider": "rsshub",
-          "label": "https://rsshub.rss.tips",
-          "ok": false,
-          "error": "The read operation timed out"
-        },
         {
           "provider": "mirror",
           "label": "https://rsshub.cups.moe",
@@ -338,6 +333,47 @@
           "label": "https://rsshub.isrss.com",
           "ok": false,
           "error": "The read operation timed out"
+        },
+        {
+          "provider": "bridge",
+          "label": "RSS-Bridge rss-bridge.org/bridge01",
+          "ok": false,
+          "error": "HTTP Error 500: Internal Server Error"
+        },
+        {
+          "provider": "bridge",
+          "label": "RSS-Bridge rss-bridge.org/bridge01",
+          "ok": false,
+          "error": "HTTP Error 500: Internal Server Error"
+        },
+        {
+          "provider": "bridge",
+          "label": "RSS-Bridge rss-bridge.flossboxin.org.in",
+          "ok": false,
+          "error": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "provider": "bridge",
+          "label": "RSS-Bridge rss-bridge.flossboxin.org.in",
+          "ok": false,
+          "error": "<urlopen error [Errno 101] Network is unreachable>"
+        }
+      ]
+    },
+    {
+      "key": "WSCN_HK",
+      "name": "华尔街见闻 · 港股快讯",
+      "group": "flash",
+      "ok": false,
+      "provider": "",
+      "count": 0,
+      "error": "mirror/https://rsshub.cups.moe: XML 解析失败：syntax error: line 1, column 0；bridge/RSS-Bridge rss-bridge.org/bridge01: HTTP Error 500: Internal Server Error；bridge/RSS-Bridge rss-bridge.org/bridge01: HTTP Error 500: Internal Server Error",
+      "attempts": [
+        {
+          "provider": "mirror",
+          "label": "https://rsshub.cups.moe",
+          "ok": false,
+          "error": "XML 解析失败：syntax error: line 1, column 0"
         },
         {
           "provider": "bridge",
@@ -371,7 +407,7 @@
       "group": "global",
       "ok": true,
       "provider": "native",
-      "count": 0,
+      "count": 1,
       "error": "",
       "attempts": [
         {
@@ -386,58 +422,16 @@
       "key": "BLOOMBERG_CRYPTO",
       "name": "彭博社 · 加密",
       "group": "global",
-      "ok": false,
-      "provider": "",
-      "count": 0,
-      "error": "rsshub/https://rsshub.rss.tips: The read operation timed out；mirror/https://rsshub.cups.moe: XML 解析失败：syntax error: line 1, column 0；mirror/https://rsshub.app: HTTP Error 403: Forbidden",
+      "ok": true,
+      "provider": "mirror",
+      "count": 3,
+      "error": "",
       "attempts": [
-        {
-          "provider": "rsshub",
-          "label": "https://rsshub.rss.tips",
-          "ok": false,
-          "error": "The read operation timed out"
-        },
         {
           "provider": "mirror",
           "label": "https://rsshub.cups.moe",
-          "ok": false,
-          "error": "XML 解析失败：syntax error: line 1, column 0"
-        },
-        {
-          "provider": "mirror",
-          "label": "https://rsshub.app",
-          "ok": false,
-          "error": "HTTP Error 403: Forbidden"
-        },
-        {
-          "provider": "mirror",
-          "label": "https://rsshub.isrss.com",
-          "ok": false,
-          "error": "The read operation timed out"
-        },
-        {
-          "provider": "bridge",
-          "label": "RSS-Bridge rss-bridge.org/bridge01",
-          "ok": false,
-          "error": "HTTP Error 500: Internal Server Error"
-        },
-        {
-          "provider": "bridge",
-          "label": "RSS-Bridge rss-bridge.org/bridge01",
-          "ok": false,
-          "error": "HTTP Error 500: Internal Server Error"
-        },
-        {
-          "provider": "bridge",
-          "label": "RSS-Bridge rss-bridge.flossboxin.org.in",
-          "ok": false,
-          "error": "<urlopen error [Errno 101] Network is unreachable>"
-        },
-        {
-          "provider": "bridge",
-          "label": "RSS-Bridge rss-bridge.flossboxin.org.in",
-          "ok": false,
-          "error": "<urlopen error [Errno 101] Network is unreachable>"
+          "ok": true,
+          "error": ""
         }
       ]
     },
@@ -446,13 +440,13 @@
       "name": "彭博社 · 市场",
       "group": "global",
       "ok": true,
-      "provider": "rsshub",
+      "provider": "mirror",
       "count": 12,
       "error": "",
       "attempts": [
         {
-          "provider": "rsshub",
-          "label": "https://rsshub.rss.tips",
+          "provider": "mirror",
+          "label": "https://rsshub.cups.moe",
           "ok": true,
           "error": ""
         }
@@ -463,13 +457,19 @@
       "name": "彭博社 · 经济",
       "group": "global",
       "ok": true,
-      "provider": "rsshub",
-      "count": 1,
+      "provider": "bridge",
+      "count": 10,
       "error": "",
       "attempts": [
         {
-          "provider": "rsshub",
-          "label": "https://rsshub.rss.tips",
+          "provider": "mirror",
+          "label": "https://rsshub.cups.moe",
+          "ok": false,
+          "error": "XML 解析失败：syntax error: line 1, column 0"
+        },
+        {
+          "provider": "bridge",
+          "label": "RSS-Bridge rss-bridge.org/bridge01",
           "ok": true,
           "error": ""
         }
@@ -479,16 +479,40 @@
       "key": "GOV_ZHENGCE",
       "name": "中国政府网 · 最新政策",
       "group": "politics",
-      "ok": true,
-      "provider": "rsshub",
+      "ok": false,
+      "provider": "",
       "count": 0,
-      "error": "",
+      "error": "mirror/https://rsshub.cups.moe: XML 解析失败：syntax error: line 1, column 0；bridge/RSS-Bridge rss-bridge.org/bridge01: HTTP Error 500: Internal Server Error；bridge/RSS-Bridge rss-bridge.org/bridge01: HTTP Error 500: Internal Server Error",
       "attempts": [
         {
-          "provider": "rsshub",
-          "label": "https://rsshub.rss.tips",
-          "ok": true,
-          "error": ""
+          "provider": "mirror",
+          "label": "https://rsshub.cups.moe",
+          "ok": false,
+          "error": "XML 解析失败：syntax error: line 1, column 0"
+        },
+        {
+          "provider": "bridge",
+          "label": "RSS-Bridge rss-bridge.org/bridge01",
+          "ok": false,
+          "error": "HTTP Error 500: Internal Server Error"
+        },
+        {
+          "provider": "bridge",
+          "label": "RSS-Bridge rss-bridge.org/bridge01",
+          "ok": false,
+          "error": "HTTP Error 500: Internal Server Error"
+        },
+        {
+          "provider": "bridge",
+          "label": "RSS-Bridge rss-bridge.flossboxin.org.in",
+          "ok": false,
+          "error": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "provider": "bridge",
+          "label": "RSS-Bridge rss-bridge.flossboxin.org.in",
+          "ok": false,
+          "error": "<urlopen error [Errno 101] Network is unreachable>"
         }
       ]
     },
@@ -496,22 +520,40 @@
       "key": "MFA_FYRBT",
       "name": "外交部 · 发言人表态",
       "group": "politics",
-      "ok": true,
-      "provider": "mirror",
+      "ok": false,
+      "provider": "",
       "count": 0,
-      "error": "",
+      "error": "mirror/https://rsshub.cups.moe: XML 解析失败：syntax error: line 1, column 0；bridge/RSS-Bridge rss-bridge.org/bridge01: HTTP Error 500: Internal Server Error；bridge/RSS-Bridge rss-bridge.org/bridge01: HTTP Error 500: Internal Server Error",
       "attempts": [
-        {
-          "provider": "rsshub",
-          "label": "https://rsshub.rss.tips",
-          "ok": false,
-          "error": "The read operation timed out"
-        },
         {
           "provider": "mirror",
           "label": "https://rsshub.cups.moe",
-          "ok": true,
-          "error": ""
+          "ok": false,
+          "error": "XML 解析失败：syntax error: line 1, column 0"
+        },
+        {
+          "provider": "bridge",
+          "label": "RSS-Bridge rss-bridge.org/bridge01",
+          "ok": false,
+          "error": "HTTP Error 500: Internal Server Error"
+        },
+        {
+          "provider": "bridge",
+          "label": "RSS-Bridge rss-bridge.org/bridge01",
+          "ok": false,
+          "error": "HTTP Error 500: Internal Server Error"
+        },
+        {
+          "provider": "bridge",
+          "label": "RSS-Bridge rss-bridge.flossboxin.org.in",
+          "ok": false,
+          "error": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "provider": "bridge",
+          "label": "RSS-Bridge rss-bridge.flossboxin.org.in",
+          "ok": false,
+          "error": "<urlopen error [Errno 101] Network is unreachable>"
         }
       ]
     },
@@ -520,13 +562,13 @@
       "name": "联合早报 · 国际",
       "group": "politics",
       "ok": true,
-      "provider": "rsshub",
-      "count": 12,
+      "provider": "bridge",
+      "count": 10,
       "error": "",
       "attempts": [
         {
-          "provider": "rsshub",
-          "label": "https://rsshub.rss.tips",
+          "provider": "bridge",
+          "label": "RSS-Bridge rss-bridge.org/bridge01",
           "ok": true,
           "error": ""
         }
@@ -537,13 +579,13 @@
       "name": "彭博社 · 政治",
       "group": "politics",
       "ok": true,
-      "provider": "rsshub",
-      "count": 12,
+      "provider": "bridge",
+      "count": 10,
       "error": "",
       "attempts": [
         {
-          "provider": "rsshub",
-          "label": "https://rsshub.rss.tips",
+          "provider": "bridge",
+          "label": "RSS-Bridge rss-bridge.org/bridge01",
           "ok": true,
           "error": ""
         }
@@ -556,20 +598,8 @@
       "ok": false,
       "provider": "",
       "count": 0,
-      "error": "rsshub/https://rsshub.rss.tips: The read operation timed out；mirror/https://rsshub.cups.moe: XML 解析失败：syntax error: line 1, column 0；bridge/RSS-Bridge rss-bridge.org/bridge01: HTTP Error 500: Internal Server Error",
+      "error": "bridge/RSS-Bridge rss-bridge.org/bridge01: HTTP Error 500: Internal Server Error；bridge/RSS-Bridge rss-bridge.org/bridge01: HTTP Error 500: Internal Server Error；bridge/RSS-Bridge rss-bridge.flossboxin.org.in: <urlopen error [Errno 101] Network is unreachable>",
       "attempts": [
-        {
-          "provider": "rsshub",
-          "label": "https://rsshub.rss.tips",
-          "ok": false,
-          "error": "The read operation timed out"
-        },
-        {
-          "provider": "mirror",
-          "label": "https://rsshub.cups.moe",
-          "ok": false,
-          "error": "XML 解析失败：syntax error: line 1, column 0"
-        },
         {
           "provider": "bridge",
           "label": "RSS-Bridge rss-bridge.org/bridge01",
@@ -603,20 +633,8 @@
       "ok": false,
       "provider": "",
       "count": 0,
-      "error": "rsshub/https://rsshub.rss.tips: The read operation timed out；mirror/https://rsshub.cups.moe: The read operation timed out；bridge/RSS-Bridge rss-bridge.org/bridge01: HTTP Error 500: Internal Server Error",
+      "error": "bridge/RSS-Bridge rss-bridge.org/bridge01: HTTP Error 500: Internal Server Error；bridge/RSS-Bridge rss-bridge.org/bridge01: HTTP Error 500: Internal Server Error；bridge/RSS-Bridge rss-bridge.flossboxin.org.in: <urlopen error [Errno 101] Network is unreachable>",
       "attempts": [
-        {
-          "provider": "rsshub",
-          "label": "https://rsshub.rss.tips",
-          "ok": false,
-          "error": "The read operation timed out"
-        },
-        {
-          "provider": "mirror",
-          "label": "https://rsshub.cups.moe",
-          "ok": false,
-          "error": "The read operation timed out"
-        },
         {
           "provider": "bridge",
           "label": "RSS-Bridge rss-bridge.org/bridge01",
@@ -650,20 +668,8 @@
       "ok": false,
       "provider": "",
       "count": 0,
-      "error": "rsshub/https://rsshub.rss.tips: The read operation timed out；mirror/https://rsshub.cups.moe: XML 解析失败：syntax error: line 1, column 0；bridge/RSS-Bridge rss-bridge.org/bridge01: HTTP Error 500: Internal Server Error",
+      "error": "bridge/RSS-Bridge rss-bridge.org/bridge01: HTTP Error 500: Internal Server Error；bridge/RSS-Bridge rss-bridge.org/bridge01: HTTP Error 500: Internal Server Error；bridge/RSS-Bridge rss-bridge.flossboxin.org.in: <urlopen error [Errno 101] Network is unreachable>",
       "attempts": [
-        {
-          "provider": "rsshub",
-          "label": "https://rsshub.rss.tips",
-          "ok": false,
-          "error": "The read operation timed out"
-        },
-        {
-          "provider": "mirror",
-          "label": "https://rsshub.cups.moe",
-          "ok": false,
-          "error": "XML 解析失败：syntax error: line 1, column 0"
-        },
         {
           "provider": "bridge",
           "label": "RSS-Bridge rss-bridge.org/bridge01",
