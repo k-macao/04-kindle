@@ -1,13 +1,13 @@
 {
   "schema": 2,
-  "generated": "2026-12-24T07:15:50Z",
+  "generated": "2026-12-24T07:32:52Z",
   "doc": "stocks.txt",
   "epub": "stocks.epub",
   "title": "同花顺行情面板",
-  "data_timestamp": 1798095600000,
-  "data_time": "2026-12-24T07:00:00Z",
+  "data_timestamp": 1798096609000,
+  "data_time": "2026-12-24T07:16:49Z",
   "data_time_kind": "exact",
-  "data_hash": "5a798e2224e0e462",
+  "data_hash": "eaa95cace53378fb",
   "demo": false,
   "view": null,
   "counts": {
@@ -1590,8 +1590,8 @@
     "no_price": 16,
     "limit_up": 66,
     "limit_down": 25,
-    "turnover": 1205811357263.6997,
-    "volume": 86058640498.0,
+    "turnover": 1205812717263.6997,
+    "volume": 86058840498.0,
     "avg_ratio": 0.5078918820330164,
     "top_gainers": [
       {
@@ -1720,8 +1720,8 @@
     "total": 5589
   },
   "hk": {
-    "generated": "2026-12-24T07:15:49.609711+00:00",
-    "data_timestamp": 1798095589000,
+    "generated": "2026-12-24T07:32:51.930446+00:00",
+    "data_timestamp": 1798096609000,
     "rows": [
       {
         "thscode": "hkHSI",
@@ -1735,10 +1735,10 @@
         "price_change_ratio_pct": 0.46,
         "volume": 9340267.7647,
         "turnover": 9340267.765,
-        "quote_time": "2026/12/24 14:59:49",
+        "quote_time": "2026/12/24 15:16:49",
         "currency": "HKD",
         "is_index": true,
-        "quote_ms": 1798095589000
+        "quote_ms": 1798096609000
       },
       {
         "thscode": "hkHSCEI",
@@ -2116,7 +2116,7 @@
       }
     ],
     "errors": [],
-    "data_time": "2026-12-24T06:59:49Z"
+    "data_time": "2026-12-24T07:16:49Z"
   },
   "limit_up": [
     {
@@ -2137,7 +2137,7 @@
       "limit_up_time": "14:22",
       "limit_up_reason": "后量子密码+AI金融+智能体",
       "continue_day_text": "首板",
-      "seal_money": 3284172.0
+      "seal_money": 13673475.0
     },
     {
       "thscode": "002086.SZ",
@@ -2147,7 +2147,7 @@
       "limit_up_time": "14:02",
       "limit_up_reason": "海洋养殖+水产加工+大健康",
       "continue_day_text": "2连板",
-      "seal_money": 19063050.0
+      "seal_money": 19300482.0
     },
     {
       "thscode": "688265.SH",
@@ -2157,7 +2157,7 @@
       "limit_up_time": "13:43",
       "limit_up_reason": "基因修饰模型+CRO服务+AI制药",
       "continue_day_text": "首板",
-      "seal_money": 983493.24
+      "seal_money": 36938045.0
     },
     {
       "thscode": "603662.SH",
@@ -2167,7 +2167,7 @@
       "limit_up_time": "13:30",
       "limit_up_reason": "机器人传感器+人形机器人+拟投资普渡科技",
       "continue_day_text": "首板",
-      "seal_money": 6444504.0
+      "seal_money": 71569344.0
     },
     {
       "thscode": "000628.SZ",
@@ -2177,7 +2177,7 @@
       "limit_up_time": "13:24",
       "limit_up_reason": "曾筹划收购华鲲振宇+功率半导体+成都国资",
       "continue_day_text": "首板",
-      "seal_money": 3110585.0
+      "seal_money": 2097942.0
     },
     {
       "thscode": "002724.SZ",
@@ -2187,7 +2187,7 @@
       "limit_up_time": "13:24",
       "limit_up_reason": "专业照明+海洋工程照明+珠海航展+“羊”字辈",
       "continue_day_text": "首板",
-      "seal_money": 2138598.0
+      "seal_money": 2243934.0
     },
     {
       "thscode": "002172.SZ",
@@ -2197,7 +2197,7 @@
       "limit_up_time": "13:21",
       "limit_up_reason": "脑机接口+医疗服务+国资控股+“羊”字辈",
       "continue_day_text": "首板",
-      "seal_money": 2085270.0
+      "seal_money": 1724286.0
     },
     {
       "thscode": "002232.SZ",
@@ -2207,7 +2207,7 @@
       "limit_up_time": "11:28",
       "limit_up_reason": "数据中心+车路云+具身智能+网络安全",
       "continue_day_text": "首板",
-      "seal_money": 5006820.0
+      "seal_money": 3816120.0
     },
     {
       "thscode": "600579.SH",
@@ -2217,7 +2217,7 @@
       "limit_up_time": "11:13",
       "limit_up_reason": "熔盐储能+机器人概念+并购重组+央企",
       "continue_day_text": "首板",
-      "seal_money": 1208649.0
+      "seal_money": 3486717.0
     },
     {
       "thscode": "603580.SH",
@@ -2227,7 +2227,7 @@
       "limit_up_time": "11:07",
       "limit_up_reason": "精密金属结构件+轻型输送带+消费电子",
       "continue_day_text": "首板",
-      "seal_money": 1388156.0
+      "seal_money": 57265942.0
     },
     {
       "thscode": "603113.SH",
@@ -2237,7 +2237,7 @@
       "limit_up_time": "10:59",
       "limit_up_reason": "焦炭+烯烃+循环化工",
       "continue_day_text": "首板",
-      "seal_money": 875430.0
+      "seal_money": 17935452.0
     },
     {
       "thscode": "003033.SZ",
@@ -2247,7 +2247,7 @@
       "limit_up_time": "10:52",
       "limit_up_reason": "收购酷尔芯+人形机器人+灵巧手",
       "continue_day_text": "首板",
-      "seal_money": 2080617.0
+      "seal_money": 1864449.0
     },
     {
       "thscode": "002681.SZ",
@@ -2257,7 +2257,7 @@
       "limit_up_time": "10:46",
       "limit_up_reason": "人形机器人+机器人交付+智能戒指",
       "continue_day_text": "首板",
-      "seal_money": 3335265.0
+      "seal_money": 2439369.0
     },
     {
       "thscode": "605288.SH",
@@ -2267,7 +2267,7 @@
       "limit_up_time": "10:46",
       "limit_up_reason": "具身机器人+线性驱动+汽车零部件",
       "continue_day_text": "首板",
-      "seal_money": 1528350.0
+      "seal_money": 48032984.0
     },
     {
       "thscode": "603135.SH",
@@ -2277,7 +2277,7 @@
       "limit_up_time": "10:45",
       "limit_up_reason": "人形机器人+冶金装备+海外拓展",
       "continue_day_text": "首板",
-      "seal_money": 1002708.0
+      "seal_money": 34083353.0
     },
     {
       "thscode": "000985.SZ",
@@ -2287,7 +2287,7 @@
       "limit_up_time": "10:30",
       "limit_up_reason": "石油树脂+聚丙烯+央企背景",
       "continue_day_text": "首板",
-      "seal_money": 1898436.0
+      "seal_money": 1473564.0
     },
     {
       "thscode": "600376.SH",
@@ -2297,7 +2297,7 @@
       "limit_up_time": "10:30",
       "limit_up_reason": "宇树机器人+间接持股宇树+公司债融资+北京国资",
       "continue_day_text": "首板",
-      "seal_money": 5178726.0
+      "seal_money": 52121644.0
     },
     {
       "thscode": "301160.SZ",
@@ -2307,7 +2307,7 @@
       "limit_up_time": "10:26",
       "limit_up_reason": "人形机器人+机器人材料+精密冲压材料",
       "continue_day_text": "首板",
-      "seal_money": 739326.0
+      "seal_money": 597288.0
     },
     {
       "thscode": "603112.SH",
@@ -2317,7 +2317,7 @@
       "limit_up_time": "10:26",
       "limit_up_reason": "人形机器人+机器人零部件+液冷并购",
       "continue_day_text": "首板",
-      "seal_money": 4873107.0
+      "seal_money": 64229148.0
     }
   ],
   "rrg": {
@@ -5909,10 +5909,10 @@
         "name": "汽车零部件",
         "members": 278,
         "priced": 278,
-        "momentum": 6.1401760520853985,
-        "emotion_diff": 0.8215915947013243,
+        "momentum": 6.148364087603301,
+        "emotion_diff": 0.8231132094478086,
         "s_score": 1.7550813375962908,
-        "final_score": 8.85388872049396,
+        "final_score": 8.88211510151907,
         "up_count": 236,
         "limit_up_count": 11,
         "max_streak": 3,
@@ -5924,10 +5924,10 @@
         "name": "农产品加工",
         "members": 43,
         "priced": 43,
-        "momentum": 4.763823913405433,
-        "emotion_diff": 1.1866046042214808,
+        "momentum": 4.763955251382876,
+        "emotion_diff": 1.186625119697403,
         "s_score": 1.3648510476127127,
-        "final_score": 7.715196412069996,
+        "final_score": 7.7155425124426555,
         "up_count": 6,
         "limit_up_count": 1,
         "max_streak": 2,
@@ -5939,10 +5939,10 @@
         "name": "自动化设备",
         "members": 103,
         "priced": 103,
-        "momentum": 5.8836265606784535,
-        "emotion_diff": 0.6985280857842671,
+        "momentum": 5.888204998005728,
+        "emotion_diff": 0.6994198900065011,
         "s_score": 1.1517163600424871,
-        "final_score": 4.733414189798573,
+        "final_score": 4.743145378939517,
         "up_count": 83,
         "limit_up_count": 2,
         "max_streak": 1,
@@ -5954,14 +5954,14 @@
         "name": "通用设备",
         "members": 255,
         "priced": 255,
-        "momentum": 5.645749147815422,
-        "emotion_diff": 0.6630253722321857,
+        "momentum": 5.663326584717526,
+        "emotion_diff": 0.6664230059913915,
         "s_score": 1.1517163600424871,
-        "final_score": 4.311190977317187,
+        "final_score": 4.346774631988207,
         "up_count": 193,
         "limit_up_count": 11,
         "max_streak": 1,
-        "amount": 55073161315.0,
+        "amount": 55074521315.0,
         "code": "881117.TI",
         "status": "ok"
       },
@@ -5984,10 +5984,10 @@
         "name": "软件开发",
         "members": 139,
         "priced": 139,
-        "momentum": 3.44032701474769,
-        "emotion_diff": 0.5829608928580304,
+        "momentum": 3.4416320513327054,
+        "emotion_diff": 0.5831444990469269,
         "s_score": 1.1517163600424871,
-        "final_score": 2.3098548151714047,
+        "final_score": 2.311458799302223,
         "up_count": 118,
         "limit_up_count": 2,
         "max_streak": 1,
@@ -5999,10 +5999,10 @@
         "name": "汽车服务及其他",
         "members": 26,
         "priced": 26,
-        "momentum": 3.544345501864657,
-        "emotion_diff": 0.4454693928012417,
+        "momentum": 3.543917951728504,
+        "emotion_diff": 0.4453995789427772,
         "s_score": 1.1517163600424871,
-        "final_score": 1.818442010857267,
+        "final_score": 1.817937702957255,
         "up_count": 8,
         "limit_up_count": 1,
         "max_streak": 1,
@@ -6014,10 +6014,10 @@
         "name": "医疗服务",
         "members": 56,
         "priced": 56,
-        "momentum": 3.309340168463791,
-        "emotion_diff": 0.43006358969702085,
+        "momentum": 3.362271970153395,
+        "emotion_diff": 0.4354926227646058,
         "s_score": 1.1517163600424871,
-        "final_score": 1.63915348869532,
+        "final_score": 1.6863945055298657,
         "up_count": 45,
         "limit_up_count": 3,
         "max_streak": 1,
@@ -6029,10 +6029,10 @@
         "name": "服装家纺",
         "members": 74,
         "priced": 74,
-        "momentum": 2.8077995226454924,
-        "emotion_diff": 0.5033417047864139,
+        "momentum": 2.80566591671258,
+        "emotion_diff": 0.5030436106227287,
         "s_score": 1.1517163600424871,
-        "final_score": 1.6277006899715727,
+        "final_score": 1.6255005829288682,
         "up_count": 23,
         "limit_up_count": 2,
         "max_streak": 1,
@@ -6044,10 +6044,10 @@
         "name": "影视院线",
         "members": 20,
         "priced": 20,
-        "momentum": 2.9345841107062043,
-        "emotion_diff": 0.4765030205108699,
+        "momentum": 2.932224696234863,
+        "emotion_diff": 0.4761643281331198,
         "s_score": 1.1517163600424871,
-        "final_score": 1.6104889733987429,
+        "final_score": 1.6080503403764765,
         "up_count": 15,
         "limit_up_count": 1,
         "max_streak": 1,
@@ -6059,10 +6059,10 @@
         "name": "塑料制品",
         "members": 77,
         "priced": 77,
-        "momentum": 3.1399405534536933,
-        "emotion_diff": 0.41370538834348286,
+        "momentum": 3.1719196641281755,
+        "emotion_diff": 0.4187639009485643,
         "s_score": 1.1517163600424871,
-        "final_score": 1.496091444366709,
+        "final_score": 1.5298080859275494,
         "up_count": 53,
         "limit_up_count": 1,
         "max_streak": 1,
@@ -6104,10 +6104,10 @@
         "name": "白色家电",
         "members": 44,
         "priced": 44,
-        "momentum": 2.14398658107989,
-        "emotion_diff": 0.5067639500019492,
+        "momentum": 2.17826324846301,
+        "emotion_diff": 0.5111046248329159,
         "s_score": 1.1517163600424871,
-        "final_score": 1.2513341916568255,
+        "final_score": 1.2822293421360151,
         "up_count": 22,
         "limit_up_count": 1,
         "max_streak": 1,
@@ -6119,10 +6119,10 @@
         "name": "消费电子",
         "members": 96,
         "priced": 96,
-        "momentum": 2.672415794934204,
-        "emotion_diff": 0.39975576958532716,
+        "momentum": 2.6839807122403085,
+        "emotion_diff": 0.4014912497387438,
         "s_score": 1.1517163600424871,
-        "final_score": 1.2303942885013988,
+        "final_score": 1.2410835266028146,
         "up_count": 75,
         "limit_up_count": 2,
         "max_streak": 1,
@@ -6131,28 +6131,13 @@
         "status": "ok"
       },
       {
-        "name": "造纸",
-        "members": 24,
-        "priced": 24,
-        "momentum": 2.5790794641994803,
-        "emotion_diff": 0.3969294056404882,
-        "s_score": 1.1517163600424871,
-        "final_score": 1.179026409841581,
-        "up_count": 18,
-        "limit_up_count": 1,
-        "max_streak": 1,
-        "amount": 3154129125.2,
-        "code": "881137.TI",
-        "status": "ok"
-      },
-      {
         "name": "医药商业",
         "members": 32,
         "priced": 32,
-        "momentum": 2.142785277893086,
-        "emotion_diff": 0.3634934991787565,
+        "momentum": 2.2807229994045217,
+        "emotion_diff": 0.3921825440558714,
         "s_score": 1.3648510476127127,
-        "final_score": 1.0630668106530783,
+        "final_score": 1.2208043243688962,
         "up_count": 18,
         "limit_up_count": 2,
         "max_streak": 2,
@@ -6161,13 +6146,28 @@
         "status": "ok"
       },
       {
+        "name": "造纸",
+        "members": 24,
+        "priced": 24,
+        "momentum": 2.5999149797078855,
+        "emotion_diff": 0.40002277477097686,
+        "s_score": 1.1517163600424871,
+        "final_score": 1.197814042708011,
+        "up_count": 18,
+        "limit_up_count": 1,
+        "max_streak": 1,
+        "amount": 3154129125.2,
+        "code": "881137.TI",
+        "status": "ok"
+      },
+      {
         "name": "专用设备",
         "members": 202,
         "priced": 202,
-        "momentum": 2.2071171496053053,
-        "emotion_diff": 0.40395709249250855,
+        "momentum": 2.2392085277126097,
+        "emotion_diff": 0.40848148567222986,
         "s_score": 1.1517163600424871,
-        "final_score": 1.0268479938887063,
+        "final_score": 1.0534464220594517,
         "up_count": 130,
         "limit_up_count": 3,
         "max_streak": 1,
@@ -6194,10 +6194,10 @@
         "name": "光学光电子",
         "members": 106,
         "priced": 106,
-        "momentum": 2.223814590674909,
-        "emotion_diff": 0.39500923120131015,
+        "momentum": 2.2237023711023602,
+        "emotion_diff": 0.39499329898428936,
         "s_score": 1.1517163600424871,
-        "final_score": 1.011699083070135,
+        "final_score": 1.011607226462429,
         "up_count": 65,
         "limit_up_count": 2,
         "max_streak": 1,
@@ -6239,15 +6239,45 @@
         "name": "IT服务",
         "members": 129,
         "priced": 129,
-        "momentum": 1.7181828211060284,
-        "emotion_diff": 0.3411469499864517,
+        "momentum": 1.7179918709571544,
+        "emotion_diff": 0.3411203270765591,
         "s_score": 1.1517163600424871,
-        "final_score": 0.675081802574737,
+        "final_score": 0.6749541002605149,
         "up_count": 94,
         "limit_up_count": 1,
         "max_streak": 1,
         "amount": 51825466712.6,
         "code": "881271.TI",
+        "status": "ok"
+      },
+      {
+        "name": "计算机设备",
+        "members": 83,
+        "priced": 83,
+        "momentum": 1.9705182475379823,
+        "emotion_diff": 0.29583617931405076,
+        "s_score": 1.1517163600424871,
+        "final_score": 0.6713937311620625,
+        "up_count": 67,
+        "limit_up_count": 2,
+        "max_streak": 1,
+        "amount": 23206062123.7,
+        "code": "881130.TI",
+        "status": "ok"
+      },
+      {
+        "name": "房地产",
+        "members": 88,
+        "priced": 88,
+        "momentum": 1.9458905693703379,
+        "emotion_diff": 0.299125084030601,
+        "s_score": 1.1517163600424871,
+        "final_score": 0.6703734146478724,
+        "up_count": 21,
+        "limit_up_count": 1,
+        "max_streak": 1,
+        "amount": 12108943192.1,
+        "code": "881153.TI",
         "status": "ok"
       },
       {
@@ -6263,36 +6293,6 @@
         "max_streak": 0,
         "amount": 28877593943.3,
         "code": "881281.TI",
-        "status": "ok"
-      },
-      {
-        "name": "计算机设备",
-        "members": 83,
-        "priced": 83,
-        "momentum": 1.9595586102134062,
-        "emotion_diff": 0.29418634607733246,
-        "s_score": 1.1517163600424871,
-        "final_score": 0.6639361349030353,
-        "up_count": 67,
-        "limit_up_count": 2,
-        "max_streak": 1,
-        "amount": 23206062123.7,
-        "code": "881130.TI",
-        "status": "ok"
-      },
-      {
-        "name": "房地产",
-        "members": 88,
-        "priced": 88,
-        "momentum": 1.915077196130611,
-        "emotion_diff": 0.29447162477951155,
-        "s_score": 1.1517163600424871,
-        "final_score": 0.6494941945853548,
-        "up_count": 21,
-        "limit_up_count": 1,
-        "max_streak": 1,
-        "amount": 12108943192.1,
-        "code": "881153.TI",
         "status": "ok"
       },
       {
@@ -6314,10 +6314,10 @@
         "name": "通信设备",
         "members": 93,
         "priced": 93,
-        "momentum": 0.5604710100164729,
-        "emotion_diff": 0.18951687259793437,
+        "momentum": 0.5596135564189133,
+        "emotion_diff": 0.1893541656876511,
         "s_score": 2.6351489523872873,
-        "final_score": 0.2799021302862119,
+        "final_score": 0.2792339753125046,
         "up_count": 64,
         "limit_up_count": 4,
         "max_streak": 5,
@@ -6329,10 +6329,10 @@
         "name": "建筑装饰",
         "members": 144,
         "priced": 144,
-        "momentum": 0.7874923555423806,
-        "emotion_diff": 0.22682693507626359,
+        "momentum": 0.7867826577862201,
+        "emotion_diff": 0.2267289060540233,
         "s_score": 1.1517163600424871,
-        "final_score": 0.20572473292984106,
+        "final_score": 0.20545050223729594,
         "up_count": 50,
         "limit_up_count": 1,
         "max_streak": 1,
@@ -6419,15 +6419,30 @@
         "name": "医疗器械",
         "members": 142,
         "priced": 142,
-        "momentum": 0.634137409920398,
-        "emotion_diff": 0.17127726304931834,
+        "momentum": 0.6726936903472501,
+        "emotion_diff": 0.17673811531097428,
         "s_score": 1.1517163600424871,
-        "final_score": 0.12509173752607738,
+        "final_score": 0.13692826636662667,
         "up_count": 86,
         "limit_up_count": 1,
         "max_streak": 1,
         "amount": 13274069122.2,
         "code": "881144.TI",
+        "status": "ok"
+      },
+      {
+        "name": "化学原料",
+        "members": 59,
+        "priced": 59,
+        "momentum": 0.7294617150781552,
+        "emotion_diff": 0.13664579537641391,
+        "s_score": 1.1517163600424871,
+        "final_score": 0.11480064081544365,
+        "up_count": 23,
+        "limit_up_count": 1,
+        "max_streak": 1,
+        "amount": 5911942952.0,
+        "code": "881108.TI",
         "status": "ok"
       },
       {
@@ -6443,21 +6458,6 @@
         "max_streak": 0,
         "amount": 11526139910.0,
         "code": "881169.TI",
-        "status": "ok"
-      },
-      {
-        "name": "化学原料",
-        "members": 59,
-        "priced": 59,
-        "momentum": 0.7024901335691552,
-        "emotion_diff": 0.13271216318580306,
-        "s_score": 1.1517163600424871,
-        "final_score": 0.10737334753411537,
-        "up_count": 23,
-        "limit_up_count": 1,
-        "max_streak": 1,
-        "amount": 5911942952.0,
-        "code": "881108.TI",
         "status": "ok"
       },
       {
@@ -6569,10 +6569,10 @@
         "name": "建筑材料",
         "members": 73,
         "priced": 73,
-        "momentum": 0.013302190314296886,
-        "emotion_diff": 0.11567591439033234,
+        "momentum": 0.035740296571406656,
+        "emotion_diff": 0.11873059921440464,
         "s_score": 1.1517163600424871,
-        "final_score": 0.0017721955192495076,
+        "final_score": 0.00488727016913243,
         "up_count": 16,
         "limit_up_count": 1,
         "max_streak": 1,
@@ -7046,6 +7046,21 @@
         "status": "ok"
       },
       {
+        "name": "家居用品",
+        "members": 99,
+        "priced": 99,
+        "momentum": -0.06668506354233532,
+        "emotion_diff": 0.1876135800244445,
+        "s_score": 1.3648510476127127,
+        "final_score": -0.017075683537963876,
+        "up_count": 31,
+        "limit_up_count": 1,
+        "max_streak": 2,
+        "amount": 6177427009.2,
+        "code": "881139.TI",
+        "status": "ok"
+      },
+      {
         "name": "种植业与林业",
         "members": 29,
         "priced": 29,
@@ -7121,28 +7136,13 @@
         "status": "ok"
       },
       {
-        "name": "家居用品",
-        "members": 99,
-        "priced": 99,
-        "momentum": -0.2193590645693094,
-        "emotion_diff": 0.16010883466982107,
-        "s_score": 1.3648510476127127,
-        "final_score": -0.04793537613126528,
-        "up_count": 31,
-        "limit_up_count": 1,
-        "max_streak": 2,
-        "amount": 6177427009.2,
-        "code": "881139.TI",
-        "status": "ok"
-      },
-      {
         "name": "汽车整车",
         "members": 23,
         "priced": 23,
-        "momentum": -0.7066101028100052,
-        "emotion_diff": 0.07518952884204287,
+        "momentum": -0.5388491216354069,
+        "emotion_diff": 0.09751476533931354,
         "s_score": 1.1517163600424871,
-        "final_score": -0.06119032247214123,
+        "final_score": -0.060517794915243325,
         "up_count": 8,
         "limit_up_count": 1,
         "max_streak": 1,
@@ -7154,10 +7154,10 @@
         "name": "石油加工贸易",
         "members": 27,
         "priced": 27,
-        "momentum": -0.891843539232717,
-        "emotion_diff": 0.07981069098315499,
+        "momentum": -0.8931195780565112,
+        "emotion_diff": 0.07964400859402809,
         "s_score": 1.1517163600424871,
-        "final_score": -0.08197761467149872,
+        "final_score": -0.08192345432883721,
         "up_count": 8,
         "limit_up_count": 1,
         "max_streak": 1,
@@ -7184,10 +7184,10 @@
         "name": "食品加工制造",
         "members": 66,
         "priced": 66,
-        "momentum": -1.5111939298021515,
-        "emotion_diff": 0.05159903275116991,
+        "momentum": -1.5083698527184304,
+        "emotion_diff": 0.05195437347469442,
         "s_score": 1.1517163600424871,
-        "final_score": -0.08980640197849267,
+        "final_score": -0.09025587724195906,
         "up_count": 11,
         "limit_up_count": 1,
         "max_streak": 1,
@@ -7211,21 +7211,6 @@
         "status": "ok"
       },
       {
-        "name": "包装印刷",
-        "members": 45,
-        "priced": 45,
-        "momentum": -0.6278403263800066,
-        "emotion_diff": 0.16300431789276856,
-        "s_score": 1.3648510476127127,
-        "final_score": -0.1396797899716342,
-        "up_count": 25,
-        "limit_up_count": 1,
-        "max_streak": 2,
-        "amount": 4113935657.0,
-        "code": "881138.TI",
-        "status": "ok"
-      },
-      {
         "name": "零售",
         "members": 71,
         "priced": 71,
@@ -7238,6 +7223,21 @@
         "max_streak": 0,
         "amount": 7591128814.0,
         "code": "881158.TI",
+        "status": "ok"
+      },
+      {
+        "name": "包装印刷",
+        "members": 45,
+        "priced": 45,
+        "momentum": -0.6620539648251464,
+        "emotion_diff": 0.1570671525269226,
+        "s_score": 1.3648510476127127,
+        "final_score": -0.1419266718147144,
+        "up_count": 25,
+        "limit_up_count": 1,
+        "max_streak": 2,
+        "amount": 4113935657.0,
+        "code": "881138.TI",
         "status": "ok"
       },
       {
@@ -7259,10 +7259,10 @@
         "name": "小家电",
         "members": 26,
         "priced": 26,
-        "momentum": -5.978394236804644,
-        "emotion_diff": 0.09634665264400966,
+        "momentum": -5.98114490123592,
+        "emotion_diff": 0.09602081152175347,
         "s_score": 1.3648510476127127,
-        "final_score": -0.7861518461939078,
+        "final_score": -0.7838535930915802,
         "up_count": 14,
         "limit_up_count": 1,
         "max_streak": 2,
@@ -9050,7 +9050,7 @@
       "limit_up": 66,
       "limit_down": 25,
       "avg_ratio": 0.5078918820330164,
-      "turnover": 1205811357263.6997
+      "turnover": 1205812717263.6997
     },
     "stats": {
       "median": -0.02,
@@ -9200,7 +9200,7 @@
     "winners_label": "领涨",
     "losers_label": "领跌",
     "money": {
-      "total": 1205811357264.0,
+      "total": 1205812717264.0,
       "size": 20,
       "top": [
         {
@@ -9432,11 +9432,11 @@
       "first_board_count": 19,
       "early_count": 0,
       "afternoon_count": 8,
-      "total_seal_yi": 0.66,
-      "median_seal_wan": 208.0
+      "total_seal_yi": 4.35,
+      "median_seal_wan": 874.0
     },
     "sentiment": {
-      "score": 51,
+      "score": 54,
       "level": "中性",
       "divergence": "",
       "components": {
@@ -9444,7 +9444,7 @@
         "extremes": 18.1,
         "support": 11.7,
         "ladder": 6.0,
-        "seal": 1.0
+        "seal": 4.4
       }
     },
     "narrative": [
@@ -9455,7 +9455,7 @@
       "成交额前 20 平均 +1.07%、后 20 平均 -0.26%——钱留在成交活跃的板块里，量价互相印证；最大的一块是半导体，占两市成交 11.5%，今日 +1.15%。",
       "涨停 20 只里，8 只集中在「其他」（天圣制药、信雅达、东方海洋）；其次 机器人 8 只、算力/液冷/数据中心 2 只——赚钱效应就看这几条链。",
       "隔夜 vs 日内（APM 日内动量拆分）：盘中低开走阳真承接：自动化设备（隔夜 +0.65% → 日内 +2.33%，分位 0.66）、汽车零部件（隔夜 +0.36% → 日内 +2.32%，分位 0.67）、医疗服务（隔夜 +0.28% → 日内 +2.08%，分位 0.89）。",
-      "情绪温度 51/100（中性：宽度 14/25 · 极值 18/25 · 日内承接 12/20 · 连板 6/15 · 封板 1/15）；最高 2 连板（东方海洋），连板 1 / 首板 19，封单合计 0.66 亿。"
+      "情绪温度 54/100（中性：宽度 14/25 · 极值 18/25 · 日内承接 12/20 · 连板 6/15 · 封板 4/15）；最高 2 连板（东方海洋），连板 1 / 首板 19，封单合计 4.35 亿。"
     ]
   },
   "decision": {
@@ -9464,11 +9464,11 @@
     "risk": {
       "mode": "neutral",
       "label": "中性",
-      "score": 49,
+      "score": 51,
       "max_position_pct": 30,
       "stance": "只看最强方向，小仓等待确认",
       "reasons": [
-        "盘面情绪 51/100 · 中性",
+        "盘面情绪 54/100 · 中性",
         "RRG 领先/改善 44/91",
         "全 A 上涨/下跌 2943/2383"
       ],
