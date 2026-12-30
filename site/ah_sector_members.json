@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-30",
  "sectors": {
   "881101.TI": [
    {
@@ -727,10 +727,6 @@
    {
     "thscode": "601678.SH",
     "name": "滨化股份"
-   },
-   {
-    "thscode": "603213.SH",
-    "name": "镇洋发展"
    },
    {
     "thscode": "003017.SZ",
@@ -1633,144 +1629,60 @@
   ],
   "000819.SH": [
    {
-    "thscode": "000878.SZ",
-    "name": "云南铜业"
-   },
-   {
-    "thscode": "000831.SZ",
-    "name": "中国稀土"
-   },
-   {
-    "thscode": "600362.SH",
-    "name": "江西铜业"
-   },
-   {
-    "thscode": "000933.SZ",
-    "name": "神火股份"
-   },
-   {
-    "thscode": "002466.SZ",
-    "name": "天齐锂业"
-   },
-   {
-    "thscode": "600489.SH",
-    "name": "中金黄金"
-   },
-   {
-    "thscode": "601958.SH",
-    "name": "金钼股份"
-   },
-   {
-    "thscode": "002756.SZ",
-    "name": "永兴材料"
-   },
-   {
-    "thscode": "000975.SZ",
-    "name": "山金国际"
-   },
-   {
-    "thscode": "002532.SZ",
-    "name": "天山铝业"
-   },
-   {
-    "thscode": "600111.SH",
-    "name": "北方稀土"
+    "thscode": "000657.SZ",
+    "name": "中钨高新"
    },
    {
     "thscode": "603979.SH",
     "name": "金诚信"
    },
    {
-    "thscode": "000657.SZ",
-    "name": "中钨高新"
+    "thscode": "600111.SH",
+    "name": "北方稀土"
    },
    {
-    "thscode": "603993.SH",
-    "name": "洛阳钼业"
+    "thscode": "002532.SZ",
+    "name": "天山铝业"
    },
    {
-    "thscode": "000807.SZ",
-    "name": "云铝股份"
+    "thscode": "000975.SZ",
+    "name": "山金国际"
    },
    {
-    "thscode": "000688.SZ",
-    "name": "国城矿业"
+    "thscode": "002756.SZ",
+    "name": "永兴材料"
    },
    {
-    "thscode": "000960.SZ",
-    "name": "锡业股份"
+    "thscode": "601958.SH",
+    "name": "金钼股份"
    },
    {
-    "thscode": "002203.SZ",
-    "name": "海亮材料"
+    "thscode": "600489.SH",
+    "name": "中金黄金"
    },
    {
-    "thscode": "300748.SZ",
-    "name": "金力永磁"
+    "thscode": "002466.SZ",
+    "name": "天齐锂业"
    },
    {
-    "thscode": "600392.SH",
-    "name": "盛和资源"
+    "thscode": "000933.SZ",
+    "name": "神火股份"
    },
    {
-    "thscode": "600497.SH",
-    "name": "驰宏锌锗"
+    "thscode": "600362.SH",
+    "name": "江西铜业"
    },
    {
-    "thscode": "603799.SH",
-    "name": "华友钴业"
+    "thscode": "002716.SZ",
+    "name": "湖南白银"
    },
    {
-    "thscode": "600549.SH",
-    "name": "厦门钨业"
+    "thscode": "002378.SZ",
+    "name": "章源钨业"
    },
    {
-    "thscode": "000060.SZ",
-    "name": "中金岭南"
-   },
-   {
-    "thscode": "002460.SZ",
-    "name": "赣锋锂业"
-   },
-   {
-    "thscode": "002738.SZ",
-    "name": "中矿资源"
-   },
-   {
-    "thscode": "600219.SH",
-    "name": "南山铝业"
-   },
-   {
-    "thscode": "000426.SZ",
-    "name": "兴业银锡"
-   },
-   {
-    "thscode": "600547.SH",
-    "name": "山东黄金"
-   },
-   {
-    "thscode": "600988.SH",
-    "name": "赤峰黄金"
-   },
-   {
-    "thscode": "601168.SH",
-    "name": "西部矿业"
-   },
-   {
-    "thscode": "000630.SZ",
-    "name": "铜陵有色"
-   },
-   {
-    "thscode": "601212.SH",
-    "name": "白银有色"
-   },
-   {
-    "thscode": "601600.SH",
-    "name": "中国铝业"
-   },
-   {
-    "thscode": "601899.SH",
-    "name": "紫金矿业"
+    "thscode": "001280.SZ",
+    "name": "中国铀业"
    },
    {
     "thscode": "688300.SH",
@@ -1809,28 +1721,112 @@
     "name": "华锡有色"
    },
    {
-    "thscode": "002716.SZ",
-    "name": "湖南白银"
+    "thscode": "000426.SZ",
+    "name": "兴业银锡"
    },
    {
-    "thscode": "002378.SZ",
-    "name": "章源钨业"
+    "thscode": "600547.SH",
+    "name": "山东黄金"
    },
    {
-    "thscode": "001280.SZ",
-    "name": "中国铀业"
+    "thscode": "600988.SH",
+    "name": "赤峰黄金"
+   },
+   {
+    "thscode": "601168.SH",
+    "name": "西部矿业"
+   },
+   {
+    "thscode": "000630.SZ",
+    "name": "铜陵有色"
+   },
+   {
+    "thscode": "601212.SH",
+    "name": "白银有色"
+   },
+   {
+    "thscode": "601600.SH",
+    "name": "中国铝业"
+   },
+   {
+    "thscode": "601899.SH",
+    "name": "紫金矿业"
    },
    {
     "thscode": "600595.SH",
     "name": "中孚实业"
    },
    {
-    "thscode": "000737.SZ",
-    "name": "北方铜业"
+    "thscode": "000831.SZ",
+    "name": "中国稀土"
    },
    {
     "thscode": "002155.SZ",
     "name": "湖南黄金"
+   },
+   {
+    "thscode": "000737.SZ",
+    "name": "北方铜业"
+   },
+   {
+    "thscode": "600219.SH",
+    "name": "南山铝业"
+   },
+   {
+    "thscode": "002738.SZ",
+    "name": "中矿资源"
+   },
+   {
+    "thscode": "002460.SZ",
+    "name": "赣锋锂业"
+   },
+   {
+    "thscode": "000060.SZ",
+    "name": "中金岭南"
+   },
+   {
+    "thscode": "600549.SH",
+    "name": "厦门钨业"
+   },
+   {
+    "thscode": "000878.SZ",
+    "name": "云南铜业"
+   },
+   {
+    "thscode": "603799.SH",
+    "name": "华友钴业"
+   },
+   {
+    "thscode": "600497.SH",
+    "name": "驰宏锌锗"
+   },
+   {
+    "thscode": "600392.SH",
+    "name": "盛和资源"
+   },
+   {
+    "thscode": "300748.SZ",
+    "name": "金力永磁"
+   },
+   {
+    "thscode": "002203.SZ",
+    "name": "海亮材料"
+   },
+   {
+    "thscode": "000960.SZ",
+    "name": "锡业股份"
+   },
+   {
+    "thscode": "000688.SZ",
+    "name": "国城矿业"
+   },
+   {
+    "thscode": "000807.SZ",
+    "name": "云铝股份"
+   },
+   {
+    "thscode": "603993.SH",
+    "name": "洛阳钼业"
    }
   ],
   "881112.TI": [
@@ -3928,7 +3924,7 @@
    },
    {
     "thscode": "603100.SH",
-    "name": "川仪股份"
+    "name": "XD川仪股"
    },
    {
     "thscode": "603662.SH",
@@ -4810,7 +4806,7 @@
    },
    {
     "thscode": "002689.SZ",
-    "name": "ST远智"
+    "name": "远大智能"
    },
    {
     "thscode": "002774.SZ",
@@ -5457,6 +5453,10 @@
    {
     "thscode": "688807.SH",
     "name": "优迅股份"
+   },
+   {
+    "thscode": "688815.SH",
+    "name": "C羲禾"
    },
    {
     "thscode": "688825.SH",
@@ -6427,6 +6427,10 @@
    {
     "thscode": "301626.SZ",
     "name": "苏州天脉"
+   },
+   {
+    "thscode": "301698.SZ",
+    "name": "宇隆科技"
    },
    {
     "thscode": "600130.SH",
@@ -8043,6 +8047,10 @@
    {
     "thscode": "920157.BJ",
     "name": "宇特光电"
+   },
+   {
+    "thscode": "920316.BJ",
+    "name": "鑫巨宏"
    },
    {
     "thscode": "920640.BJ",
@@ -10532,7 +10540,7 @@
    },
    {
     "thscode": "688076.SH",
-    "name": "ST诺泰"
+    "name": "诺泰生物"
    },
    {
     "thscode": "688166.SH",
@@ -12132,7 +12140,7 @@
    },
    {
     "thscode": "600807.SH",
-    "name": "济高发展"
+    "name": "ST高发"
    },
    {
     "thscode": "603387.SH",
@@ -13960,7 +13968,7 @@
    },
    {
     "thscode": "600909.SH",
-    "name": "华安证券"
+    "name": "XD华安证"
    },
    {
     "thscode": "600918.SH",
@@ -18054,7 +18062,7 @@
    },
    {
     "thscode": "603360.SH",
-    "name": "百傲化学"
+    "name": "ST百傲"
    },
    {
     "thscode": "603585.SH",
