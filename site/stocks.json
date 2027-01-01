@@ -1,21 +1,27 @@
 {
   "schema": 2,
-  "generated": "2026-12-31T07:50:07Z",
+  "generated": "2027-01-01T08:02:11Z",
   "doc": "stocks.txt",
   "epub": "stocks.epub",
   "title": "同花顺行情面板",
-  "data_timestamp": 1798702469000,
-  "data_time": "2026-12-31T07:34:29Z",
+  "data_timestamp": 1798786800000,
+  "data_time": "2027-01-01T07:00:00Z",
   "data_time_kind": "exact",
-  "data_hash": "1d92e88002bab2d9",
+  "data_hash": "7abcdbbb990e1ab7",
   "demo": false,
-  "view": null,
+  "view": {
+    "mode": "brief",
+    "reason": "节假日休市",
+    "as_of": "2027-01-01",
+    "sector_rows": 5,
+    "themes": []
+  },
   "counts": {
     "indices": 13,
     "sectors": 91,
     "market": 5590,
     "hk": 23,
-    "limit_up": 20,
+    "limit_up": 0,
     "rrg": 91,
     "cross": 0,
     "volume_price": 91
@@ -1720,8 +1726,8 @@
     "total": 5590
   },
   "hk": {
-    "generated": "2026-12-31T07:50:06.893715+00:00",
-    "data_timestamp": 1798702469000,
+    "generated": "2027-01-01T08:02:09.999531+00:00",
+    "data_timestamp": 1798713089000,
     "rows": [
       {
         "thscode": "hkHSI",
@@ -1735,10 +1741,10 @@
         "price_change_ratio_pct": 0.22,
         "volume": 10682963.1977,
         "turnover": 10682963.198,
-        "quote_time": "2026/12/31 15:34:29",
+        "quote_time": "2026/12/31 18:31:29",
         "currency": "HKD",
         "is_index": true,
-        "quote_ms": 1798702469000
+        "quote_ms": 1798713089000
       },
       {
         "thscode": "hkHSCEI",
@@ -2116,210 +2122,9 @@
       }
     ],
     "errors": [],
-    "data_time": "2026-12-31T07:34:29Z"
+    "data_time": "2026-12-31T10:31:29Z"
   },
-  "limit_up": [
-    {
-      "thscode": "600135.SH",
-      "name": "乐凯胶片",
-      "last_price": 7.52,
-      "price_change_ratio_pct": 9.9415,
-      "limit_up_time": "14:52",
-      "limit_up_reason": "TAC光学膜+锂电池隔膜+航天科技集团",
-      "continue_day_text": "首板",
-      "seal_money": 9789536.0
-    },
-    {
-      "thscode": "605255.SH",
-      "name": "天普股份",
-      "last_price": 32.79,
-      "price_change_ratio_pct": 9.9966,
-      "limit_up_time": "14:19",
-      "limit_up_reason": "超跌修复+控股股东借款调整为无息+汽车胶管",
-      "continue_day_text": "3连板",
-      "seal_money": 1006653.0
-    },
-    {
-      "thscode": "600131.SH",
-      "name": "国网信通",
-      "last_price": 15.22,
-      "price_change_ratio_pct": 9.9711,
-      "limit_up_time": "14:17",
-      "limit_up_reason": "算电协同+能源数字化+央企市值管理",
-      "continue_day_text": "首板",
-      "seal_money": 5705871.5
-    },
-    {
-      "thscode": "605566.SH",
-      "name": "福莱蒽特",
-      "last_price": 28.12,
-      "price_change_ratio_pct": 10.0156,
-      "limit_up_time": "14:15",
-      "limit_up_reason": "柔性触觉传感器+机器人灵巧手+分散染料",
-      "continue_day_text": "首板",
-      "seal_money": 8599096.0
-    },
-    {
-      "thscode": "603040.SH",
-      "name": "新坐标",
-      "last_price": 49.54,
-      "price_change_ratio_pct": 9.9911,
-      "limit_up_time": "14:13",
-      "limit_up_reason": "机器人丝杠+冷精密成形+滚柱丝杠",
-      "continue_day_text": "首板",
-      "seal_money": 25614162.0
-    },
-    {
-      "thscode": "603956.SH",
-      "name": "威派格",
-      "last_price": 7.32,
-      "price_change_ratio_pct": 10.0752,
-      "limit_up_time": "14:09",
-      "limit_up_reason": "拟收购臻璟新材+PCB钻针+智慧水务",
-      "continue_day_text": "首板",
-      "seal_money": 21562524.0
-    },
-    {
-      "thscode": "300017.SZ",
-      "name": "网宿科技",
-      "last_price": 23.41,
-      "price_change_ratio_pct": 19.9897,
-      "limit_up_time": "14:07",
-      "limit_up_reason": "网络安全+边缘AI+MAGI-2开源",
-      "continue_day_text": "首板",
-      "seal_money": 395983940.0
-    },
-    {
-      "thscode": "920207.BJ",
-      "name": "众诚科技",
-      "last_price": 27.58,
-      "price_change_ratio_pct": 29.9717,
-      "limit_up_time": "14:06",
-      "limit_up_reason": "具身智能+人形机器人+AI应用",
-      "continue_day_text": "首板",
-      "seal_money": 16464377.0
-    },
-    {
-      "thscode": "001326.SZ",
-      "name": "联域股份",
-      "last_price": 68.11,
-      "price_change_ratio_pct": 9.9968,
-      "limit_up_time": "14:02",
-      "limit_up_reason": "机器人零部件+首次回购+薄膜铌酸锂",
-      "continue_day_text": "首板",
-      "seal_money": 36554637.0
-    },
-    {
-      "thscode": "300768.SZ",
-      "name": "迪普科技",
-      "last_price": 25.13,
-      "price_change_ratio_pct": 20.0096,
-      "limit_up_time": "13:58",
-      "limit_up_reason": "网络安全+AI安全+算力交换机",
-      "continue_day_text": "首板",
-      "seal_money": 16613167.0
-    },
-    {
-      "thscode": "603039.SH",
-      "name": "泛微网络",
-      "last_price": 35.97,
-      "price_change_ratio_pct": 10.0,
-      "limit_up_time": "13:58",
-      "limit_up_reason": "AI应用+协同办公+财税数字化+Agentic架构",
-      "continue_day_text": "首板",
-      "seal_money": 82468023.0
-    },
-    {
-      "thscode": "000700.SZ",
-      "name": "模塑科技",
-      "last_price": 20.35,
-      "price_change_ratio_pct": 10.0,
-      "limit_up_time": "13:56",
-      "limit_up_reason": "人形机器人+机器人外覆盖件+汽车外饰件",
-      "continue_day_text": "首板",
-      "seal_money": 108725980.0
-    },
-    {
-      "thscode": "000573.SZ",
-      "name": "粤宏远Ａ",
-      "last_price": 7.82,
-      "price_change_ratio_pct": 9.9859,
-      "limit_up_time": "13:55",
-      "limit_up_reason": "减速器+精密传动+收购金旺达+地天板",
-      "continue_day_text": "首板",
-      "seal_money": 25927898.0
-    },
-    {
-      "thscode": "688158.SH",
-      "name": "优刻得-W",
-      "last_price": 29.59,
-      "price_change_ratio_pct": 19.9919,
-      "limit_up_time": "13:55",
-      "limit_up_reason": "海光天曦上线+AI智算+国产算力",
-      "continue_day_text": "首板",
-      "seal_money": 57441469.0
-    },
-    {
-      "thscode": "688030.SH",
-      "name": "山石网科",
-      "last_price": 28.34,
-      "price_change_ratio_pct": 19.9831,
-      "limit_up_time": "13:54",
-      "limit_up_reason": "网络安全+ASIC安全产品+海外业务放量",
-      "continue_day_text": "首板",
-      "seal_money": 37069854.0
-    },
-    {
-      "thscode": "301557.SZ",
-      "name": "常友科技",
-      "last_price": 64.63,
-      "price_change_ratio_pct": 19.9963,
-      "limit_up_time": "13:29",
-      "limit_up_reason": "无人机壳体+复合材料+风电",
-      "continue_day_text": "首板",
-      "seal_money": 75772212.0
-    },
-    {
-      "thscode": "003033.SZ",
-      "name": "征和工业",
-      "last_price": 93.4,
-      "price_change_ratio_pct": 9.9988,
-      "limit_up_time": "13:24",
-      "limit_up_reason": "链式灵巧手+收购酷尔芯+液冷散热",
-      "continue_day_text": "首板",
-      "seal_money": 28262840.0
-    },
-    {
-      "thscode": "688229.SH",
-      "name": "博睿数据",
-      "last_price": 79.88,
-      "price_change_ratio_pct": 19.994,
-      "limit_up_time": "13:24",
-      "limit_up_reason": "大模型可观测+昇腾生态",
-      "continue_day_text": "首板",
-      "seal_money": 16704426.0
-    },
-    {
-      "thscode": "002164.SZ",
-      "name": "宁波东力",
-      "last_price": 28.58,
-      "price_change_ratio_pct": 10.0077,
-      "limit_up_time": "13:23",
-      "limit_up_reason": "精密减速器+尼得科合作+机器人",
-      "continue_day_text": "首板",
-      "seal_money": 176326170.0
-    },
-    {
-      "thscode": "605398.SH",
-      "name": "新炬网络",
-      "last_price": 22.99,
-      "price_change_ratio_pct": 10.0,
-      "limit_up_time": "13:18",
-      "limit_up_reason": "AI运维+行业标准参编+短剧营销",
-      "continue_day_text": "首板",
-      "seal_money": 3528965.0
-    }
-  ],
+  "limit_up": [],
   "rrg": {
     "model": "RRG 相对旋转图（JdK 比率法）",
     "source": {
@@ -2336,27 +2141,23 @@
       "smooth_window": 20
     },
     "benchmark": "板块等权组合净值（研报 §2.1 口径）",
-    "samples": 340,
-    "as_of": "2026-12-31",
-    "prev_as_of": "2026-12-30",
+    "samples": 341,
+    "as_of": "2027-01-01",
+    "prev_as_of": "2026-12-31",
     "top_n": 6,
     "rows": [
       {
         "thscode": "881155.TI",
         "name": "银行",
-        "rs_ratio": 145.61,
-        "rs_mom": 132.27,
-        "distance": 55.87,
+        "rs_ratio": 146.33,
+        "rs_mom": 133.02,
+        "distance": 56.89,
         "quadrant": 1,
         "quadrant_name": "领先",
         "prev_quadrant": 1,
         "today_pct": -1.46,
         "close": 1470.38,
         "trail": [
-          [
-            139.75,
-            128.96
-          ],
           [
             140.86,
             129.56
@@ -2376,25 +2177,25 @@
           [
             145.61,
             132.27
+          ],
+          [
+            146.33,
+            133.02
           ]
         ]
       },
       {
         "thscode": "881273.TI",
         "name": "白酒",
-        "rs_ratio": 101.58,
-        "rs_mom": 145.33,
-        "distance": 45.35,
+        "rs_ratio": 101.7,
+        "rs_mom": 146.38,
+        "distance": 46.41,
         "quadrant": 1,
         "quadrant_name": "领先",
         "prev_quadrant": 1,
         "today_pct": 0.2,
         "close": 2089.93,
         "trail": [
-          [
-            98.29,
-            140.15
-          ],
           [
             99.4,
             141.16
@@ -2414,63 +2215,25 @@
           [
             101.58,
             145.33
-          ]
-        ]
-      },
-      {
-        "thscode": "881132.TI",
-        "name": "黑色家电",
-        "rs_ratio": 121.72,
-        "rs_mom": 122.25,
-        "distance": 31.09,
-        "quadrant": 1,
-        "quadrant_name": "领先",
-        "prev_quadrant": 1,
-        "today_pct": 2.54,
-        "close": 4121.3,
-        "trail": [
-          [
-            119.7,
-            121.9
           ],
           [
-            120.0,
-            122.01
-          ],
-          [
-            120.4,
-            122.08
-          ],
-          [
-            120.97,
-            122.15
-          ],
-          [
-            121.36,
-            122.21
-          ],
-          [
-            121.72,
-            122.25
+            101.7,
+            146.38
           ]
         ]
       },
       {
         "thscode": "881148.TI",
         "name": "港口航运",
-        "rs_ratio": 127.27,
-        "rs_mom": 113.69,
-        "distance": 30.52,
+        "rs_ratio": 127.9,
+        "rs_mom": 114.29,
+        "distance": 31.35,
         "quadrant": 1,
         "quadrant_name": "领先",
         "prev_quadrant": 1,
         "today_pct": 0.11,
         "close": 1242.33,
         "trail": [
-          [
-            123.44,
-            111.01
-          ],
           [
             124.12,
             111.48
@@ -2490,63 +2253,63 @@
           [
             127.27,
             113.69
+          ],
+          [
+            127.9,
+            114.29
           ]
         ]
       },
       {
-        "thscode": "881105.TI",
-        "name": "煤炭开采加工",
-        "rs_ratio": 128.41,
-        "rs_mom": 106.02,
-        "distance": 29.04,
+        "thscode": "881132.TI",
+        "name": "黑色家电",
+        "rs_ratio": 121.86,
+        "rs_mom": 122.25,
+        "distance": 31.19,
         "quadrant": 1,
         "quadrant_name": "领先",
         "prev_quadrant": 1,
-        "today_pct": 1.1,
-        "close": 2560.18,
+        "today_pct": 2.54,
+        "close": 4121.3,
         "trail": [
           [
-            127.71,
-            102.6
+            120.0,
+            122.01
           ],
           [
-            127.76,
-            103.19
+            120.4,
+            122.08
           ],
           [
-            127.96,
-            103.83
+            120.97,
+            122.15
           ],
           [
-            127.79,
-            104.52
+            121.36,
+            122.21
           ],
           [
-            128.04,
-            105.26
+            121.72,
+            122.25
           ],
           [
-            128.41,
-            106.02
+            121.86,
+            122.25
           ]
         ]
       },
       {
         "thscode": "881149.TI",
         "name": "公路铁路运输",
-        "rs_ratio": 117.07,
-        "rs_mom": 123.47,
-        "distance": 29.02,
+        "rs_ratio": 117.47,
+        "rs_mom": 124.05,
+        "distance": 29.72,
         "quadrant": 1,
         "quadrant_name": "领先",
         "prev_quadrant": 1,
         "today_pct": 0.16,
         "close": 1309.68,
         "trail": [
-          [
-            113.8,
-            120.88
-          ],
           [
             114.37,
             121.34
@@ -2566,25 +2329,63 @@
           [
             117.07,
             123.47
+          ],
+          [
+            117.47,
+            124.05
+          ]
+        ]
+      },
+      {
+        "thscode": "881105.TI",
+        "name": "煤炭开采加工",
+        "rs_ratio": 128.5,
+        "rs_mom": 106.79,
+        "distance": 29.3,
+        "quadrant": 1,
+        "quadrant_name": "领先",
+        "prev_quadrant": 1,
+        "today_pct": 1.1,
+        "close": 2560.18,
+        "trail": [
+          [
+            127.76,
+            103.19
+          ],
+          [
+            127.96,
+            103.83
+          ],
+          [
+            127.79,
+            104.52
+          ],
+          [
+            128.04,
+            105.26
+          ],
+          [
+            128.41,
+            106.02
+          ],
+          [
+            128.5,
+            106.79
           ]
         ]
       },
       {
         "thscode": "881173.TI",
         "name": "小家电",
-        "rs_ratio": 106.86,
-        "rs_mom": 126.54,
-        "distance": 27.41,
+        "rs_ratio": 107.19,
+        "rs_mom": 126.77,
+        "distance": 27.72,
         "quadrant": 1,
         "quadrant_name": "领先",
         "prev_quadrant": 1,
         "today_pct": 1.18,
         "close": 3991.7,
         "trail": [
-          [
-            104.74,
-            125.11
-          ],
           [
             105.07,
             125.45
@@ -2604,25 +2405,25 @@
           [
             106.86,
             126.54
+          ],
+          [
+            107.19,
+            126.77
           ]
         ]
       },
       {
         "thscode": "881145.TI",
         "name": "电力",
-        "rs_ratio": 116.12,
-        "rs_mom": 108.35,
-        "distance": 18.16,
+        "rs_ratio": 116.09,
+        "rs_mom": 108.59,
+        "distance": 18.24,
         "quadrant": 1,
         "quadrant_name": "领先",
         "prev_quadrant": 1,
         "today_pct": 0.63,
         "close": 1659.94,
         "trail": [
-          [
-            115.55,
-            106.71
-          ],
           [
             115.63,
             107.09
@@ -2642,63 +2443,25 @@
           [
             116.12,
             108.35
-          ]
-        ]
-      },
-      {
-        "thscode": "881175.TI",
-        "name": "医疗服务",
-        "rs_ratio": 115.12,
-        "rs_mom": 104.57,
-        "distance": 15.8,
-        "quadrant": 1,
-        "quadrant_name": "领先",
-        "prev_quadrant": 1,
-        "today_pct": 3.16,
-        "close": 17796.89,
-        "trail": [
-          [
-            114.97,
-            107.45
           ],
           [
-            114.84,
-            106.88
-          ],
-          [
-            114.65,
-            106.3
-          ],
-          [
-            114.67,
-            105.72
-          ],
-          [
-            114.86,
-            105.13
-          ],
-          [
-            115.12,
-            104.57
+            116.09,
+            108.59
           ]
         ]
       },
       {
         "thscode": "881133.TI",
         "name": "饮料制造",
-        "rs_ratio": 109.67,
-        "rs_mom": 112.27,
-        "distance": 15.62,
+        "rs_ratio": 109.86,
+        "rs_mom": 112.67,
+        "distance": 16.06,
         "quadrant": 1,
         "quadrant_name": "领先",
         "prev_quadrant": 1,
         "today_pct": 0.69,
         "close": 4481.12,
         "trail": [
-          [
-            107.58,
-            110.34
-          ],
           [
             108.15,
             110.69
@@ -2718,25 +2481,63 @@
           [
             109.67,
             112.27
+          ],
+          [
+            109.86,
+            112.67
+          ]
+        ]
+      },
+      {
+        "thscode": "881175.TI",
+        "name": "医疗服务",
+        "rs_ratio": 115.45,
+        "rs_mom": 104.05,
+        "distance": 15.97,
+        "quadrant": 1,
+        "quadrant_name": "领先",
+        "prev_quadrant": 1,
+        "today_pct": 3.16,
+        "close": 17796.89,
+        "trail": [
+          [
+            114.84,
+            106.88
+          ],
+          [
+            114.65,
+            106.3
+          ],
+          [
+            114.67,
+            105.72
+          ],
+          [
+            114.86,
+            105.13
+          ],
+          [
+            115.12,
+            104.57
+          ],
+          [
+            115.45,
+            104.05
           ]
         ]
       },
       {
         "thscode": "881141.TI",
         "name": "中药",
-        "rs_ratio": 104.41,
-        "rs_mom": 114.45,
-        "distance": 15.1,
+        "rs_ratio": 104.62,
+        "rs_mom": 114.91,
+        "distance": 15.61,
         "quadrant": 1,
         "quadrant_name": "领先",
         "prev_quadrant": 1,
         "today_pct": 0.54,
         "close": 2734.66,
         "trail": [
-          [
-            102.68,
-            112.16
-          ],
           [
             103.0,
             112.59
@@ -2756,63 +2557,25 @@
           [
             104.41,
             114.45
-          ]
-        ]
-      },
-      {
-        "thscode": "881146.TI",
-        "name": "燃气",
-        "rs_ratio": 113.57,
-        "rs_mom": 103.95,
-        "distance": 14.13,
-        "quadrant": 1,
-        "quadrant_name": "领先",
-        "prev_quadrant": 1,
-        "today_pct": 0.69,
-        "close": 1636.16,
-        "trail": [
-          [
-            112.87,
-            102.46
           ],
           [
-            113.04,
-            102.75
-          ],
-          [
-            113.22,
-            103.05
-          ],
-          [
-            113.34,
-            103.36
-          ],
-          [
-            113.45,
-            103.66
-          ],
-          [
-            113.57,
-            103.95
+            104.62,
+            114.91
           ]
         ]
       },
       {
         "thscode": "881157.TI",
         "name": "证券",
-        "rs_ratio": 100.28,
-        "rs_mom": 113.88,
-        "distance": 13.89,
+        "rs_ratio": 100.84,
+        "rs_mom": 114.38,
+        "distance": 14.4,
         "quadrant": 1,
         "quadrant_name": "领先",
-        "prev_quadrant": 2,
+        "prev_quadrant": 1,
         "today_pct": 0.83,
         "close": 1278.26,
         "trail": [
-          [
-            97.53,
-            111.83
-          ],
           [
             97.92,
             112.19
@@ -2832,25 +2595,63 @@
           [
             100.28,
             113.88
+          ],
+          [
+            100.84,
+            114.38
+          ]
+        ]
+      },
+      {
+        "thscode": "881146.TI",
+        "name": "燃气",
+        "rs_ratio": 113.57,
+        "rs_mom": 104.23,
+        "distance": 14.21,
+        "quadrant": 1,
+        "quadrant_name": "领先",
+        "prev_quadrant": 1,
+        "today_pct": 0.69,
+        "close": 1636.16,
+        "trail": [
+          [
+            113.04,
+            102.75
+          ],
+          [
+            113.22,
+            103.05
+          ],
+          [
+            113.34,
+            103.36
+          ],
+          [
+            113.45,
+            103.66
+          ],
+          [
+            113.57,
+            103.95
+          ],
+          [
+            113.57,
+            104.23
           ]
         ]
       },
       {
         "thscode": "881134.TI",
         "name": "食品加工制造",
-        "rs_ratio": 103.27,
-        "rs_mom": 111.69,
-        "distance": 12.13,
+        "rs_ratio": 103.52,
+        "rs_mom": 112.07,
+        "distance": 12.58,
         "quadrant": 1,
         "quadrant_name": "领先",
         "prev_quadrant": 1,
         "today_pct": 0.32,
         "close": 4303.63,
         "trail": [
-          [
-            101.18,
-            110.14
-          ],
           [
             101.69,
             110.39
@@ -2870,25 +2671,25 @@
           [
             103.27,
             111.69
+          ],
+          [
+            103.52,
+            112.07
           ]
         ]
       },
       {
         "thscode": "881128.TI",
         "name": "汽车服务及其他",
-        "rs_ratio": 100.34,
-        "rs_mom": 111.64,
-        "distance": 11.65,
+        "rs_ratio": 100.76,
+        "rs_mom": 111.91,
+        "distance": 11.93,
         "quadrant": 1,
         "quadrant_name": "领先",
-        "prev_quadrant": 2,
+        "prev_quadrant": 1,
         "today_pct": 1.35,
         "close": 968.51,
         "trail": [
-          [
-            97.87,
-            110.48
-          ],
           [
             98.32,
             110.69
@@ -2908,6 +2709,10 @@
           [
             100.34,
             111.64
+          ],
+          [
+            100.76,
+            111.91
           ]
         ]
       },
@@ -2915,18 +2720,14 @@
         "thscode": "881102.TI",
         "name": "养殖业",
         "rs_ratio": 105.33,
-        "rs_mom": 109.44,
-        "distance": 10.84,
+        "rs_mom": 109.5,
+        "distance": 10.89,
         "quadrant": 1,
         "quadrant_name": "领先",
         "prev_quadrant": 1,
         "today_pct": 1.5,
         "close": 2493.48,
         "trail": [
-          [
-            104.8,
-            109.17
-          ],
           [
             104.97,
             109.22
@@ -2946,25 +2747,25 @@
           [
             105.33,
             109.44
+          ],
+          [
+            105.33,
+            109.5
           ]
         ]
       },
       {
         "thscode": "881131.TI",
         "name": "白色家电",
-        "rs_ratio": 102.79,
-        "rs_mom": 106.29,
-        "distance": 6.88,
+        "rs_ratio": 102.85,
+        "rs_mom": 106.32,
+        "distance": 6.93,
         "quadrant": 1,
         "quadrant_name": "领先",
         "prev_quadrant": 1,
         "today_pct": 1.64,
         "close": 6730.93,
         "trail": [
-          [
-            101.78,
-            105.91
-          ],
           [
             102.06,
             106.02
@@ -2984,25 +2785,25 @@
           [
             102.79,
             106.29
+          ],
+          [
+            102.85,
+            106.32
           ]
         ]
       },
       {
         "thscode": "881177.TI",
         "name": "互联网电商",
-        "rs_ratio": 104.9,
-        "rs_mom": 103.52,
-        "distance": 6.03,
+        "rs_ratio": 104.72,
+        "rs_mom": 102.98,
+        "distance": 5.58,
         "quadrant": 1,
         "quadrant_name": "领先",
         "prev_quadrant": 1,
         "today_pct": 2.87,
         "close": 7095.5,
         "trail": [
-          [
-            106.79,
-            105.61
-          ],
           [
             106.39,
             105.3
@@ -3022,25 +2823,25 @@
           [
             104.9,
             103.52
+          ],
+          [
+            104.72,
+            102.98
           ]
         ]
       },
       {
         "thscode": "881135.TI",
         "name": "纺织制造",
-        "rs_ratio": 102.07,
-        "rs_mom": 102.16,
-        "distance": 2.99,
+        "rs_ratio": 102.13,
+        "rs_mom": 102.34,
+        "distance": 3.16,
         "quadrant": 1,
         "quadrant_name": "领先",
         "prev_quadrant": 1,
         "today_pct": 1.34,
         "close": 2002.98,
         "trail": [
-          [
-            101.11,
-            101.3
-          ],
           [
             101.33,
             101.45
@@ -3060,25 +2861,25 @@
           [
             102.07,
             102.16
+          ],
+          [
+            102.13,
+            102.34
           ]
         ]
       },
       {
         "thscode": "881136.TI",
         "name": "服装家纺",
-        "rs_ratio": 101.26,
-        "rs_mom": 101.51,
-        "distance": 1.97,
+        "rs_ratio": 101.28,
+        "rs_mom": 101.81,
+        "distance": 2.22,
         "quadrant": 1,
         "quadrant_name": "领先",
         "prev_quadrant": 1,
         "today_pct": 1.35,
         "close": 2446.93,
         "trail": [
-          [
-            100.3,
-            100.29
-          ],
           [
             100.54,
             100.5
@@ -3098,25 +2899,25 @@
           [
             101.26,
             101.51
+          ],
+          [
+            101.28,
+            101.81
           ]
         ]
       },
       {
         "thscode": "881270.TI",
         "name": "元件",
-        "rs_ratio": 150.38,
-        "rs_mom": 90.94,
-        "distance": 51.18,
+        "rs_ratio": 149.59,
+        "rs_mom": 90.22,
+        "distance": 50.55,
         "quadrant": 4,
         "quadrant_name": "疲软",
         "prev_quadrant": 4,
         "today_pct": 1.56,
         "close": 17619.85,
         "trail": [
-          [
-            155.58,
-            93.69
-          ],
           [
             154.56,
             93.23
@@ -3136,25 +2937,25 @@
           [
             150.38,
             90.94
+          ],
+          [
+            149.59,
+            90.22
           ]
         ]
       },
       {
         "thscode": "881172.TI",
         "name": "电子化学品",
-        "rs_ratio": 131.31,
-        "rs_mom": 81.48,
-        "distance": 36.38,
+        "rs_ratio": 130.69,
+        "rs_mom": 81.26,
+        "distance": 35.96,
         "quadrant": 4,
         "quadrant_name": "疲软",
         "prev_quadrant": 4,
         "today_pct": 1.66,
         "close": 57809.6,
         "trail": [
-          [
-            136.97,
-            81.84
-          ],
           [
             135.96,
             81.87
@@ -3174,25 +2975,25 @@
           [
             131.31,
             81.48
+          ],
+          [
+            130.69,
+            81.26
           ]
         ]
       },
       {
         "thscode": "881121.TI",
         "name": "半导体",
-        "rs_ratio": 117.75,
-        "rs_mom": 89.62,
-        "distance": 20.56,
+        "rs_ratio": 117.25,
+        "rs_mom": 89.51,
+        "distance": 20.18,
         "quadrant": 4,
         "quadrant_name": "疲软",
         "prev_quadrant": 4,
         "today_pct": 2.33,
         "close": 11882.68,
         "trail": [
-          [
-            122.31,
-            89.08
-          ],
           [
             121.38,
             89.35
@@ -3212,25 +3013,25 @@
           [
             117.75,
             89.62
+          ],
+          [
+            117.25,
+            89.51
           ]
         ]
       },
       {
         "thscode": "881129.TI",
         "name": "通信设备",
-        "rs_ratio": 103.86,
-        "rs_mom": 80.7,
-        "distance": 19.68,
+        "rs_ratio": 103.62,
+        "rs_mom": 80.4,
+        "distance": 19.93,
         "quadrant": 4,
         "quadrant_name": "疲软",
         "prev_quadrant": 4,
         "today_pct": 3.21,
         "close": 6909.05,
         "trail": [
-          [
-            105.17,
-            82.17
-          ],
           [
             104.99,
             81.86
@@ -3250,25 +3051,25 @@
           [
             103.86,
             80.7
+          ],
+          [
+            103.62,
+            80.4
           ]
         ]
       },
       {
         "thscode": "881123.TI",
         "name": "其他电子",
-        "rs_ratio": 104.35,
-        "rs_mom": 84.73,
-        "distance": 15.87,
+        "rs_ratio": 104.02,
+        "rs_mom": 84.88,
+        "distance": 15.64,
         "quadrant": 4,
         "quadrant_name": "疲软",
         "prev_quadrant": 4,
         "today_pct": 1.87,
         "close": 14803.2,
         "trail": [
-          [
-            106.2,
-            83.76
-          ],
           [
             105.97,
             83.97
@@ -3288,25 +3089,25 @@
           [
             104.35,
             84.73
+          ],
+          [
+            104.02,
+            84.88
           ]
         ]
       },
       {
         "thscode": "881107.TI",
         "name": "油气开采及服务",
-        "rs_ratio": 111.67,
-        "rs_mom": 97.26,
-        "distance": 11.99,
+        "rs_ratio": 110.79,
+        "rs_mom": 97.12,
+        "distance": 11.17,
         "quadrant": 4,
         "quadrant_name": "疲软",
         "prev_quadrant": 4,
         "today_pct": 2.09,
         "close": 1428.73,
         "trail": [
-          [
-            116.68,
-            97.61
-          ],
           [
             115.62,
             97.58
@@ -3326,25 +3127,25 @@
           [
             111.67,
             97.26
+          ],
+          [
+            110.79,
+            97.12
           ]
         ]
       },
       {
         "thscode": "881101.TI",
         "name": "种植业与林业",
-        "rs_ratio": 101.58,
-        "rs_mom": 89.61,
-        "distance": 10.51,
+        "rs_ratio": 101.54,
+        "rs_mom": 89.5,
+        "distance": 10.61,
         "quadrant": 4,
         "quadrant_name": "疲软",
         "prev_quadrant": 4,
         "today_pct": 1.65,
         "close": 3677.97,
         "trail": [
-          [
-            101.07,
-            90.83
-          ],
           [
             101.3,
             90.46
@@ -3364,25 +3165,25 @@
           [
             101.58,
             89.61
+          ],
+          [
+            101.54,
+            89.5
           ]
         ]
       },
       {
         "thscode": "881171.TI",
         "name": "自动化设备",
-        "rs_ratio": 108.87,
-        "rs_mom": 98.72,
-        "distance": 8.97,
+        "rs_ratio": 108.85,
+        "rs_mom": 98.48,
+        "distance": 8.98,
         "quadrant": 4,
         "quadrant_name": "疲软",
         "prev_quadrant": 4,
         "today_pct": 2.54,
         "close": 23321.45,
         "trail": [
-          [
-            108.89,
-            99.82
-          ],
           [
             108.98,
             99.61
@@ -3402,25 +3203,25 @@
           [
             108.87,
             98.72
+          ],
+          [
+            108.85,
+            98.48
           ]
         ]
       },
       {
         "thscode": "881265.TI",
         "name": "塑料制品",
-        "rs_ratio": 104.78,
-        "rs_mom": 94.96,
-        "distance": 6.95,
+        "rs_ratio": 104.79,
+        "rs_mom": 94.75,
+        "distance": 7.1,
         "quadrant": 4,
         "quadrant_name": "疲软",
         "prev_quadrant": 4,
         "today_pct": 1.77,
         "close": 8454.89,
         "trail": [
-          [
-            104.8,
-            96.12
-          ],
           [
             104.88,
             95.86
@@ -3440,25 +3241,25 @@
           [
             104.78,
             94.96
+          ],
+          [
+            104.79,
+            94.75
           ]
         ]
       },
       {
         "thscode": "881122.TI",
         "name": "光学光电子",
-        "rs_ratio": 105.97,
-        "rs_mom": 96.87,
-        "distance": 6.74,
+        "rs_ratio": 105.67,
+        "rs_mom": 96.65,
+        "distance": 6.58,
         "quadrant": 4,
         "quadrant_name": "疲软",
         "prev_quadrant": 4,
         "today_pct": 2.13,
         "close": 4125.16,
         "trail": [
-          [
-            107.14,
-            97.58
-          ],
           [
             106.96,
             97.49
@@ -3478,25 +3279,25 @@
           [
             105.97,
             96.87
+          ],
+          [
+            105.67,
+            96.65
           ]
         ]
       },
       {
         "thscode": "881124.TI",
         "name": "消费电子",
-        "rs_ratio": 104.27,
-        "rs_mom": 97.1,
-        "distance": 5.16,
+        "rs_ratio": 104.22,
+        "rs_mom": 96.97,
+        "distance": 5.2,
         "quadrant": 4,
         "quadrant_name": "疲软",
         "prev_quadrant": 4,
         "today_pct": 2.03,
         "close": 9429.94,
         "trail": [
-          [
-            104.57,
-            97.75
-          ],
           [
             104.57,
             97.65
@@ -3516,25 +3317,25 @@
           [
             104.27,
             97.1
+          ],
+          [
+            104.22,
+            96.97
           ]
         ]
       },
       {
         "thscode": "881180.TI",
         "name": "石油加工贸易",
-        "rs_ratio": 101.82,
-        "rs_mom": 95.49,
-        "distance": 4.86,
+        "rs_ratio": 101.57,
+        "rs_mom": 95.17,
+        "distance": 5.08,
         "quadrant": 4,
         "quadrant_name": "疲软",
         "prev_quadrant": 4,
         "today_pct": 0.71,
         "close": 2929.95,
         "trail": [
-          [
-            103.12,
-            97.37
-          ],
           [
             102.81,
             96.96
@@ -3554,25 +3355,25 @@
           [
             101.82,
             95.49
+          ],
+          [
+            101.57,
+            95.17
           ]
         ]
       },
       {
         "thscode": "881117.TI",
         "name": "通用设备",
-        "rs_ratio": 102.62,
-        "rs_mom": 97.16,
-        "distance": 3.86,
+        "rs_ratio": 102.71,
+        "rs_mom": 97.17,
+        "distance": 3.92,
         "quadrant": 4,
         "quadrant_name": "疲软",
         "prev_quadrant": 4,
         "today_pct": 2.02,
         "close": 7676.79,
         "trail": [
-          [
-            101.73,
-            97.33
-          ],
           [
             101.97,
             97.26
@@ -3592,25 +3393,25 @@
           [
             102.62,
             97.16
+          ],
+          [
+            102.71,
+            97.17
           ]
         ]
       },
       {
         "thscode": "000819.SH",
         "name": "有色金属",
-        "rs_ratio": 78.14,
-        "rs_mom": 73.04,
-        "distance": 34.71,
+        "rs_ratio": 78.25,
+        "rs_mom": 73.24,
+        "distance": 34.48,
         "quadrant": 3,
         "quadrant_name": "滞后",
         "prev_quadrant": 3,
         "today_pct": 4.21,
         "close": 6757.22,
         "trail": [
-          [
-            80.21,
-            72.09
-          ],
           [
             79.41,
             72.27
@@ -3630,25 +3431,25 @@
           [
             78.14,
             73.04
+          ],
+          [
+            78.25,
+            73.24
           ]
         ]
       },
       {
         "thscode": "881267.TI",
         "name": "能源金属",
-        "rs_ratio": 81.89,
-        "rs_mom": 71.25,
-        "distance": 33.98,
+        "rs_ratio": 81.98,
+        "rs_mom": 71.65,
+        "distance": 33.59,
         "quadrant": 3,
         "quadrant_name": "滞后",
         "prev_quadrant": 3,
         "today_pct": 2.42,
         "close": 20602.22,
         "trail": [
-          [
-            83.12,
-            69.37
-          ],
           [
             82.68,
             69.74
@@ -3668,25 +3469,25 @@
           [
             81.89,
             71.25
+          ],
+          [
+            81.98,
+            71.65
           ]
         ]
       },
       {
         "thscode": "881276.TI",
         "name": "军工电子",
-        "rs_ratio": 76.58,
-        "rs_mom": 79.98,
-        "distance": 30.81,
+        "rs_ratio": 76.75,
+        "rs_mom": 79.71,
+        "distance": 30.86,
         "quadrant": 3,
         "quadrant_name": "滞后",
         "prev_quadrant": 3,
         "today_pct": 3.57,
         "close": 9225.68,
         "trail": [
-          [
-            75.93,
-            81.69
-          ],
           [
             76.01,
             81.27
@@ -3706,25 +3507,25 @@
           [
             76.58,
             79.98
+          ],
+          [
+            76.75,
+            79.71
           ]
         ]
       },
       {
         "thscode": "881170.TI",
         "name": "小金属",
-        "rs_ratio": 93.9,
-        "rs_mom": 73.63,
-        "distance": 27.07,
+        "rs_ratio": 93.8,
+        "rs_mom": 73.39,
+        "distance": 27.32,
         "quadrant": 3,
         "quadrant_name": "滞后",
         "prev_quadrant": 3,
         "today_pct": 2.66,
         "close": 6648.34,
         "trail": [
-          [
-            97.29,
-            75.0
-          ],
           [
             96.37,
             74.68
@@ -3744,25 +3545,25 @@
           [
             93.9,
             73.63
+          ],
+          [
+            93.8,
+            73.39
           ]
         ]
       },
       {
         "thscode": "881279.TI",
         "name": "光伏设备",
-        "rs_ratio": 76.63,
-        "rs_mom": 90.07,
-        "distance": 25.4,
+        "rs_ratio": 75.63,
+        "rs_mom": 89.62,
+        "distance": 26.49,
         "quadrant": 3,
         "quadrant_name": "滞后",
         "prev_quadrant": 3,
         "today_pct": 1.39,
         "close": 4912.52,
         "trail": [
-          [
-            80.43,
-            91.95
-          ],
           [
             79.74,
             91.65
@@ -3782,25 +3583,25 @@
           [
             76.63,
             90.07
+          ],
+          [
+            75.63,
+            89.62
           ]
         ]
       },
       {
         "thscode": "881166.TI",
         "name": "军工装备",
-        "rs_ratio": 78.97,
-        "rs_mom": 86.49,
-        "distance": 24.99,
+        "rs_ratio": 78.96,
+        "rs_mom": 86.12,
+        "distance": 25.2,
         "quadrant": 3,
         "quadrant_name": "滞后",
         "prev_quadrant": 3,
         "today_pct": 2.42,
         "close": 1704.19,
         "trail": [
-          [
-            78.94,
-            88.73
-          ],
           [
             78.8,
             88.21
@@ -3820,25 +3621,25 @@
           [
             78.97,
             86.49
+          ],
+          [
+            78.96,
+            86.12
           ]
         ]
       },
       {
         "thscode": "881168.TI",
         "name": "工业金属",
-        "rs_ratio": 86.68,
-        "rs_mom": 78.88,
-        "distance": 24.97,
+        "rs_ratio": 86.57,
+        "rs_mom": 78.84,
+        "distance": 25.06,
         "quadrant": 3,
         "quadrant_name": "滞后",
         "prev_quadrant": 3,
         "today_pct": 3.36,
         "close": 3270.87,
         "trail": [
-          [
-            89.13,
-            79.18
-          ],
           [
             88.39,
             79.11
@@ -3858,63 +3659,25 @@
           [
             86.68,
             78.88
-          ]
-        ]
-      },
-      {
-        "thscode": "881280.TI",
-        "name": "风电设备",
-        "rs_ratio": 76.38,
-        "rs_mom": 93.56,
-        "distance": 24.48,
-        "quadrant": 3,
-        "quadrant_name": "滞后",
-        "prev_quadrant": 3,
-        "today_pct": 2.72,
-        "close": 3149.97,
-        "trail": [
-          [
-            77.0,
-            93.26
           ],
           [
-            76.84,
-            93.45
-          ],
-          [
-            76.71,
-            93.58
-          ],
-          [
-            76.61,
-            93.64
-          ],
-          [
-            76.48,
-            93.64
-          ],
-          [
-            76.38,
-            93.56
+            86.57,
+            78.84
           ]
         ]
       },
       {
         "thscode": "881169.TI",
         "name": "贵金属",
-        "rs_ratio": 93.63,
-        "rs_mom": 77.29,
-        "distance": 23.59,
+        "rs_ratio": 91.99,
+        "rs_mom": 76.75,
+        "distance": 24.59,
         "quadrant": 3,
         "quadrant_name": "滞后",
         "prev_quadrant": 3,
         "today_pct": 2.18,
         "close": 4144.38,
         "trail": [
-          [
-            104.33,
-            79.16
-          ],
           [
             102.04,
             78.9
@@ -3934,25 +3697,63 @@
           [
             93.63,
             77.29
+          ],
+          [
+            91.99,
+            76.75
+          ]
+        ]
+      },
+      {
+        "thscode": "881280.TI",
+        "name": "风电设备",
+        "rs_ratio": 76.3,
+        "rs_mom": 93.44,
+        "distance": 24.59,
+        "quadrant": 3,
+        "quadrant_name": "滞后",
+        "prev_quadrant": 3,
+        "today_pct": 2.72,
+        "close": 3149.97,
+        "trail": [
+          [
+            76.84,
+            93.45
+          ],
+          [
+            76.71,
+            93.58
+          ],
+          [
+            76.61,
+            93.64
+          ],
+          [
+            76.48,
+            93.64
+          ],
+          [
+            76.38,
+            93.56
+          ],
+          [
+            76.3,
+            93.44
           ]
         ]
       },
       {
         "thscode": "881282.TI",
         "name": "其他电源设备",
-        "rs_ratio": 85.83,
-        "rs_mom": 89.58,
-        "distance": 17.59,
+        "rs_ratio": 85.61,
+        "rs_mom": 89.5,
+        "distance": 17.81,
         "quadrant": 3,
         "quadrant_name": "滞后",
         "prev_quadrant": 3,
         "today_pct": 2.17,
         "close": 4292.66,
         "trail": [
-          [
-            87.1,
-            89.56
-          ],
           [
             86.89,
             89.61
@@ -3972,25 +3773,25 @@
           [
             85.83,
             89.58
+          ],
+          [
+            85.61,
+            89.5
           ]
         ]
       },
       {
         "thscode": "881114.TI",
         "name": "金属新材料",
-        "rs_ratio": 87.56,
-        "rs_mom": 89.12,
-        "distance": 16.53,
+        "rs_ratio": 87.95,
+        "rs_mom": 89.36,
+        "distance": 16.07,
         "quadrant": 3,
         "quadrant_name": "滞后",
         "prev_quadrant": 3,
         "today_pct": 1.46,
         "close": 11117.42,
         "trail": [
-          [
-            86.73,
-            88.12
-          ],
           [
             87.0,
             88.26
@@ -4010,63 +3811,25 @@
           [
             87.56,
             89.12
-          ]
-        ]
-      },
-      {
-        "thscode": "881112.TI",
-        "name": "钢铁",
-        "rs_ratio": 85.0,
-        "rs_mom": 96.55,
-        "distance": 15.39,
-        "quadrant": 3,
-        "quadrant_name": "滞后",
-        "prev_quadrant": 3,
-        "today_pct": 0.44,
-        "close": 1233.58,
-        "trail": [
-          [
-            84.84,
-            95.08
           ],
           [
-            84.73,
-            95.35
-          ],
-          [
-            84.74,
-            95.64
-          ],
-          [
-            84.7,
-            95.93
-          ],
-          [
-            84.89,
-            96.24
-          ],
-          [
-            85.0,
-            96.55
+            87.95,
+            89.36
           ]
         ]
       },
       {
         "thscode": "881159.TI",
         "name": "贸易",
-        "rs_ratio": 84.97,
-        "rs_mom": 96.71,
-        "distance": 15.38,
+        "rs_ratio": 84.99,
+        "rs_mom": 96.82,
+        "distance": 15.34,
         "quadrant": 3,
         "quadrant_name": "滞后",
         "prev_quadrant": 3,
         "today_pct": 1.08,
         "close": 2136.98,
         "trail": [
-          [
-            85.01,
-            96.57
-          ],
           [
             84.95,
             96.55
@@ -4086,25 +3849,63 @@
           [
             84.97,
             96.71
+          ],
+          [
+            84.99,
+            96.82
+          ]
+        ]
+      },
+      {
+        "thscode": "881112.TI",
+        "name": "钢铁",
+        "rs_ratio": 85.02,
+        "rs_mom": 96.84,
+        "distance": 15.31,
+        "quadrant": 3,
+        "quadrant_name": "滞后",
+        "prev_quadrant": 3,
+        "today_pct": 0.44,
+        "close": 1233.58,
+        "trail": [
+          [
+            84.73,
+            95.35
+          ],
+          [
+            84.74,
+            95.64
+          ],
+          [
+            84.7,
+            95.93
+          ],
+          [
+            84.89,
+            96.24
+          ],
+          [
+            85.0,
+            96.55
+          ],
+          [
+            85.02,
+            96.84
           ]
         ]
       },
       {
         "thscode": "881266.TI",
         "name": "橡胶制品",
-        "rs_ratio": 85.11,
+        "rs_ratio": 85.23,
         "rs_mom": 97.98,
-        "distance": 15.02,
+        "distance": 14.9,
         "quadrant": 3,
         "quadrant_name": "滞后",
         "prev_quadrant": 3,
         "today_pct": 0.88,
         "close": 10790.56,
         "trail": [
-          [
-            84.48,
-            98.19
-          ],
           [
             84.69,
             98.14
@@ -4124,25 +3925,25 @@
           [
             85.11,
             97.98
+          ],
+          [
+            85.23,
+            97.98
           ]
         ]
       },
       {
         "thscode": "881167.TI",
         "name": "非金属材料",
-        "rs_ratio": 99.9,
-        "rs_mom": 85.68,
-        "distance": 14.32,
+        "rs_ratio": 99.73,
+        "rs_mom": 85.43,
+        "distance": 14.58,
         "quadrant": 3,
         "quadrant_name": "滞后",
-        "prev_quadrant": 4,
+        "prev_quadrant": 3,
         "today_pct": 1.59,
         "close": 21538.6,
         "trail": [
-          [
-            101.38,
-            87.35
-          ],
           [
             101.03,
             86.96
@@ -4162,63 +3963,25 @@
           [
             99.9,
             85.68
-          ]
-        ]
-      },
-      {
-        "thscode": "881281.TI",
-        "name": "电池",
-        "rs_ratio": 88.11,
-        "rs_mom": 93.49,
-        "distance": 13.56,
-        "quadrant": 3,
-        "quadrant_name": "滞后",
-        "prev_quadrant": 3,
-        "today_pct": 1.21,
-        "close": 14337.57,
-        "trail": [
-          [
-            85.58,
-            91.86
           ],
           [
-            86.06,
-            92.19
-          ],
-          [
-            86.67,
-            92.52
-          ],
-          [
-            87.06,
-            92.84
-          ],
-          [
-            87.62,
-            93.16
-          ],
-          [
-            88.11,
-            93.49
+            99.73,
+            85.43
           ]
         ]
       },
       {
         "thscode": "881178.TI",
         "name": "教育",
-        "rs_ratio": 87.0,
-        "rs_mom": 99.61,
-        "distance": 13.01,
+        "rs_ratio": 86.87,
+        "rs_mom": 99.3,
+        "distance": 13.15,
         "quadrant": 3,
         "quadrant_name": "滞后",
         "prev_quadrant": 3,
         "today_pct": 1.18,
         "close": 3340.18,
         "trail": [
-          [
-            87.22,
-            101.13
-          ],
           [
             87.27,
             100.85
@@ -4238,25 +4001,63 @@
           [
             87.0,
             99.61
+          ],
+          [
+            86.87,
+            99.3
+          ]
+        ]
+      },
+      {
+        "thscode": "881281.TI",
+        "name": "电池",
+        "rs_ratio": 88.67,
+        "rs_mom": 93.85,
+        "distance": 12.89,
+        "quadrant": 3,
+        "quadrant_name": "滞后",
+        "prev_quadrant": 3,
+        "today_pct": 1.21,
+        "close": 14337.57,
+        "trail": [
+          [
+            86.06,
+            92.19
+          ],
+          [
+            86.67,
+            92.52
+          ],
+          [
+            87.06,
+            92.84
+          ],
+          [
+            87.62,
+            93.16
+          ],
+          [
+            88.11,
+            93.49
+          ],
+          [
+            88.67,
+            93.85
           ]
         ]
       },
       {
         "thscode": "881138.TI",
         "name": "包装印刷",
-        "rs_ratio": 93.39,
-        "rs_mom": 91.23,
-        "distance": 10.98,
+        "rs_ratio": 93.53,
+        "rs_mom": 91.24,
+        "distance": 10.89,
         "quadrant": 3,
         "quadrant_name": "滞后",
         "prev_quadrant": 3,
         "today_pct": 1.48,
         "close": 3525.56,
         "trail": [
-          [
-            92.38,
-            91.53
-          ],
           [
             92.67,
             91.42
@@ -4276,63 +4077,25 @@
           [
             93.39,
             91.23
-          ]
-        ]
-      },
-      {
-        "thscode": "881278.TI",
-        "name": "电网设备",
-        "rs_ratio": 95.43,
-        "rs_mom": 90.27,
-        "distance": 10.75,
-        "quadrant": 3,
-        "quadrant_name": "滞后",
-        "prev_quadrant": 3,
-        "today_pct": 1.77,
-        "close": 5001.43,
-        "trail": [
-          [
-            96.7,
-            89.7
           ],
           [
-            96.49,
-            89.81
-          ],
-          [
-            96.37,
-            89.93
-          ],
-          [
-            96.24,
-            90.05
-          ],
-          [
-            95.86,
-            90.17
-          ],
-          [
-            95.43,
-            90.27
+            93.53,
+            91.24
           ]
         ]
       },
       {
         "thscode": "881165.TI",
         "name": "综合",
-        "rs_ratio": 90.92,
-        "rs_mom": 94.52,
-        "distance": 10.6,
+        "rs_ratio": 90.67,
+        "rs_mom": 94.39,
+        "distance": 10.89,
         "quadrant": 3,
         "quadrant_name": "滞后",
         "prev_quadrant": 3,
         "today_pct": 1.1,
         "close": 1763.24,
         "trail": [
-          [
-            92.08,
-            95.02
-          ],
           [
             91.82,
             94.93
@@ -4352,63 +4115,63 @@
           [
             90.92,
             94.52
+          ],
+          [
+            90.67,
+            94.39
           ]
         ]
       },
       {
-        "thscode": "881264.TI",
-        "name": "化学纤维",
-        "rs_ratio": 90.74,
-        "rs_mom": 95.58,
-        "distance": 10.26,
+        "thscode": "881278.TI",
+        "name": "电网设备",
+        "rs_ratio": 95.06,
+        "rs_mom": 90.37,
+        "distance": 10.82,
         "quadrant": 3,
         "quadrant_name": "滞后",
         "prev_quadrant": 3,
-        "today_pct": 1.53,
-        "close": 2936.6,
+        "today_pct": 1.77,
+        "close": 5001.43,
         "trail": [
           [
-            90.38,
-            97.01
+            96.49,
+            89.81
           ],
           [
-            90.45,
-            96.68
+            96.37,
+            89.93
           ],
           [
-            90.6,
-            96.37
+            96.24,
+            90.05
           ],
           [
-            90.57,
-            96.08
+            95.86,
+            90.17
           ],
           [
-            90.68,
-            95.82
+            95.43,
+            90.27
           ],
           [
-            90.74,
-            95.58
+            95.06,
+            90.37
           ]
         ]
       },
       {
         "thscode": "881284.TI",
         "name": "环保设备",
-        "rs_ratio": 99.82,
-        "rs_mom": 89.78,
-        "distance": 10.22,
+        "rs_ratio": 99.29,
+        "rs_mom": 89.58,
+        "distance": 10.44,
         "quadrant": 3,
         "quadrant_name": "滞后",
-        "prev_quadrant": 4,
+        "prev_quadrant": 3,
         "today_pct": 0.9,
         "close": 983.88,
         "trail": [
-          [
-            102.32,
-            90.62
-          ],
           [
             101.89,
             90.48
@@ -4428,63 +4191,63 @@
           [
             99.82,
             89.78
+          ],
+          [
+            99.29,
+            89.58
           ]
         ]
       },
       {
-        "thscode": "881283.TI",
-        "name": "多元金融",
-        "rs_ratio": 91.16,
-        "rs_mom": 99.73,
-        "distance": 8.85,
+        "thscode": "881264.TI",
+        "name": "化学纤维",
+        "rs_ratio": 90.84,
+        "rs_mom": 95.37,
+        "distance": 10.26,
         "quadrant": 3,
         "quadrant_name": "滞后",
         "prev_quadrant": 3,
-        "today_pct": 1.07,
-        "close": 920.59,
+        "today_pct": 1.53,
+        "close": 2936.6,
         "trail": [
           [
-            88.94,
-            99.83
+            90.45,
+            96.68
           ],
           [
-            89.38,
-            99.7
+            90.6,
+            96.37
           ],
           [
-            89.86,
-            99.64
+            90.57,
+            96.08
           ],
           [
-            90.38,
-            99.62
+            90.68,
+            95.82
           ],
           [
-            90.78,
-            99.65
+            90.74,
+            95.58
           ],
           [
-            91.16,
-            99.73
+            90.84,
+            95.37
           ]
         ]
       },
       {
         "thscode": "881118.TI",
         "name": "专用设备",
-        "rs_ratio": 92.33,
-        "rs_mom": 95.77,
-        "distance": 8.76,
+        "rs_ratio": 92.3,
+        "rs_mom": 95.75,
+        "distance": 8.79,
         "quadrant": 3,
         "quadrant_name": "滞后",
         "prev_quadrant": 3,
         "today_pct": 1.81,
         "close": 5841.37,
         "trail": [
-          [
-            92.46,
-            95.93
-          ],
           [
             92.45,
             95.88
@@ -4504,25 +4267,63 @@
           [
             92.33,
             95.77
+          ],
+          [
+            92.3,
+            95.75
+          ]
+        ]
+      },
+      {
+        "thscode": "881283.TI",
+        "name": "多元金融",
+        "rs_ratio": 91.45,
+        "rs_mom": 99.83,
+        "distance": 8.55,
+        "quadrant": 3,
+        "quadrant_name": "滞后",
+        "prev_quadrant": 3,
+        "today_pct": 1.07,
+        "close": 920.59,
+        "trail": [
+          [
+            89.38,
+            99.7
+          ],
+          [
+            89.86,
+            99.64
+          ],
+          [
+            90.38,
+            99.62
+          ],
+          [
+            90.78,
+            99.65
+          ],
+          [
+            91.16,
+            99.73
+          ],
+          [
+            91.45,
+            99.83
           ]
         ]
       },
       {
         "thscode": "881263.TI",
         "name": "农化制品",
-        "rs_ratio": 93.71,
-        "rs_mom": 94.4,
-        "distance": 8.43,
+        "rs_ratio": 93.77,
+        "rs_mom": 94.51,
+        "distance": 8.3,
         "quadrant": 3,
         "quadrant_name": "滞后",
         "prev_quadrant": 3,
         "today_pct": 1.31,
         "close": 3984.62,
         "trail": [
-          [
-            93.91,
-            94.08
-          ],
           [
             93.76,
             94.11
@@ -4542,63 +4343,25 @@
           [
             93.71,
             94.4
-          ]
-        ]
-      },
-      {
-        "thscode": "881143.TI",
-        "name": "医药商业",
-        "rs_ratio": 95.37,
-        "rs_mom": 94.99,
-        "distance": 6.82,
-        "quadrant": 3,
-        "quadrant_name": "滞后",
-        "prev_quadrant": 3,
-        "today_pct": 0.66,
-        "close": 4041.85,
-        "trail": [
-          [
-            93.57,
-            94.07
           ],
           [
-            93.9,
-            94.17
-          ],
-          [
-            94.27,
-            94.32
-          ],
-          [
-            94.63,
-            94.5
-          ],
-          [
-            95.03,
-            94.73
-          ],
-          [
-            95.37,
-            94.99
+            93.77,
+            94.51
           ]
         ]
       },
       {
         "thscode": "881108.TI",
         "name": "化学原料",
-        "rs_ratio": 97.8,
-        "rs_mom": 94.03,
-        "distance": 6.37,
+        "rs_ratio": 97.62,
+        "rs_mom": 93.84,
+        "distance": 6.61,
         "quadrant": 3,
         "quadrant_name": "滞后",
         "prev_quadrant": 3,
         "today_pct": 1.11,
         "close": 2598.51,
         "trail": [
-          [
-            99.29,
-            94.99
-          ],
           [
             98.97,
             94.79
@@ -4618,25 +4381,63 @@
           [
             97.8,
             94.03
+          ],
+          [
+            97.62,
+            93.84
+          ]
+        ]
+      },
+      {
+        "thscode": "881143.TI",
+        "name": "医药商业",
+        "rs_ratio": 95.64,
+        "rs_mom": 95.29,
+        "distance": 6.42,
+        "quadrant": 3,
+        "quadrant_name": "滞后",
+        "prev_quadrant": 3,
+        "today_pct": 0.66,
+        "close": 4041.85,
+        "trail": [
+          [
+            93.9,
+            94.17
+          ],
+          [
+            94.27,
+            94.32
+          ],
+          [
+            94.63,
+            94.5
+          ],
+          [
+            95.03,
+            94.73
+          ],
+          [
+            95.37,
+            94.99
+          ],
+          [
+            95.64,
+            95.29
           ]
         ]
       },
       {
         "thscode": "881116.TI",
         "name": "建筑装饰",
-        "rs_ratio": 94.07,
+        "rs_ratio": 93.94,
         "rs_mom": 98.43,
-        "distance": 6.13,
+        "distance": 6.26,
         "quadrant": 3,
         "quadrant_name": "滞后",
         "prev_quadrant": 3,
         "today_pct": 1.21,
         "close": 3265.2,
         "trail": [
-          [
-            94.38,
-            98.28
-          ],
           [
             94.39,
             98.32
@@ -4656,25 +4457,25 @@
           [
             94.07,
             98.43
+          ],
+          [
+            93.94,
+            98.43
           ]
         ]
       },
       {
         "thscode": "881139.TI",
         "name": "家居用品",
-        "rs_ratio": 94.63,
-        "rs_mom": 99.42,
-        "distance": 5.4,
+        "rs_ratio": 94.68,
+        "rs_mom": 99.56,
+        "distance": 5.34,
         "quadrant": 3,
         "quadrant_name": "滞后",
         "prev_quadrant": 3,
         "today_pct": 1.46,
         "close": 3345.41,
         "trail": [
-          [
-            93.68,
-            98.87
-          ],
           [
             94.0,
             98.96
@@ -4694,25 +4495,25 @@
           [
             94.63,
             99.42
+          ],
+          [
+            94.68,
+            99.56
           ]
         ]
       },
       {
         "thscode": "881181.TI",
         "name": "环境治理",
-        "rs_ratio": 95.91,
-        "rs_mom": 97.14,
-        "distance": 4.99,
+        "rs_ratio": 95.81,
+        "rs_mom": 97.25,
+        "distance": 5.01,
         "quadrant": 3,
         "quadrant_name": "滞后",
         "prev_quadrant": 3,
         "today_pct": 0.92,
         "close": 3166.37,
         "trail": [
-          [
-            96.22,
-            96.59
-          ],
           [
             96.14,
             96.69
@@ -4732,25 +4533,25 @@
           [
             95.91,
             97.14
+          ],
+          [
+            95.81,
+            97.25
           ]
         ]
       },
       {
         "thscode": "881137.TI",
         "name": "造纸",
-        "rs_ratio": 95.76,
-        "rs_mom": 98.62,
-        "distance": 4.46,
+        "rs_ratio": 95.64,
+        "rs_mom": 98.7,
+        "distance": 4.55,
         "quadrant": 3,
         "quadrant_name": "滞后",
         "prev_quadrant": 3,
         "today_pct": -0.8,
         "close": 1620.21,
         "trail": [
-          [
-            94.79,
-            98.22
-          ],
           [
             95.14,
             98.26
@@ -4770,25 +4571,25 @@
           [
             95.76,
             98.62
+          ],
+          [
+            95.64,
+            98.7
           ]
         ]
       },
       {
         "thscode": "881109.TI",
         "name": "化学制品",
-        "rs_ratio": 97.0,
-        "rs_mom": 97.42,
-        "distance": 3.95,
+        "rs_ratio": 96.8,
+        "rs_mom": 97.32,
+        "distance": 4.17,
         "quadrant": 3,
         "quadrant_name": "滞后",
         "prev_quadrant": 3,
         "today_pct": 1.59,
         "close": 5676.67,
         "trail": [
-          [
-            97.93,
-            97.68
-          ],
           [
             97.84,
             97.64
@@ -4808,25 +4609,25 @@
           [
             97.0,
             97.42
+          ],
+          [
+            96.8,
+            97.32
           ]
         ]
       },
       {
         "thscode": "881115.TI",
         "name": "建筑材料",
-        "rs_ratio": 97.52,
-        "rs_mom": 97.72,
-        "distance": 3.37,
+        "rs_ratio": 97.1,
+        "rs_mom": 97.57,
+        "distance": 3.79,
         "quadrant": 3,
         "quadrant_name": "滞后",
         "prev_quadrant": 3,
         "today_pct": 1.09,
         "close": 4484.76,
         "trail": [
-          [
-            98.95,
-            98.31
-          ],
           [
             98.7,
             98.2
@@ -4846,25 +4647,25 @@
           [
             97.52,
             97.72
+          ],
+          [
+            97.1,
+            97.57
           ]
         ]
       },
       {
         "thscode": "881274.TI",
         "name": "影视院线",
-        "rs_ratio": 97.7,
-        "rs_mom": 127.46,
-        "distance": 27.55,
+        "rs_ratio": 97.19,
+        "rs_mom": 125.72,
+        "distance": 25.87,
         "quadrant": 2,
         "quadrant_name": "改善",
         "prev_quadrant": 2,
         "today_pct": 2.47,
         "close": 1260.92,
         "trail": [
-          [
-            101.99,
-            135.4
-          ],
           [
             101.27,
             134.03
@@ -4884,25 +4685,25 @@
           [
             97.7,
             127.46
+          ],
+          [
+            97.19,
+            125.72
           ]
         ]
       },
       {
         "thscode": "881125.TI",
         "name": "汽车整车",
-        "rs_ratio": 81.12,
-        "rs_mom": 107.96,
-        "distance": 20.49,
+        "rs_ratio": 81.47,
+        "rs_mom": 108.49,
+        "distance": 20.38,
         "quadrant": 2,
         "quadrant_name": "改善",
         "prev_quadrant": 2,
         "today_pct": 0.21,
         "close": 2065.43,
         "trail": [
-          [
-            78.99,
-            105.22
-          ],
           [
             79.38,
             105.79
@@ -4922,25 +4723,25 @@
           [
             81.12,
             107.96
+          ],
+          [
+            81.47,
+            108.49
           ]
         ]
       },
       {
         "thscode": "881272.TI",
         "name": "软件开发",
-        "rs_ratio": 87.4,
-        "rs_mom": 109.98,
-        "distance": 16.07,
+        "rs_ratio": 87.89,
+        "rs_mom": 110.07,
+        "distance": 15.75,
         "quadrant": 2,
         "quadrant_name": "改善",
         "prev_quadrant": 2,
         "today_pct": 7.71,
         "close": 1870.02,
         "trail": [
-          [
-            85.99,
-            109.47
-          ],
           [
             86.22,
             109.57
@@ -4960,25 +4761,25 @@
           [
             87.4,
             109.98
+          ],
+          [
+            87.89,
+            110.07
           ]
         ]
       },
       {
         "thscode": "881275.TI",
         "name": "游戏",
-        "rs_ratio": 86.46,
-        "rs_mom": 108.29,
-        "distance": 15.88,
+        "rs_ratio": 86.53,
+        "rs_mom": 107.53,
+        "distance": 15.43,
         "quadrant": 2,
         "quadrant_name": "改善",
         "prev_quadrant": 2,
         "today_pct": 2.61,
         "close": 7760.07,
         "trail": [
-          [
-            87.47,
-            112.0
-          ],
           [
             87.21,
             111.34
@@ -4998,63 +4799,25 @@
           [
             86.46,
             108.29
-          ]
-        ]
-      },
-      {
-        "thscode": "881174.TI",
-        "name": "厨卫电器",
-        "rs_ratio": 91.54,
-        "rs_mom": 111.83,
-        "distance": 14.54,
-        "quadrant": 2,
-        "quadrant_name": "改善",
-        "prev_quadrant": 2,
-        "today_pct": -0.77,
-        "close": 4857.72,
-        "trail": [
-          [
-            90.43,
-            114.26
           ],
           [
-            90.65,
-            113.78
-          ],
-          [
-            90.84,
-            113.28
-          ],
-          [
-            91.1,
-            112.78
-          ],
-          [
-            91.36,
-            112.3
-          ],
-          [
-            91.54,
-            111.83
+            86.53,
+            107.53
           ]
         ]
       },
       {
         "thscode": "881151.TI",
         "name": "机场航运",
-        "rs_ratio": 91.1,
-        "rs_mom": 111.16,
-        "distance": 14.27,
+        "rs_ratio": 91.39,
+        "rs_mom": 112.08,
+        "distance": 14.83,
         "quadrant": 2,
         "quadrant_name": "改善",
         "prev_quadrant": 2,
         "today_pct": 1.11,
         "close": 1674.76,
         "trail": [
-          [
-            87.55,
-            107.18
-          ],
           [
             88.31,
             107.89
@@ -5074,63 +4837,63 @@
           [
             91.1,
             111.16
+          ],
+          [
+            91.39,
+            112.08
           ]
         ]
       },
       {
-        "thscode": "881164.TI",
-        "name": "文化传媒",
-        "rs_ratio": 99.78,
-        "rs_mom": 114.01,
-        "distance": 14.01,
+        "thscode": "881174.TI",
+        "name": "厨卫电器",
+        "rs_ratio": 91.66,
+        "rs_mom": 111.39,
+        "distance": 14.12,
         "quadrant": 2,
         "quadrant_name": "改善",
-        "prev_quadrant": 1,
-        "today_pct": 2.83,
-        "close": 2453.44,
+        "prev_quadrant": 2,
+        "today_pct": -0.77,
+        "close": 4857.72,
         "trail": [
           [
-            103.57,
-            119.21
+            90.65,
+            113.78
           ],
           [
-            102.8,
-            118.3
+            90.84,
+            113.28
           ],
           [
-            101.82,
-            117.29
+            91.1,
+            112.78
           ],
           [
-            101.12,
-            116.22
+            91.36,
+            112.3
           ],
           [
-            100.42,
-            115.12
+            91.54,
+            111.83
           ],
           [
-            99.78,
-            114.01
+            91.66,
+            111.39
           ]
         ]
       },
       {
         "thscode": "881182.TI",
         "name": "美容护理",
-        "rs_ratio": 91.77,
-        "rs_mom": 110.03,
-        "distance": 12.98,
+        "rs_ratio": 91.94,
+        "rs_mom": 110.19,
+        "distance": 12.99,
         "quadrant": 2,
         "quadrant_name": "改善",
         "prev_quadrant": 2,
         "today_pct": 1.39,
         "close": 4061.46,
         "trail": [
-          [
-            90.26,
-            109.06
-          ],
           [
             90.6,
             109.29
@@ -5150,25 +4913,63 @@
           [
             91.77,
             110.03
+          ],
+          [
+            91.94,
+            110.19
+          ]
+        ]
+      },
+      {
+        "thscode": "881164.TI",
+        "name": "文化传媒",
+        "rs_ratio": 99.31,
+        "rs_mom": 112.87,
+        "distance": 12.89,
+        "quadrant": 2,
+        "quadrant_name": "改善",
+        "prev_quadrant": 2,
+        "today_pct": 2.83,
+        "close": 2453.44,
+        "trail": [
+          [
+            102.8,
+            118.3
+          ],
+          [
+            101.82,
+            117.29
+          ],
+          [
+            101.12,
+            116.22
+          ],
+          [
+            100.42,
+            115.12
+          ],
+          [
+            99.78,
+            114.01
+          ],
+          [
+            99.31,
+            112.87
           ]
         ]
       },
       {
         "thscode": "881126.TI",
         "name": "汽车零部件",
-        "rs_ratio": 87.73,
-        "rs_mom": 104.18,
-        "distance": 12.96,
+        "rs_ratio": 88.04,
+        "rs_mom": 104.24,
+        "distance": 12.69,
         "quadrant": 2,
         "quadrant_name": "改善",
         "prev_quadrant": 2,
         "today_pct": 2.57,
         "close": 4971.39,
         "trail": [
-          [
-            85.93,
-            104.15
-          ],
           [
             86.32,
             104.13
@@ -5188,25 +4989,25 @@
           [
             87.73,
             104.18
+          ],
+          [
+            88.04,
+            104.24
           ]
         ]
       },
       {
         "thscode": "881271.TI",
         "name": "IT服务",
-        "rs_ratio": 89.29,
-        "rs_mom": 105.94,
-        "distance": 12.25,
+        "rs_ratio": 89.23,
+        "rs_mom": 105.78,
+        "distance": 12.23,
         "quadrant": 2,
         "quadrant_name": "改善",
         "prev_quadrant": 2,
         "today_pct": 5.21,
         "close": 10640.72,
         "trail": [
-          [
-            90.09,
-            106.22
-          ],
           [
             89.91,
             106.23
@@ -5226,101 +5027,25 @@
           [
             89.29,
             105.94
-          ]
-        ]
-      },
-      {
-        "thscode": "881103.TI",
-        "name": "农产品加工",
-        "rs_ratio": 94.86,
-        "rs_mom": 108.13,
-        "distance": 9.62,
-        "quadrant": 2,
-        "quadrant_name": "改善",
-        "prev_quadrant": 2,
-        "today_pct": 0.38,
-        "close": 3122.95,
-        "trail": [
-          [
-            93.98,
-            108.68
           ],
           [
-            94.22,
-            108.51
-          ],
-          [
-            94.42,
-            108.36
-          ],
-          [
-            94.55,
-            108.25
-          ],
-          [
-            94.69,
-            108.17
-          ],
-          [
-            94.86,
-            108.13
-          ]
-        ]
-      },
-      {
-        "thscode": "881152.TI",
-        "name": "物流",
-        "rs_ratio": 99.2,
-        "rs_mom": 109.27,
-        "distance": 9.3,
-        "quadrant": 2,
-        "quadrant_name": "改善",
-        "prev_quadrant": 2,
-        "today_pct": 0.97,
-        "close": 4472.64,
-        "trail": [
-          [
-            97.49,
-            108.43
-          ],
-          [
-            97.9,
-            108.58
-          ],
-          [
-            98.34,
-            108.74
-          ],
-          [
-            98.67,
-            108.92
-          ],
-          [
-            98.95,
-            109.09
-          ],
-          [
-            99.2,
-            109.27
+            89.23,
+            105.78
           ]
         ]
       },
       {
         "thscode": "881153.TI",
         "name": "房地产",
-        "rs_ratio": 91.01,
-        "rs_mom": 101.98,
-        "distance": 9.21,
+        "rs_ratio": 90.53,
+        "rs_mom": 101.93,
+        "distance": 9.67,
         "quadrant": 2,
         "quadrant_name": "改善",
         "prev_quadrant": 2,
         "today_pct": -0.38,
         "close": 1212.68,
         "trail": [
-          [
-            92.32,
-            101.48
-          ],
           [
             92.2,
             101.66
@@ -5340,25 +5065,101 @@
           [
             91.01,
             101.98
+          ],
+          [
+            90.53,
+            101.93
+          ]
+        ]
+      },
+      {
+        "thscode": "881103.TI",
+        "name": "农产品加工",
+        "rs_ratio": 94.91,
+        "rs_mom": 108.1,
+        "distance": 9.57,
+        "quadrant": 2,
+        "quadrant_name": "改善",
+        "prev_quadrant": 2,
+        "today_pct": 0.38,
+        "close": 3122.95,
+        "trail": [
+          [
+            94.22,
+            108.51
+          ],
+          [
+            94.42,
+            108.36
+          ],
+          [
+            94.55,
+            108.25
+          ],
+          [
+            94.69,
+            108.17
+          ],
+          [
+            94.86,
+            108.13
+          ],
+          [
+            94.91,
+            108.1
+          ]
+        ]
+      },
+      {
+        "thscode": "881152.TI",
+        "name": "物流",
+        "rs_ratio": 99.32,
+        "rs_mom": 109.43,
+        "distance": 9.45,
+        "quadrant": 2,
+        "quadrant_name": "改善",
+        "prev_quadrant": 2,
+        "today_pct": 0.97,
+        "close": 4472.64,
+        "trail": [
+          [
+            97.9,
+            108.58
+          ],
+          [
+            98.34,
+            108.74
+          ],
+          [
+            98.67,
+            108.92
+          ],
+          [
+            98.95,
+            109.09
+          ],
+          [
+            99.2,
+            109.27
+          ],
+          [
+            99.32,
+            109.43
           ]
         ]
       },
       {
         "thscode": "881269.TI",
         "name": "轨交设备",
-        "rs_ratio": 97.37,
-        "rs_mom": 108.5,
-        "distance": 8.9,
+        "rs_ratio": 97.53,
+        "rs_mom": 108.59,
+        "distance": 8.94,
         "quadrant": 2,
         "quadrant_name": "改善",
         "prev_quadrant": 2,
         "today_pct": 1.06,
         "close": 898.69,
         "trail": [
-          [
-            95.93,
-            108.12
-          ],
           [
             96.21,
             108.17
@@ -5378,25 +5179,25 @@
           [
             97.37,
             108.5
+          ],
+          [
+            97.53,
+            108.59
           ]
         ]
       },
       {
         "thscode": "881142.TI",
         "name": "生物制品",
-        "rs_ratio": 98.03,
-        "rs_mom": 108.67,
-        "distance": 8.89,
+        "rs_ratio": 98.28,
+        "rs_mom": 108.61,
+        "distance": 8.78,
         "quadrant": 2,
         "quadrant_name": "改善",
         "prev_quadrant": 2,
         "today_pct": 2.76,
         "close": 5073.18,
         "trail": [
-          [
-            97.5,
-            109.11
-          ],
           [
             97.53,
             109.02
@@ -5416,25 +5217,25 @@
           [
             98.03,
             108.67
+          ],
+          [
+            98.28,
+            108.61
           ]
         ]
       },
       {
         "thscode": "881144.TI",
         "name": "医疗器械",
-        "rs_ratio": 95.42,
-        "rs_mom": 107.47,
-        "distance": 8.76,
+        "rs_ratio": 95.64,
+        "rs_mom": 107.45,
+        "distance": 8.63,
         "quadrant": 2,
         "quadrant_name": "改善",
         "prev_quadrant": 2,
         "today_pct": 2.09,
         "close": 9302.25,
         "trail": [
-          [
-            94.5,
-            107.77
-          ],
           [
             94.61,
             107.7
@@ -5454,101 +5255,25 @@
           [
             95.42,
             107.47
-          ]
-        ]
-      },
-      {
-        "thscode": "881160.TI",
-        "name": "旅游及酒店",
-        "rs_ratio": 92.25,
-        "rs_mom": 103.46,
-        "distance": 8.48,
-        "quadrant": 2,
-        "quadrant_name": "改善",
-        "prev_quadrant": 2,
-        "today_pct": 0.67,
-        "close": 2465.68,
-        "trail": [
-          [
-            90.17,
-            104.53
           ],
           [
-            90.67,
-            104.2
-          ],
-          [
-            91.1,
-            103.92
-          ],
-          [
-            91.59,
-            103.68
-          ],
-          [
-            91.92,
-            103.52
-          ],
-          [
-            92.25,
-            103.46
-          ]
-        ]
-      },
-      {
-        "thscode": "881277.TI",
-        "name": "电机",
-        "rs_ratio": 94.74,
-        "rs_mom": 106.34,
-        "distance": 8.23,
-        "quadrant": 2,
-        "quadrant_name": "改善",
-        "prev_quadrant": 2,
-        "today_pct": 1.73,
-        "close": 2840.5,
-        "trail": [
-          [
-            92.5,
-            105.68
-          ],
-          [
-            92.96,
-            105.78
-          ],
-          [
-            93.52,
-            105.89
-          ],
-          [
-            94.13,
-            106.04
-          ],
-          [
-            94.44,
-            106.19
-          ],
-          [
-            94.74,
-            106.34
+            95.64,
+            107.45
           ]
         ]
       },
       {
         "thscode": "881162.TI",
         "name": "通信服务",
-        "rs_ratio": 94.31,
-        "rs_mom": 105.91,
-        "distance": 8.21,
+        "rs_ratio": 94.08,
+        "rs_mom": 105.7,
+        "distance": 8.22,
         "quadrant": 2,
         "quadrant_name": "改善",
         "prev_quadrant": 2,
         "today_pct": 4.3,
         "close": 2196.5,
         "trail": [
-          [
-            96.16,
-            106.34
-          ],
           [
             95.78,
             106.35
@@ -5568,25 +5293,101 @@
           [
             94.31,
             105.91
+          ],
+          [
+            94.08,
+            105.7
+          ]
+        ]
+      },
+      {
+        "thscode": "881160.TI",
+        "name": "旅游及酒店",
+        "rs_ratio": 92.6,
+        "rs_mom": 103.5,
+        "distance": 8.19,
+        "quadrant": 2,
+        "quadrant_name": "改善",
+        "prev_quadrant": 2,
+        "today_pct": 0.67,
+        "close": 2465.68,
+        "trail": [
+          [
+            90.67,
+            104.2
+          ],
+          [
+            91.1,
+            103.92
+          ],
+          [
+            91.59,
+            103.68
+          ],
+          [
+            91.92,
+            103.52
+          ],
+          [
+            92.25,
+            103.46
+          ],
+          [
+            92.6,
+            103.5
+          ]
+        ]
+      },
+      {
+        "thscode": "881277.TI",
+        "name": "电机",
+        "rs_ratio": 95.11,
+        "rs_mom": 106.52,
+        "distance": 8.15,
+        "quadrant": 2,
+        "quadrant_name": "改善",
+        "prev_quadrant": 2,
+        "today_pct": 1.73,
+        "close": 2840.5,
+        "trail": [
+          [
+            92.96,
+            105.78
+          ],
+          [
+            93.52,
+            105.89
+          ],
+          [
+            94.13,
+            106.04
+          ],
+          [
+            94.44,
+            106.19
+          ],
+          [
+            94.74,
+            106.34
+          ],
+          [
+            95.11,
+            106.52
           ]
         ]
       },
       {
         "thscode": "881158.TI",
         "name": "零售",
-        "rs_ratio": 92.65,
-        "rs_mom": 100.52,
-        "distance": 7.37,
+        "rs_ratio": 92.72,
+        "rs_mom": 100.51,
+        "distance": 7.3,
         "quadrant": 2,
         "quadrant_name": "改善",
         "prev_quadrant": 2,
         "today_pct": 0.82,
         "close": 1574.74,
         "trail": [
-          [
-            91.74,
-            101.08
-          ],
           [
             92.01,
             100.92
@@ -5606,25 +5407,25 @@
           [
             92.65,
             100.52
+          ],
+          [
+            92.72,
+            100.51
           ]
         ]
       },
       {
         "thscode": "881268.TI",
         "name": "工程机械",
-        "rs_ratio": 97.27,
-        "rs_mom": 106.34,
-        "distance": 6.9,
+        "rs_ratio": 97.55,
+        "rs_mom": 106.8,
+        "distance": 7.23,
         "quadrant": 2,
         "quadrant_name": "改善",
         "prev_quadrant": 2,
         "today_pct": 1.64,
         "close": 2749.21,
         "trail": [
-          [
-            95.57,
-            104.24
-          ],
           [
             95.87,
             104.64
@@ -5644,25 +5445,25 @@
           [
             97.27,
             106.34
+          ],
+          [
+            97.55,
+            106.8
           ]
         ]
       },
       {
         "thscode": "881140.TI",
         "name": "化学制药",
-        "rs_ratio": 97.69,
-        "rs_mom": 105.62,
-        "distance": 6.07,
+        "rs_ratio": 97.96,
+        "rs_mom": 105.73,
+        "distance": 6.09,
         "quadrant": 2,
         "quadrant_name": "改善",
         "prev_quadrant": 2,
         "today_pct": 1.82,
         "close": 5095.23,
         "trail": [
-          [
-            96.65,
-            105.42
-          ],
           [
             96.8,
             105.42
@@ -5682,25 +5483,25 @@
           [
             97.69,
             105.62
+          ],
+          [
+            97.96,
+            105.73
           ]
         ]
       },
       {
         "thscode": "881179.TI",
         "name": "其他社会服务",
-        "rs_ratio": 94.77,
-        "rs_mom": 100.48,
-        "distance": 5.25,
+        "rs_ratio": 94.78,
+        "rs_mom": 100.49,
+        "distance": 5.24,
         "quadrant": 2,
         "quadrant_name": "改善",
         "prev_quadrant": 2,
         "today_pct": 2.07,
         "close": 15965.36,
         "trail": [
-          [
-            95.14,
-            100.44
-          ],
           [
             95.1,
             100.45
@@ -5720,25 +5521,25 @@
           [
             94.77,
             100.48
+          ],
+          [
+            94.78,
+            100.49
           ]
         ]
       },
       {
         "thscode": "881130.TI",
         "name": "计算机设备",
-        "rs_ratio": 97.87,
-        "rs_mom": 100.77,
-        "distance": 2.26,
+        "rs_ratio": 98.46,
+        "rs_mom": 101.17,
+        "distance": 1.93,
         "quadrant": 2,
         "quadrant_name": "改善",
         "prev_quadrant": 2,
         "today_pct": 4.97,
         "close": 3604.5,
         "trail": [
-          [
-            95.15,
-            99.12
-          ],
           [
             95.63,
             99.4
@@ -5758,25 +5559,25 @@
           [
             97.87,
             100.77
+          ],
+          [
+            98.46,
+            101.17
           ]
         ]
       },
       {
         "thscode": "881156.TI",
         "name": "保险",
-        "rs_ratio": 98.87,
-        "rs_mom": 100.65,
-        "distance": 1.31,
+        "rs_ratio": 99.56,
+        "rs_mom": 101.07,
+        "distance": 1.16,
         "quadrant": 2,
         "quadrant_name": "改善",
         "prev_quadrant": 2,
         "today_pct": 0.34,
         "close": 2029.93,
         "trail": [
-          [
-            96.85,
-            99.75
-          ],
           [
             97.22,
             99.86
@@ -5796,6 +5597,10 @@
           [
             98.87,
             100.65
+          ],
+          [
+            99.56,
+            101.07
           ]
         ]
       }
@@ -5807,22 +5612,15 @@
       "improving": 25
     },
     "counts_prev": {
-      "leading": 19,
-      "weakening": 15,
-      "lagging": 31,
-      "improving": 26
+      "leading": 20,
+      "weakening": 13,
+      "lagging": 33,
+      "improving": 25
     },
     "moves": {
-      "into_leading": [
-        "证券",
-        "汽车服务及其他"
-      ],
-      "out_of_leading": [
-        "文化传媒"
-      ],
-      "into_improving": [
-        "文化传媒"
-      ]
+      "into_leading": [],
+      "out_of_leading": [],
+      "into_improving": []
     },
     "signal": {
       "name": "信号 A · 领先象限距中心前 6",
@@ -5834,50 +5632,49 @@
           "thscode": "881155.TI",
           "name": "银行",
           "today_pct": -1.46,
-          "rs_ratio": 145.61,
-          "rs_mom": 132.27
+          "rs_ratio": 146.33,
+          "rs_mom": 133.02
         },
         {
           "thscode": "881273.TI",
           "name": "白酒",
           "today_pct": 0.2,
-          "rs_ratio": 101.58,
-          "rs_mom": 145.33
-        },
-        {
-          "thscode": "881132.TI",
-          "name": "黑色家电",
-          "today_pct": 2.54,
-          "rs_ratio": 121.72,
-          "rs_mom": 122.25
+          "rs_ratio": 101.7,
+          "rs_mom": 146.38
         },
         {
           "thscode": "881148.TI",
           "name": "港口航运",
           "today_pct": 0.11,
-          "rs_ratio": 127.27,
-          "rs_mom": 113.69
+          "rs_ratio": 127.9,
+          "rs_mom": 114.29
         },
         {
-          "thscode": "881105.TI",
-          "name": "煤炭开采加工",
-          "today_pct": 1.1,
-          "rs_ratio": 128.41,
-          "rs_mom": 106.02
+          "thscode": "881132.TI",
+          "name": "黑色家电",
+          "today_pct": 2.54,
+          "rs_ratio": 121.86,
+          "rs_mom": 122.25
         },
         {
           "thscode": "881149.TI",
           "name": "公路铁路运输",
           "today_pct": 0.16,
-          "rs_ratio": 117.07,
-          "rs_mom": 123.47
+          "rs_ratio": 117.47,
+          "rs_mom": 124.05
+        },
+        {
+          "thscode": "881105.TI",
+          "name": "煤炭开采加工",
+          "today_pct": 1.1,
+          "rs_ratio": 128.5,
+          "rs_mom": 106.79
         }
       ]
     },
     "narrative": [
-      "今日 91 个板块：领先 20 · 改善 25 · 滞后 33 · 疲软 13（前一交易日 领先 19 · 改善 26 · 滞后 31 · 疲软 15）。",
-      "新进领先 证券、汽车服务及其他；退出领先 文化传媒——象限迁移比涨跌幅更早一步。",
-      "信号 A（领先象限里离中心最远的前 6 个）：银行 -1.46%（RS 145.6 / 动量 132.3）、白酒 +0.20%（RS 101.6 / 动量 145.3）、黑色家电 +2.54%（RS 121.7 / 动量 122.2）、港口航运 +0.11%（RS 127.3 / 动量 113.7）、煤炭开采加工 +1.10%（RS 128.4 / 动量 106.0）、公路铁路运输 +0.16%（RS 117.1 / 动量 123.5）。",
+      "今日 91 个板块：领先 20 · 改善 25 · 滞后 33 · 疲软 13（前一交易日 领先 20 · 改善 25 · 滞后 33 · 疲软 13）。",
+      "信号 A（领先象限里离中心最远的前 6 个）：银行 -1.46%（RS 146.3 / 动量 133.0）、白酒 +0.20%（RS 101.7 / 动量 146.4）、港口航运 +0.11%（RS 127.9 / 动量 114.3）、黑色家电 +2.54%（RS 121.9 / 动量 122.2）、公路铁路运输 +0.16%（RS 117.5 / 动量 124.0）、煤炭开采加工 +1.10%（RS 128.5 / 动量 106.8）。",
       "今日涨幅前五：软件开发 +7.71%、IT服务 +5.21%、计算机设备 +4.97%、通信服务 +4.30%、有色金属 +4.21% ——其中 4 个落在领先/改善象限，涨势有轮动承接。",
       "疲软象限（RS-Ratio > 100 但动量已跌破中枢，强势在衰减）：元件、电子化学品、半导体、通信设备、其他电子 等 13 个；今日仍在涨的：元件、电子化学品、半导体、通信设备、其他电子、油气开采及服务、种植业与林业、自动化设备、塑料制品、光学光电子、消费电子、石油加工贸易、通用设备，追高要留一半清醒。",
       "滞后象限里今日最弱：造纸 -0.80%、钢铁 +0.44%、医药商业 +0.66%（相对强度与动量都在中枢下方）。"
@@ -5889,7 +5686,7 @@
       "file": "src/engines/ews_engine.py",
       "name": "EW-SDM 情绪加权扩散动量（单日横截面）"
     },
-    "as_of": "2026-12-31",
+    "as_of": "2027-01-01",
     "params": {
       "trend_threshold": 3.0,
       "broken_drop_threshold": -5.0,
@@ -5901,12 +5698,12 @@
       "sectors_ok": 91,
       "members": 5586,
       "priced": 5586,
-      "pool_size": 80,
+      "pool_size": 0,
       "market_limit_up": 82
     },
     "notes": [
       "炸板/跌停数据未接入：情绪权重不做炸板负反馈，emotion 恒 ≥ 0，final 的正负跟随 momentum；emotion 为 0 时 final 为 0",
-      "涨停池只取前 80 只，市场涨停 82 只：池外涨停按涨幅记（>3% 记 1.0），连板杠杆可能偏低",
+      "涨停池这轮没取到：连板数全部按 0 处理，情绪只看涨幅",
       "成分股有快照行情 5586/5586 只"
     ],
     "rows": [
@@ -5914,13 +5711,13 @@
         "name": "软件开发",
         "members": 139,
         "priced": 139,
-        "momentum": 10.163098977559743,
-        "emotion_diff": 1.0759188756019642,
-        "s_score": 1.7550813375962908,
-        "final_score": 19.19123529289208,
+        "momentum": 10.118978533427809,
+        "emotion_diff": 0.9180408929350544,
+        "s_score": 1.0,
+        "final_score": 9.289636088418714,
         "up_count": 139,
-        "limit_up_count": 19,
-        "max_streak": 3,
+        "limit_up_count": 0,
+        "max_streak": 0,
         "amount": 82984658329.8,
         "code": "881272.TI",
         "status": "ok"
@@ -5929,13 +5726,13 @@
         "name": "IT服务",
         "members": 129,
         "priced": 129,
-        "momentum": 7.951041017349855,
-        "emotion_diff": 1.0516930723563163,
-        "s_score": 1.3648510476127127,
-        "final_score": 11.412959193877464,
+        "momentum": 7.832810732073265,
+        "emotion_diff": 0.9008779383646913,
+        "s_score": 1.0,
+        "final_score": 7.056406383910992,
         "up_count": 123,
-        "limit_up_count": 11,
-        "max_streak": 2,
+        "limit_up_count": 0,
+        "max_streak": 0,
         "amount": 64989826455.6,
         "code": "881271.TI",
         "status": "ok"
@@ -5944,60 +5741,30 @@
         "name": "计算机设备",
         "members": 83,
         "priced": 83,
-        "momentum": 6.282310376458783,
-        "emotion_diff": 0.8515270523573188,
-        "s_score": 1.7550813375962908,
-        "final_score": 9.38890807081572,
+        "momentum": 6.221584709998365,
+        "emotion_diff": 0.7971515651706204,
+        "s_score": 1.0,
+        "final_score": 4.959545989416797,
         "up_count": 79,
-        "limit_up_count": 5,
-        "max_streak": 3,
+        "limit_up_count": 0,
+        "max_streak": 0,
         "amount": 36750538057.0,
         "code": "881130.TI",
-        "status": "ok"
-      },
-      {
-        "name": "汽车零部件",
-        "members": 278,
-        "priced": 278,
-        "momentum": 5.146271370932892,
-        "emotion_diff": 0.6970422383668006,
-        "s_score": 1.7550813375962908,
-        "final_score": 6.295772516609324,
-        "up_count": 262,
-        "limit_up_count": 6,
-        "max_streak": 3,
-        "amount": 53331179308.1,
-        "code": "881126.TI",
         "status": "ok"
       },
       {
         "name": "工业金属",
         "members": 55,
         "priced": 55,
-        "momentum": 6.403882486801894,
-        "emotion_diff": 0.8259111651920353,
-        "s_score": 1.1517163600424871,
-        "final_score": 6.091471646957617,
+        "momentum": 6.35096071617775,
+        "emotion_diff": 0.6563701177580825,
+        "s_score": 1.0,
+        "final_score": 4.168580833154546,
         "up_count": 53,
-        "limit_up_count": 4,
-        "max_streak": 1,
+        "limit_up_count": 0,
+        "max_streak": 0,
         "amount": 28408504273.0,
         "code": "881168.TI",
-        "status": "ok"
-      },
-      {
-        "name": "有色金属",
-        "members": 50,
-        "priced": 50,
-        "momentum": 5.367404326116079,
-        "emotion_diff": 0.6216842757457623,
-        "s_score": 1.3648510476127127,
-        "final_score": 4.554277110149313,
-        "up_count": 49,
-        "limit_up_count": 5,
-        "max_streak": 2,
-        "amount": 67122271310.0,
-        "code": "000819.SH",
         "status": "ok"
       },
       {
@@ -6016,33 +5783,18 @@
         "status": "ok"
       },
       {
-        "name": "消费电子",
-        "members": 97,
-        "priced": 97,
-        "momentum": 5.851379983608001,
-        "emotion_diff": 0.5259830786504596,
-        "s_score": 1.1517163600424871,
-        "final_score": 3.544668374252571,
-        "up_count": 88,
-        "limit_up_count": 2,
-        "max_streak": 1,
-        "amount": 32622117403.0,
-        "code": "881124.TI",
-        "status": "ok"
-      },
-      {
-        "name": "影视院线",
-        "members": 20,
-        "priced": 20,
-        "momentum": 4.14624723326286,
-        "emotion_diff": 0.690809873976642,
-        "s_score": 1.1517163600424871,
-        "final_score": 3.298824924042855,
-        "up_count": 17,
-        "limit_up_count": 2,
-        "max_streak": 1,
-        "amount": 6434294984.0,
-        "code": "881274.TI",
+        "name": "汽车零部件",
+        "members": 278,
+        "priced": 278,
+        "momentum": 5.117889702726501,
+        "emotion_diff": 0.6452604447802525,
+        "s_score": 1.0,
+        "final_score": 3.302371785917576,
+        "up_count": 262,
+        "limit_up_count": 0,
+        "max_streak": 0,
+        "amount": 53331179308.1,
+        "code": "881126.TI",
         "status": "ok"
       },
       {
@@ -6061,18 +5813,18 @@
         "status": "ok"
       },
       {
-        "name": "文化传媒",
-        "members": 85,
-        "priced": 85,
-        "momentum": 3.79675497995103,
-        "emotion_diff": 0.6744685354510986,
-        "s_score": 1.1517163600424871,
-        "final_score": 2.949305777085893,
-        "up_count": 77,
-        "limit_up_count": 1,
-        "max_streak": 1,
-        "amount": 18667153292.0,
-        "code": "881164.TI",
+        "name": "消费电子",
+        "members": 97,
+        "priced": 97,
+        "momentum": 5.832385619002835,
+        "emotion_diff": 0.500995569205358,
+        "s_score": 1.0,
+        "final_score": 2.92199935301747,
+        "up_count": 88,
+        "limit_up_count": 0,
+        "max_streak": 0,
+        "amount": 32622117403.0,
+        "code": "881124.TI",
         "status": "ok"
       },
       {
@@ -6091,63 +5843,48 @@
         "status": "ok"
       },
       {
-        "name": "风电设备",
-        "members": 32,
-        "priced": 32,
-        "momentum": 4.225781419806072,
-        "emotion_diff": 0.4817913969032022,
-        "s_score": 1.1517163600424871,
-        "final_score": 2.3448313181197764,
-        "up_count": 31,
-        "limit_up_count": 2,
-        "max_streak": 1,
-        "amount": 3510414999.0,
-        "code": "881280.TI",
+        "name": "有色金属",
+        "members": 50,
+        "priced": 50,
+        "momentum": 5.335572502793509,
+        "emotion_diff": 0.5355466541646146,
+        "s_score": 1.0,
+        "final_score": 2.8574480019237822,
+        "up_count": 49,
+        "limit_up_count": 0,
+        "max_streak": 0,
+        "amount": 67122271310.0,
+        "code": "000819.SH",
         "status": "ok"
       },
       {
-        "name": "其他社会服务",
-        "members": 42,
-        "priced": 42,
-        "momentum": 2.968465453843831,
-        "emotion_diff": 0.5831619419324959,
-        "s_score": 1.1517163600424871,
-        "final_score": 1.9937316745556157,
-        "up_count": 39,
-        "limit_up_count": 1,
-        "max_streak": 1,
-        "amount": 4221504381.0,
-        "code": "881179.TI",
+        "name": "文化传媒",
+        "members": 85,
+        "priced": 85,
+        "momentum": 3.7871961561890832,
+        "emotion_diff": 0.6653935461773461,
+        "s_score": 1.0,
+        "final_score": 2.5199758804358687,
+        "up_count": 77,
+        "limit_up_count": 0,
+        "max_streak": 0,
+        "amount": 18667153292.0,
+        "code": "881164.TI",
         "status": "ok"
       },
       {
-        "name": "军工电子",
-        "members": 62,
-        "priced": 62,
-        "momentum": 3.110849428560493,
-        "emotion_diff": 0.5415507587796954,
-        "s_score": 1.1517163600424871,
-        "final_score": 1.9402768211189967,
-        "up_count": 59,
-        "limit_up_count": 3,
-        "max_streak": 1,
-        "amount": 13879437900.0,
-        "code": "881276.TI",
-        "status": "ok"
-      },
-      {
-        "name": "农化制品",
-        "members": 61,
-        "priced": 61,
-        "momentum": 3.265797252262792,
-        "emotion_diff": 0.5096811753505712,
-        "s_score": 1.1517163600424871,
-        "final_score": 1.9170495969802135,
-        "up_count": 51,
-        "limit_up_count": 1,
-        "max_streak": 1,
-        "amount": 9519542243.5,
-        "code": "881263.TI",
+        "name": "影视院线",
+        "members": 20,
+        "priced": 20,
+        "momentum": 4.027987520386442,
+        "emotion_diff": 0.5520151898276724,
+        "s_score": 1.0,
+        "final_score": 2.2235102956896173,
+        "up_count": 17,
+        "limit_up_count": 0,
+        "max_streak": 0,
+        "amount": 6434294984.0,
+        "code": "881274.TI",
         "status": "ok"
       },
       {
@@ -6211,6 +5948,21 @@
         "status": "ok"
       },
       {
+        "name": "其他社会服务",
+        "members": 42,
+        "priced": 42,
+        "momentum": 2.950839353679546,
+        "emotion_diff": 0.5676291124521754,
+        "s_score": 1.0,
+        "final_score": 1.6749823233180716,
+        "up_count": 39,
+        "limit_up_count": 0,
+        "max_streak": 0,
+        "amount": 4221504381.0,
+        "code": "881179.TI",
+        "status": "ok"
+      },
+      {
         "name": "互联网电商",
         "members": 20,
         "priced": 20,
@@ -6226,33 +5978,33 @@
         "status": "ok"
       },
       {
-        "name": "通信设备",
-        "members": 94,
-        "priced": 94,
-        "momentum": 2.922214413610432,
-        "emotion_diff": 0.35125678742874206,
-        "s_score": 1.3648510476127127,
-        "final_score": 1.4009481464678137,
-        "up_count": 80,
-        "limit_up_count": 4,
-        "max_streak": 2,
-        "amount": 68726846495.0,
-        "code": "881129.TI",
+        "name": "风电设备",
+        "members": 32,
+        "priced": 32,
+        "momentum": 3.7686824364132665,
+        "emotion_diff": 0.368583762708564,
+        "s_score": 1.0,
+        "final_score": 1.3890751528668803,
+        "up_count": 31,
+        "limit_up_count": 0,
+        "max_streak": 0,
+        "amount": 3510414999.0,
+        "code": "881280.TI",
         "status": "ok"
       },
       {
-        "name": "服装家纺",
-        "members": 74,
-        "priced": 74,
-        "momentum": 2.7927234367034077,
-        "emotion_diff": 0.4307858840811842,
-        "s_score": 1.1517163600424871,
-        "final_score": 1.3855906040028152,
-        "up_count": 56,
-        "limit_up_count": 1,
-        "max_streak": 1,
-        "amount": 5796371688.9,
-        "code": "881136.TI",
+        "name": "军工电子",
+        "members": 62,
+        "priced": 62,
+        "momentum": 2.9933825329352706,
+        "emotion_diff": 0.4625098711670449,
+        "s_score": 1.0,
+        "final_score": 1.3844689696615746,
+        "up_count": 59,
+        "limit_up_count": 0,
+        "max_streak": 0,
+        "amount": 13879437900.0,
+        "code": "881276.TI",
         "status": "ok"
       },
       {
@@ -6271,6 +6023,21 @@
         "status": "ok"
       },
       {
+        "name": "农化制品",
+        "members": 61,
+        "priced": 61,
+        "momentum": 3.238146841023816,
+        "emotion_diff": 0.41698067411911266,
+        "s_score": 1.0,
+        "final_score": 1.350244652666786,
+        "up_count": 51,
+        "limit_up_count": 0,
+        "max_streak": 0,
+        "amount": 9519542243.5,
+        "code": "881263.TI",
+        "status": "ok"
+      },
+      {
         "name": "电机",
         "members": 26,
         "priced": 26,
@@ -6283,51 +6050,6 @@
         "max_streak": 0,
         "amount": 4589748947.0,
         "code": "881277.TI",
-        "status": "ok"
-      },
-      {
-        "name": "塑料制品",
-        "members": 77,
-        "priced": 77,
-        "momentum": 2.799078118580706,
-        "emotion_diff": 0.40256904396672216,
-        "s_score": 1.1517163600424871,
-        "final_score": 1.297779565115805,
-        "up_count": 70,
-        "limit_up_count": 1,
-        "max_streak": 1,
-        "amount": 9222297274.2,
-        "code": "881265.TI",
-        "status": "ok"
-      },
-      {
-        "name": "汽车服务及其他",
-        "members": 26,
-        "priced": 26,
-        "momentum": 2.3985564827631656,
-        "emotion_diff": 0.4654241977422668,
-        "s_score": 1.1517163600424871,
-        "final_score": 1.2857142127961332,
-        "up_count": 20,
-        "limit_up_count": 1,
-        "max_streak": 1,
-        "amount": 3429250918.0,
-        "code": "881128.TI",
-        "status": "ok"
-      },
-      {
-        "name": "通用设备",
-        "members": 255,
-        "priced": 255,
-        "momentum": 2.789676414102807,
-        "emotion_diff": 0.3868880651317686,
-        "s_score": 1.1517163600424871,
-        "final_score": 1.2430388412640165,
-        "up_count": 223,
-        "limit_up_count": 2,
-        "max_streak": 1,
-        "amount": 48946936574.8,
-        "code": "881117.TI",
         "status": "ok"
       },
       {
@@ -6346,33 +6068,63 @@
         "status": "ok"
       },
       {
-        "name": "房地产",
-        "members": 88,
-        "priced": 88,
-        "momentum": 1.8135776289371597,
-        "emotion_diff": 0.4777647589651922,
-        "s_score": 1.1517163600424871,
-        "final_score": 0.9979201638601084,
-        "up_count": 42,
-        "limit_up_count": 1,
-        "max_streak": 1,
-        "amount": 10828711124.0,
-        "code": "881153.TI",
+        "name": "服装家纺",
+        "members": 74,
+        "priced": 74,
+        "momentum": 2.7495440631433476,
+        "emotion_diff": 0.41137873845569706,
+        "s_score": 1.0,
+        "final_score": 1.1311039680242618,
+        "up_count": 56,
+        "limit_up_count": 0,
+        "max_streak": 0,
+        "amount": 5796371688.9,
+        "code": "881136.TI",
         "status": "ok"
       },
       {
-        "name": "光学光电子",
-        "members": 106,
-        "priced": 106,
-        "momentum": 2.1936657883266113,
-        "emotion_diff": 0.38431468027103166,
-        "s_score": 1.1517163600424871,
-        "final_score": 0.9709636519780283,
-        "up_count": 99,
-        "limit_up_count": 1,
-        "max_streak": 1,
-        "amount": 20190873958.8,
-        "code": "881122.TI",
+        "name": "塑料制品",
+        "members": 77,
+        "priced": 77,
+        "momentum": 2.7914963642902997,
+        "emotion_diff": 0.3810148141537556,
+        "s_score": 1.0,
+        "final_score": 1.063601468450953,
+        "up_count": 70,
+        "limit_up_count": 0,
+        "max_streak": 0,
+        "amount": 9222297274.2,
+        "code": "881265.TI",
+        "status": "ok"
+      },
+      {
+        "name": "通用设备",
+        "members": 255,
+        "priced": 255,
+        "momentum": 2.75693752145631,
+        "emotion_diff": 0.363179213230928,
+        "s_score": 1.0,
+        "final_score": 1.0012623999693273,
+        "up_count": 223,
+        "limit_up_count": 0,
+        "max_streak": 0,
+        "amount": 48946936574.8,
+        "code": "881117.TI",
+        "status": "ok"
+      },
+      {
+        "name": "通信设备",
+        "members": 94,
+        "priced": 94,
+        "momentum": 2.9026358976265283,
+        "emotion_diff": 0.337732695835079,
+        "s_score": 1.0,
+        "final_score": 0.9803150467330817,
+        "up_count": 80,
+        "limit_up_count": 0,
+        "max_streak": 0,
+        "amount": 68726846495.0,
+        "code": "881129.TI",
         "status": "ok"
       },
       {
@@ -6406,18 +6158,18 @@
         "status": "ok"
       },
       {
-        "name": "小金属",
-        "members": 30,
-        "priced": 30,
-        "momentum": 2.4322911051563314,
-        "emotion_diff": 0.26863230551580747,
-        "s_score": 1.3648510476127127,
-        "final_score": 0.8917827110216422,
-        "up_count": 29,
-        "limit_up_count": 1,
-        "max_streak": 2,
-        "amount": 22779706070.0,
-        "code": "881170.TI",
+        "name": "汽车服务及其他",
+        "members": 26,
+        "priced": 26,
+        "momentum": 2.3359174127716176,
+        "emotion_diff": 0.39324513260945343,
+        "s_score": 1.0,
+        "final_score": 0.9185881527501061,
+        "up_count": 20,
+        "limit_up_count": 0,
+        "max_streak": 0,
+        "amount": 3429250918.0,
+        "code": "881128.TI",
         "status": "ok"
       },
       {
@@ -6436,6 +6188,21 @@
         "status": "ok"
       },
       {
+        "name": "光学光电子",
+        "members": 106,
+        "priced": 106,
+        "momentum": 2.179538631547121,
+        "emotion_diff": 0.37494381439098107,
+        "s_score": 1.0,
+        "final_score": 0.8172045281247765,
+        "up_count": 99,
+        "limit_up_count": 0,
+        "max_streak": 0,
+        "amount": 20190873958.8,
+        "code": "881122.TI",
+        "status": "ok"
+      },
+      {
         "name": "种植业与林业",
         "members": 29,
         "priced": 29,
@@ -6451,18 +6218,18 @@
         "status": "ok"
       },
       {
-        "name": "半导体",
-        "members": 192,
-        "priced": 192,
-        "momentum": 2.5323707127636275,
-        "emotion_diff": 0.26692811562679125,
-        "s_score": 1.1517163600424871,
-        "final_score": 0.7785152761423024,
-        "up_count": 171,
-        "limit_up_count": 1,
-        "max_streak": 1,
-        "amount": 134580271288.0,
-        "code": "881121.TI",
+        "name": "房地产",
+        "members": 88,
+        "priced": 88,
+        "momentum": 1.7940100141111583,
+        "emotion_diff": 0.4126946224556059,
+        "s_score": 1.0,
+        "final_score": 0.7403782854551807,
+        "up_count": 42,
+        "limit_up_count": 0,
+        "max_streak": 0,
+        "amount": 10828711124.0,
+        "code": "881153.TI",
         "status": "ok"
       },
       {
@@ -6481,6 +6248,21 @@
         "status": "ok"
       },
       {
+        "name": "半导体",
+        "members": 192,
+        "priced": 192,
+        "momentum": 2.514818846260171,
+        "emotion_diff": 0.2607787842015544,
+        "s_score": 1.0,
+        "final_score": 0.6558114012148831,
+        "up_count": 171,
+        "limit_up_count": 0,
+        "max_streak": 0,
+        "amount": 134580271288.0,
+        "code": "881121.TI",
+        "status": "ok"
+      },
+      {
         "name": "光伏设备",
         "members": 73,
         "priced": 73,
@@ -6496,21 +6278,6 @@
         "status": "ok"
       },
       {
-        "name": "专用设备",
-        "members": 202,
-        "priced": 202,
-        "momentum": 1.768244477734255,
-        "emotion_diff": 0.309107734104048,
-        "s_score": 1.1517163600424871,
-        "final_score": 0.6295028751471685,
-        "up_count": 173,
-        "limit_up_count": 1,
-        "max_streak": 1,
-        "amount": 22856025878.3,
-        "code": "881118.TI",
-        "status": "ok"
-      },
-      {
         "name": "白色家电",
         "members": 44,
         "priced": 44,
@@ -6523,6 +6290,36 @@
         "max_streak": 0,
         "amount": 12885914873.7,
         "code": "881131.TI",
+        "status": "ok"
+      },
+      {
+        "name": "小金属",
+        "members": 30,
+        "priced": 30,
+        "momentum": 2.417888819779396,
+        "emotion_diff": 0.22932370391204088,
+        "s_score": 1.0,
+        "final_score": 0.5544792197993241,
+        "up_count": 29,
+        "limit_up_count": 0,
+        "max_streak": 0,
+        "amount": 22779706070.0,
+        "code": "881170.TI",
+        "status": "ok"
+      },
+      {
+        "name": "专用设备",
+        "members": 202,
+        "priced": 202,
+        "momentum": 1.7604076529940642,
+        "emotion_diff": 0.30304911902362547,
+        "s_score": 1.0,
+        "final_score": 0.5334899883622993,
+        "up_count": 173,
+        "limit_up_count": 0,
+        "max_streak": 0,
+        "amount": 22856025878.3,
+        "code": "881118.TI",
         "status": "ok"
       },
       {
@@ -6571,21 +6368,6 @@
         "status": "ok"
       },
       {
-        "name": "环保设备",
-        "members": 30,
-        "priced": 30,
-        "momentum": 1.1409247347001135,
-        "emotion_diff": 0.28944549267447217,
-        "s_score": 1.1517163600424871,
-        "final_score": 0.380337653285198,
-        "up_count": 24,
-        "limit_up_count": 1,
-        "max_streak": 1,
-        "amount": 1696234133.7,
-        "code": "881284.TI",
-        "status": "ok"
-      },
-      {
         "name": "其他电子",
         "members": 34,
         "priced": 34,
@@ -6598,51 +6380,6 @@
         "max_streak": 0,
         "amount": 5986471945.0,
         "code": "881123.TI",
-        "status": "ok"
-      },
-      {
-        "name": "建筑装饰",
-        "members": 144,
-        "priced": 144,
-        "momentum": 1.3605146854897647,
-        "emotion_diff": 0.20154657097179854,
-        "s_score": 1.3648510476127127,
-        "final_score": 0.37425180622989795,
-        "up_count": 118,
-        "limit_up_count": 2,
-        "max_streak": 2,
-        "amount": 15418591336.2,
-        "code": "881116.TI",
-        "status": "ok"
-      },
-      {
-        "name": "电网设备",
-        "members": 140,
-        "priced": 140,
-        "momentum": 1.744631778121763,
-        "emotion_diff": 0.17382916158104636,
-        "s_score": 1.1517163600424871,
-        "final_score": 0.3492785780174688,
-        "up_count": 129,
-        "limit_up_count": 1,
-        "max_streak": 1,
-        "amount": 13537644970.2,
-        "code": "881278.TI",
-        "status": "ok"
-      },
-      {
-        "name": "化学制品",
-        "members": 184,
-        "priced": 184,
-        "momentum": 1.4871756642592375,
-        "emotion_diff": 0.20204861103798785,
-        "s_score": 1.1517163600424871,
-        "final_score": 0.3460697788491473,
-        "up_count": 164,
-        "limit_up_count": 2,
-        "max_streak": 1,
-        "amount": 17627722567.5,
-        "code": "881109.TI",
         "status": "ok"
       },
       {
@@ -6676,18 +6413,33 @@
         "status": "ok"
       },
       {
-        "name": "家居用品",
-        "members": 99,
-        "priced": 99,
-        "momentum": 1.0781346987116547,
-        "emotion_diff": 0.24028136402586403,
-        "s_score": 1.1517163600424871,
-        "final_score": 0.29835866022264107,
-        "up_count": 83,
-        "limit_up_count": 1,
-        "max_streak": 1,
-        "amount": 5673257183.9,
-        "code": "881139.TI",
+        "name": "化学制品",
+        "members": 184,
+        "priced": 184,
+        "momentum": 1.477441380245533,
+        "emotion_diff": 0.18108168073198264,
+        "s_score": 1.0,
+        "final_score": 0.26753756831784137,
+        "up_count": 164,
+        "limit_up_count": 0,
+        "max_streak": 0,
+        "amount": 17627722567.5,
+        "code": "881109.TI",
+        "status": "ok"
+      },
+      {
+        "name": "电网设备",
+        "members": 140,
+        "priced": 140,
+        "momentum": 1.6981980241513353,
+        "emotion_diff": 0.15632531699261534,
+        "s_score": 1.0,
+        "final_score": 0.2654713444416905,
+        "up_count": 129,
+        "limit_up_count": 0,
+        "max_streak": 0,
+        "amount": 13537644970.2,
+        "code": "881278.TI",
         "status": "ok"
       },
       {
@@ -6703,6 +6455,36 @@
         "max_streak": 0,
         "amount": 1913324455.9,
         "code": "881135.TI",
+        "status": "ok"
+      },
+      {
+        "name": "家居用品",
+        "members": 99,
+        "priced": 99,
+        "momentum": 1.062263424694943,
+        "emotion_diff": 0.2332511548666159,
+        "s_score": 1.0,
+        "final_score": 0.24777417058266193,
+        "up_count": 83,
+        "limit_up_count": 0,
+        "max_streak": 0,
+        "amount": 5673257183.9,
+        "code": "881139.TI",
+        "status": "ok"
+      },
+      {
+        "name": "建筑装饰",
+        "members": 144,
+        "priced": 144,
+        "momentum": 1.3173906874108114,
+        "emotion_diff": 0.18019144034754134,
+        "s_score": 1.0,
+        "final_score": 0.2373825254649917,
+        "up_count": 118,
+        "limit_up_count": 0,
+        "max_streak": 0,
+        "amount": 15418591336.2,
+        "code": "881116.TI",
         "status": "ok"
       },
       {
@@ -6748,6 +6530,21 @@
         "max_streak": 0,
         "amount": 6884613194.0,
         "code": "881133.TI",
+        "status": "ok"
+      },
+      {
+        "name": "环保设备",
+        "members": 30,
+        "priced": 30,
+        "momentum": 0.837712709033226,
+        "emotion_diff": 0.2278126445062706,
+        "s_score": 1.0,
+        "final_score": 0.1908415475813712,
+        "up_count": 24,
+        "limit_up_count": 0,
+        "max_streak": 0,
+        "amount": 1696234133.7,
+        "code": "881284.TI",
         "status": "ok"
       },
       {
@@ -6946,21 +6743,6 @@
         "status": "ok"
       },
       {
-        "name": "零售",
-        "members": 71,
-        "priced": 71,
-        "momentum": 0.2724633742476158,
-        "emotion_diff": 0.06678696338756228,
-        "s_score": 1.1517163600424871,
-        "final_score": 0.020957784216472878,
-        "up_count": 52,
-        "limit_up_count": 1,
-        "max_streak": 1,
-        "amount": 6291546883.0,
-        "code": "881158.TI",
-        "status": "ok"
-      },
-      {
         "name": "煤炭开采加工",
         "members": 34,
         "priced": 34,
@@ -7018,6 +6800,21 @@
         "max_streak": 0,
         "amount": 16693300448.0,
         "code": "881157.TI",
+        "status": "ok"
+      },
+      {
+        "name": "零售",
+        "members": 71,
+        "priced": 71,
+        "momentum": 0.23304885085401522,
+        "emotion_diff": 0.05224985859808938,
+        "s_score": 1.0,
+        "final_score": 0.012176769503569516,
+        "up_count": 52,
+        "limit_up_count": 0,
+        "max_streak": 0,
+        "amount": 6291546883.0,
+        "code": "881158.TI",
         "status": "ok"
       },
       {
@@ -7264,13 +7061,13 @@
         "name": "环境治理",
         "members": 110,
         "priced": 110,
-        "momentum": -1.0411419495487535,
-        "emotion_diff": 0.07916110986503842,
-        "s_score": 1.3648510476127127,
-        "final_score": -0.11248822847505084,
+        "momentum": -1.0695004410680955,
+        "emotion_diff": 0.07309522843355096,
+        "s_score": 1.0,
+        "final_score": -0.07817537904965595,
         "up_count": 86,
-        "limit_up_count": 1,
-        "max_streak": 2,
+        "limit_up_count": 0,
+        "max_streak": 0,
         "amount": 10442554079.9,
         "code": "881181.TI",
         "status": "ok"
@@ -7300,7 +7097,7 @@
       "upper": 0.7,
       "lower": -0.7
     },
-    "as_of": "2026-12-31",
+    "as_of": "2027-01-01",
     "coverage": {
       "indices": 13,
       "with_close": 13,
@@ -7610,10 +7407,10 @@
     ]
   },
   "bigv": {
-    "as_of": "2026-12-31",
+    "as_of": "2027-01-01",
     "window": [
-      "2026-12-27",
-      "2026-12-31"
+      "2026-12-28",
+      "2027-01-01"
     ],
     "days": 5,
     "rows": [
@@ -9026,12 +8823,12 @@
     ],
     "freshness": {
       "collected_on": "2026-11-28",
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "latest_item": "2026-11-27",
       "status": "stale",
       "problems": [
-        "采集日 2026-11-28 早于截止日 2026-12-31，截止日当天的条目可能还没追加",
-        "最新条目 2026-11-27 早于窗口起点 2026-12-27，窗口内没有数据"
+        "采集日 2026-11-28 早于截止日 2027-01-01，截止日当天的条目可能还没追加",
+        "最新条目 2026-11-27 早于窗口起点 2026-12-28，窗口内没有数据"
       ]
     }
   },
@@ -9039,7 +8836,7 @@
   "volume_price": {
     "mode": "cross_section",
     "model": "板块横截面（单日收盘）",
-    "as_of": "2026-12-31",
+    "as_of": "2027-01-01",
     "why": "",
     "counts": {
       "total": 91,
@@ -9282,51 +9079,7 @@
       "small_pct": 2.18,
       "spread": -1.29
     },
-    "themes": [
-      {
-        "name": "其他",
-        "count": 7,
-        "examples": [
-          "天普股份",
-          "国网信通",
-          "网宿科技"
-        ]
-      },
-      {
-        "name": "机器人",
-        "count": 6,
-        "examples": [
-          "福莱蒽特",
-          "新坐标",
-          "众诚科技"
-        ]
-      },
-      {
-        "name": "算力/液冷/数据中心",
-        "count": 3,
-        "examples": [
-          "迪普科技",
-          "优刻得-W",
-          "征和工业"
-        ]
-      },
-      {
-        "name": "新能源/电力设备",
-        "count": 2,
-        "examples": [
-          "乐凯胶片",
-          "常友科技"
-        ]
-      },
-      {
-        "name": "并购重组/国资",
-        "count": 2,
-        "examples": [
-          "威派格",
-          "粤宏远Ａ"
-        ]
-      }
-    ],
+    "themes": [],
     "intraday": {
       "true_support": [
         {
@@ -9432,27 +9185,17 @@
         }
       ]
     },
-    "limit_up_structure": {
-      "total": 20,
-      "max_board": 3,
-      "max_board_name": "天普股份",
-      "multi_board_count": 1,
-      "first_board_count": 19,
-      "early_count": 0,
-      "afternoon_count": 20,
-      "total_seal_yi": 11.5,
-      "median_seal_wan": 2577.0
-    },
+    "limit_up_structure": {},
     "sentiment": {
-      "score": 72,
-      "level": "活跃",
+      "score": 84,
+      "level": "过热",
       "divergence": "",
       "components": {
         "breadth": 21.8,
         "extremes": 19.5,
         "support": 17.7,
-        "ladder": 8.5,
-        "seal": 5.0
+        "ladder": 13.1,
+        "seal": 11.7
       }
     },
     "narrative": [
@@ -9461,24 +9204,24 @@
       "九成板块翻红、离散度不大 → 是普涨（风险偏好整体回暖），不是某条主线的独立行情。",
       "沪深300 +0.89% vs 中证1000 +2.18%（差 -1.29 个百分点）→ 小盘活、权重拖后腿。",
       "成交额前 20 平均 +2.69%、后 20 平均 +1.23%——钱留在成交活跃的板块里，量价互相印证；最大的一块是半导体，占两市成交 10.2%，今日 +2.33%。",
-      "涨停 20 只里，7 只集中在「其他」（天普股份、国网信通、网宿科技）；其次 机器人 6 只、算力/液冷/数据中心 3 只——赚钱效应就看这几条链。",
       "隔夜 vs 日内（APM 日内动量拆分）：盘中低开走阳真承接：软件开发（隔夜 +1.18% → 日内 +6.45%，分位 0.97）、有色金属（隔夜 -0.59% → 日内 +4.83%，分位 0.97）、IT服务（隔夜 +0.43% → 日内 +4.76%，分位 0.91）。",
-      "情绪温度 72/100（活跃：宽度 22/25 · 极值 20/25 · 日内承接 18/20 · 连板 8/15 · 封板 5/15）；最高 3 连板（天普股份），连板 1 / 首板 19，封单合计 11.50 亿。"
+      "情绪温度 84/100（过热：宽度 22/25 · 极值 20/25 · 日内承接 18/20 · 连板 13/15 · 封板 12/15）。"
     ]
   },
   "decision": {
     "version": "risk-sector-v1",
-    "as_of": "2026-12-31",
+    "as_of": "2027-01-01",
     "risk": {
-      "mode": "neutral",
-      "label": "中性",
-      "score": 64,
-      "max_position_pct": 30,
-      "stance": "只看最强方向，小仓等待确认",
+      "mode": "attack",
+      "label": "进攻",
+      "score": 72,
+      "max_position_pct": 45,
+      "stance": "盘面过热：保持进攻观察，但不追高",
       "reasons": [
-        "盘面情绪 72/100 · 活跃",
+        "盘面情绪 84/100 · 过热",
         "RRG 领先/改善 45/91",
-        "全 A 上涨/下跌 4759/711"
+        "全 A 上涨/下跌 4759/711",
+        "情绪过热，仓位上限主动下调"
       ],
       "single_trade_risk_pct": 0.5,
       "note": "仓位是通用纪律模板，不是个性化投资建议"
@@ -9492,7 +9235,7 @@
         "role": "持续领先",
         "quadrant": "领先",
         "today_pct": 2.54,
-        "rs_ratio": 121.72,
+        "rs_ratio": 121.86,
         "rs_mom": 122.25,
         "persistence": {
           "favourable": 6,
@@ -9518,8 +9261,8 @@
         "role": "持续领先",
         "quadrant": "领先",
         "today_pct": 1.18,
-        "rs_ratio": 106.86,
-        "rs_mom": 126.54,
+        "rs_ratio": 107.19,
+        "rs_mom": 126.77,
         "persistence": {
           "favourable": 6,
           "samples": 6
@@ -9542,8 +9285,8 @@
         "role": "持续领先",
         "quadrant": "领先",
         "today_pct": -1.46,
-        "rs_ratio": 145.61,
-        "rs_mom": 132.27,
+        "rs_ratio": 146.33,
+        "rs_mom": 133.02,
         "persistence": {
           "favourable": 6,
           "samples": 6
@@ -9561,13 +9304,13 @@
       {
         "thscode": "881274.TI",
         "name": "影视院线",
-        "score": 74,
+        "score": 73,
         "status": "改善观察",
         "role": "改善候选",
         "quadrant": "改善",
         "today_pct": 2.47,
-        "rs_ratio": 97.7,
-        "rs_mom": 127.46,
+        "rs_ratio": 97.19,
+        "rs_mom": 125.72,
         "persistence": {
           "favourable": 6,
           "samples": 6
@@ -9585,20 +9328,20 @@
       {
         "thscode": "881164.TI",
         "name": "文化传媒",
-        "score": 72,
+        "score": 69,
         "status": "改善观察",
         "role": "改善候选",
         "quadrant": "改善",
         "today_pct": 2.83,
-        "rs_ratio": 99.78,
-        "rs_mom": 114.01,
+        "rs_ratio": 99.31,
+        "rs_mom": 112.87,
         "persistence": {
           "favourable": 6,
           "samples": 6
         },
         "reasons": [
           "改善象限",
-          "新进改善",
+          "保持改善",
           "近6期有6期位于领先/改善"
         ],
         "risks": [
@@ -9613,7 +9356,7 @@
     "note": "机会池是观察顺序，不是买入指令；板块指数不可直接成交"
   },
   "ah_leaders": {
-    "as_of": "2026-12-31",
+    "as_of": "2027-01-01",
     "selection": "板块当前成分股中的 A/H 同公司；按 A 股近 20 日平均成交额动态选 1 只",
     "history_window": "约 130 个交易日；网页/Kindle 压缩为最近 26 周",
     "coverage": {
@@ -9921,7 +9664,7 @@
             "return_6m_pct": 19.36549900859219,
             "max_drawdown_pct": -13.793103448275868,
             "return_20d_pct": -6.279190451478989,
-            "avg_turnover_20": 56212709.0,
+            "avg_turnover_20": 56212711.5,
             "volume_ratio_20": 0.8637389969968493,
             "signal": "价跌量缩"
           },
@@ -10158,7 +9901,7 @@
               34.8,
               36.12,
               9208304.0,
-              327215000.0
+              327215050.0
             ]
           ]
         }
@@ -10461,7 +10204,7 @@
             "return_6m_pct": 11.04807097173508,
             "max_drawdown_pct": -16.143566413682976,
             "return_20d_pct": 10.410256410256412,
-            "avg_turnover_20": 644597277.0,
+            "avg_turnover_20": 644597278.5,
             "volume_ratio_20": 0.7572110740033954,
             "signal": "价升量缩"
           },
@@ -10698,7 +10441,7 @@
               41.98,
               43.06,
               61095573.0,
-              2605248070.0
+              2605248100.0
             ]
           ]
         }
@@ -10995,7 +10738,7 @@
             "return_6m_pct": 4.464285714285698,
             "max_drawdown_pct": -19.718309859154935,
             "return_20d_pct": -0.8474576271186418,
-            "avg_turnover_20": 4893610.5,
+            "avg_turnover_20": 4893608.5,
             "volume_ratio_20": 0.5295541883369185,
             "signal": "量价平稳"
           },
@@ -11232,7 +10975,7 @@
               0.57,
               0.585,
               41340140.0,
-              23921350.0
+              23921310.0
             ]
           ]
         }
@@ -11529,7 +11272,7 @@
             "return_6m_pct": -22.6932668329177,
             "max_drawdown_pct": -49.688936975926424,
             "return_20d_pct": 10.152284263959398,
-            "avg_turnover_20": 20179239.0,
+            "avg_turnover_20": 20179238.5,
             "volume_ratio_20": 4.97513442245278,
             "signal": "价升量增"
           },
@@ -11766,7 +11509,7 @@
               2.06,
               2.17,
               24844000.0,
-              53155330.0
+              53155320.0
             ]
           ]
         }
@@ -12069,7 +11812,7 @@
             "return_6m_pct": -2.706280335343436,
             "max_drawdown_pct": -41.39004149377593,
             "return_20d_pct": 5.755395683453246,
-            "avg_turnover_20": 944873238.0,
+            "avg_turnover_20": 944873237.0,
             "volume_ratio_20": 0.5221305562903741,
             "signal": "价升量缩"
           },
@@ -12306,7 +12049,7 @@
               24.1,
               26.46,
               180103144.0,
-              4594572120.0
+              4594572100.0
             ]
           ]
         }
@@ -12603,7 +12346,7 @@
             "return_6m_pct": -17.97752808988764,
             "max_drawdown_pct": -32.065217391304344,
             "return_20d_pct": 1.388888888888884,
-            "avg_turnover_20": 11092188.5,
+            "avg_turnover_20": 11092187.0,
             "volume_ratio_20": 8.817449571005543,
             "signal": "量价平稳"
           },
@@ -12840,7 +12583,7 @@
               0.625,
               0.73,
               245948000.0,
-              200656850.0
+              200656820.0
             ]
           ]
         }
@@ -13137,7 +12880,7 @@
             "return_6m_pct": -1.2634238787113006,
             "max_drawdown_pct": -37.45397159389795,
             "return_20d_pct": 17.430503380916605,
-            "avg_turnover_20": 55027426.5,
+            "avg_turnover_20": 55027427.5,
             "volume_ratio_20": 0.7472123013208839,
             "signal": "价升量缩"
           },
@@ -13374,7 +13117,7 @@
               14.99,
               15.63,
               21125020.0,
-              330770580.0
+              330770600.0
             ]
           ]
         }
@@ -13671,7 +13414,7 @@
             "return_6m_pct": 4.21364985163204,
             "max_drawdown_pct": -16.32,
             "return_20d_pct": 1.6792125072379704,
-            "avg_turnover_20": 81241847.5,
+            "avg_turnover_20": 81241849.0,
             "volume_ratio_20": 0.7039414089026736,
             "signal": "量价平稳"
           },
@@ -13908,7 +13651,7 @@
               17.18,
               17.56,
               11299568.0,
-              196917080.0
+              196917110.0
             ]
           ]
         }
@@ -14205,7 +13948,7 @@
             "return_6m_pct": -5.923344947735187,
             "max_drawdown_pct": -27.432885906040262,
             "return_20d_pct": 10.000000000000009,
-            "avg_turnover_20": 59097453.0,
+            "avg_turnover_20": 59097450.5,
             "volume_ratio_20": 0.8061464875422697,
             "signal": "价升量缩"
           },
@@ -14442,7 +14185,7 @@
               2.815,
               2.97,
               74942448.0,
-              217636900.0
+              217636850.0
             ]
           ]
         }
@@ -14739,7 +14482,7 @@
             "return_6m_pct": -77.54291842609591,
             "max_drawdown_pct": -81.69032891773776,
             "return_20d_pct": -28.95408163265306,
-            "avg_turnover_20": 21145959.0,
+            "avg_turnover_20": 21145957.0,
             "volume_ratio_20": 0.5490406232028023,
             "signal": "价跌量缩"
           },
@@ -14976,7 +14719,7 @@
               82.3,
               83.55,
               862400.0,
-              78987160.0
+              78987120.0
             ]
           ]
         }
@@ -16347,7 +16090,7 @@
             "return_6m_pct": -38.500459981600734,
             "max_drawdown_pct": -44.15475189234651,
             "return_20d_pct": -14.18485237483954,
-            "avg_turnover_20": 9154221.5,
+            "avg_turnover_20": 9154222.5,
             "volume_ratio_20": 0.5900216553166042,
             "signal": "价跌量缩"
           },
@@ -16584,7 +16327,7 @@
               6.57,
               6.685,
               3995400.0,
-              26871900.0
+              26871920.0
             ]
           ]
         }
@@ -16881,7 +16624,7 @@
             "return_6m_pct": -33.17553097273884,
             "max_drawdown_pct": -35.47679827102876,
             "return_20d_pct": -16.059870550161804,
-            "avg_turnover_20": 253430281.5,
+            "avg_turnover_20": 253430282.0,
             "volume_ratio_20": 1.7227470245502823,
             "signal": "价跌量增"
           },
@@ -17118,7 +16861,7 @@
               40.26,
               41.5,
               19534286.0,
-              812807970.0
+              812807980.0
             ]
           ]
         }
@@ -17415,7 +17158,7 @@
             "return_6m_pct": -17.832647462277095,
             "max_drawdown_pct": -43.67755532139094,
             "return_20d_pct": 7.443946188340811,
-            "avg_turnover_20": 1522371142.5,
+            "avg_turnover_20": 1522371142.0,
             "volume_ratio_20": 0.967092468084916,
             "signal": "量价平稳"
           },
@@ -17652,7 +17395,7 @@
               54.5,
               59.9,
               100983704.0,
-              5842304640.0
+              5842304630.0
             ]
           ]
         }
@@ -18489,7 +18232,7 @@
             "return_6m_pct": -55.87370072563247,
             "max_drawdown_pct": -67.0348380749985,
             "return_20d_pct": -28.122344944774845,
-            "avg_turnover_20": 1514921698.5,
+            "avg_turnover_20": 1514921700.5,
             "volume_ratio_20": 0.7557585950076219,
             "signal": "价跌量缩"
           },
@@ -18699,7 +18442,7 @@
               416.4,
               423.0,
               9527996.0,
-              4126499280.0
+              4126499320.0
             ]
           ]
         }
@@ -19002,7 +18745,7 @@
             "return_6m_pct": 25.916518905448793,
             "max_drawdown_pct": -10.861155745997742,
             "return_20d_pct": 5.840886203423956,
-            "avg_turnover_20": 510975373.0,
+            "avg_turnover_20": 510975370.5,
             "volume_ratio_20": 0.8650066718333131,
             "signal": "价升量缩"
           },
@@ -19239,7 +18982,7 @@
               103.8,
               105.1,
               12246946.0,
-              1288370330.0
+              1288370280.0
             ]
           ]
         }
@@ -19542,7 +19285,7 @@
             "return_6m_pct": -2.2837993861057226,
             "max_drawdown_pct": -27.523741515024668,
             "return_20d_pct": 10.333863275039757,
-            "avg_turnover_20": 37896467.5,
+            "avg_turnover_20": 37896468.5,
             "volume_ratio_20": 0.7572736338228114,
             "signal": "价升量缩"
           },
@@ -19779,7 +19522,7 @@
               101.4,
               104.1,
               978661.0,
-              102274980.0
+              102275000.0
             ]
           ]
         }
@@ -20076,7 +19819,7 @@
             "return_6m_pct": -7.2077922077922185,
             "max_drawdown_pct": -25.518058022498526,
             "return_20d_pct": 2.9538904899135243,
-            "avg_turnover_20": 33276253.0,
+            "avg_turnover_20": 33276255.0,
             "volume_ratio_20": 0.6230700058940035,
             "signal": "价升量缩"
           },
@@ -20313,7 +20056,7 @@
               27.56,
               28.58,
               3411877.0,
-              96140290.0
+              96140330.0
             ]
           ]
         }
@@ -20622,7 +20365,7 @@
             "return_6m_pct": -52.98507462686568,
             "max_drawdown_pct": -58.823529411764696,
             "return_20d_pct": 1.6129032258064502,
-            "avg_turnover_20": 265200.0,
+            "avg_turnover_20": 265198.5,
             "volume_ratio_20": 0.564844794596124,
             "signal": "量价平稳"
           },
@@ -20859,7 +20602,7 @@
               0.255,
               0.315,
               10122000.0,
-              3121960.0
+              3121930.0
             ]
           ]
         }
@@ -21168,7 +20911,7 @@
             "return_6m_pct": -29.93981083404986,
             "max_drawdown_pct": -33.9917695473251,
             "return_20d_pct": -10.853391684901537,
-            "avg_turnover_20": 83730093.0,
+            "avg_turnover_20": 83730091.0,
             "volume_ratio_20": 0.6263280751357768,
             "signal": "价跌量缩"
           },
@@ -21405,7 +21148,7 @@
               39.96,
               40.74,
               10351009.0,
-              419115850.0
+              419115810.0
             ]
           ]
         }
@@ -21702,7 +21445,7 @@
             "return_6m_pct": -10.563928394537603,
             "max_drawdown_pct": -23.412164327372942,
             "return_20d_pct": 4.983388704318958,
-            "avg_turnover_20": 9911461.5,
+            "avg_turnover_20": 9911462.5,
             "volume_ratio_20": 0.8005456140469616,
             "signal": "价升量缩"
           },
@@ -21939,7 +21682,7 @@
               12.4,
               12.64,
               2717380.0,
-              34088870.0
+              34088890.0
             ]
           ]
         }
@@ -22770,7 +22513,7 @@
             "return_6m_pct": -3.871593614957225,
             "max_drawdown_pct": -14.247912015215425,
             "return_20d_pct": 2.9272898961284266,
-            "avg_turnover_20": 17174698.0,
+            "avg_turnover_20": 17174696.0,
             "volume_ratio_20": 1.1492801290902412,
             "signal": "价升量增"
           },
@@ -23007,7 +22750,7 @@
               10.63,
               10.9,
               5032393.0,
-              54371670.0
+              54371630.0
             ]
           ]
         }
@@ -23304,7 +23047,7 @@
             "return_6m_pct": 6.4233315441044825,
             "max_drawdown_pct": -33.06356872470957,
             "return_20d_pct": 7.4421965317919,
-            "avg_turnover_20": 3132155.5,
+            "avg_turnover_20": 3132154.0,
             "volume_ratio_20": 0.4873788730709415,
             "signal": "价升量缩"
           },
@@ -23541,7 +23284,7 @@
               27.5,
               29.74,
               369900.0,
-              10857999.999999998
+              10857970.0
             ]
           ]
         }
@@ -23838,7 +23581,7 @@
             "return_6m_pct": 13.548387096774196,
             "max_drawdown_pct": -21.136767317939597,
             "return_20d_pct": 12.820512820512842,
-            "avg_turnover_20": 48014574.5,
+            "avg_turnover_20": 48014576.0,
             "volume_ratio_20": 0.7906519330559524,
             "signal": "价升量缩"
           },
@@ -24075,7 +23818,7 @@
               2.48,
               2.64,
               76362580.0,
-              194639540.0
+              194639570.0
             ]
           ]
         }
@@ -24372,7 +24115,7 @@
             "return_6m_pct": -31.285903667697745,
             "max_drawdown_pct": -39.31451612903226,
             "return_20d_pct": -4.012345679012352,
-            "avg_turnover_20": 8108375.0,
+            "avg_turnover_20": 8108373.5,
             "volume_ratio_20": 1.1038891098245576,
             "signal": "价跌量增"
           },
@@ -24609,7 +24352,7 @@
               1.515,
               1.555,
               17657000.0,
-              27341480.0
+              27341450.0
             ]
           ]
         }
@@ -24906,7 +24649,7 @@
             "return_6m_pct": 54.16303572843224,
             "max_drawdown_pct": -10.15625,
             "return_20d_pct": 10.505394662123813,
-            "avg_turnover_20": 290563544.5,
+            "avg_turnover_20": 290563544.0,
             "volume_ratio_20": 0.7888898968052571,
             "signal": "价升量缩"
           },
@@ -25143,7 +24886,7 @@
               18.28,
               19.46,
               54621739.0,
-              1038077040.0
+              1038077030.0
             ]
           ]
         }
@@ -25440,7 +25183,7 @@
             "return_6m_pct": 13.480392156862742,
             "max_drawdown_pct": -14.46028513238289,
             "return_20d_pct": 6.192660550458706,
-            "avg_turnover_20": 7824911.5,
+            "avg_turnover_20": 7824912.0,
             "volume_ratio_20": 0.9316875725384328,
             "signal": "量价平稳"
           },
@@ -25677,7 +25420,7 @@
               2.12,
               2.315,
               27071980.0,
-              59965820.0
+              59965830.0
             ]
           ]
         }
@@ -25974,7 +25717,7 @@
             "return_6m_pct": -29.910714285714278,
             "max_drawdown_pct": -33.928571428571416,
             "return_20d_pct": 3.063457330415753,
-            "avg_turnover_20": 41472817.0,
+            "avg_turnover_20": 41472815.5,
             "volume_ratio_20": 0.8809609782455381,
             "signal": "价升量缩"
           },
@@ -26211,7 +25954,7 @@
               2.295,
               2.355,
               63189332.0,
-              148416610.0
+              148416580.0
             ]
           ]
         }
@@ -26508,7 +26251,7 @@
             "return_6m_pct": 6.102588362505901,
             "max_drawdown_pct": -16.890721156718634,
             "return_20d_pct": 6.802721088435382,
-            "avg_turnover_20": 18792976.0,
+            "avg_turnover_20": 18792974.0,
             "volume_ratio_20": 0.8123033068869545,
             "signal": "价升量缩"
           },
@@ -26745,7 +26488,7 @@
               30.18,
               31.4,
               3456752.0,
-              107081660.0
+              107081620.0
             ]
           ]
         }
@@ -27576,7 +27319,7 @@
             "return_6m_pct": 30.374577544123184,
             "max_drawdown_pct": -7.105194270969662,
             "return_20d_pct": 8.96002510690046,
-            "avg_turnover_20": 602239244.0,
+            "avg_turnover_20": 602239243.0,
             "volume_ratio_20": 1.0654351507368072,
             "signal": "量价平稳"
           },
@@ -27813,7 +27556,7 @@
               53.5,
               55.55,
               40708977.0,
-              2230397480.0
+              2230397460.0
             ]
           ]
         }
@@ -28110,7 +27853,7 @@
             "return_6m_pct": 3.709102369649564,
             "max_drawdown_pct": -15.958795837893236,
             "return_20d_pct": -0.8474576271186529,
-            "avg_turnover_20": 1132244976.0,
+            "avg_turnover_20": 1132244977.5,
             "volume_ratio_20": 0.6234404845552861,
             "signal": "量价平稳"
           },
@@ -28347,7 +28090,7 @@
               51.1,
               52.65,
               85606852.0,
-              4464238130.0
+              4464238160.0
             ]
           ]
         }
@@ -29178,7 +28921,7 @@
             "return_6m_pct": -17.428474691044514,
             "max_drawdown_pct": -28.857772006097914,
             "return_20d_pct": 0.4634397528321399,
-            "avg_turnover_20": 51354957.0,
+            "avg_turnover_20": 51354958.0,
             "volume_ratio_20": 1.6525653610707876,
             "signal": "量价平稳"
           },
@@ -29415,7 +29158,7 @@
               37.82,
               39.02,
               3295380.0,
-              127347480.0
+              127347500.0
             ]
           ]
         }
@@ -29724,7 +29467,7 @@
             "return_6m_pct": 8.002689979825162,
             "max_drawdown_pct": -5.921855921855935,
             "return_20d_pct": 3.0147530468248807,
-            "avg_turnover_20": 1021355893.0,
+            "avg_turnover_20": 1021355895.0,
             "volume_ratio_20": 0.9156640822545126,
             "signal": "量价平稳"
           },
@@ -29961,7 +29704,7 @@
               78.85,
               80.3,
               59534761.0,
-              4761768400.0
+              4761768440.0
             ]
           ]
         }
@@ -30798,7 +30541,7 @@
             "return_6m_pct": 4.062186559679026,
             "max_drawdown_pct": -32.345523329129875,
             "return_20d_pct": 10.470275066548362,
-            "avg_turnover_20": 20103932.5,
+            "avg_turnover_20": 20103930.5,
             "volume_ratio_20": 0.6790461746797749,
             "signal": "价升量缩"
           },
@@ -31035,7 +30778,7 @@
               11.13,
               12.45,
               12691600.0,
-              149385670.0
+              149385630.0
             ]
           ]
         }
@@ -31338,7 +31081,7 @@
             "return_6m_pct": -17.212041884816752,
             "max_drawdown_pct": -47.6303317535545,
             "return_20d_pct": 13.75899280575541,
-            "avg_turnover_20": 314250197.5,
+            "avg_turnover_20": 314250199.0,
             "volume_ratio_20": 0.7413787923101021,
             "signal": "价升量缩"
           },
@@ -31575,7 +31318,7 @@
               10.94,
               12.65,
               149592852.0,
-              1787849690.0
+              1787849720.0
             ]
           ]
         }
@@ -31872,7 +31615,7 @@
             "return_6m_pct": -2.706280335343436,
             "max_drawdown_pct": -41.39004149377593,
             "return_20d_pct": 5.755395683453246,
-            "avg_turnover_20": 944873238.0,
+            "avg_turnover_20": 944873237.0,
             "volume_ratio_20": 0.5221305562903741,
             "signal": "价升量缩"
           },
@@ -32109,7 +31852,7 @@
               24.1,
               26.46,
               180103144.0,
-              4594572120.0
+              4594572100.0
             ]
           ]
         }
@@ -32856,7 +32599,7 @@
             "return_6m_pct": 38.13841416575296,
             "max_drawdown_pct": -19.48764867337602,
             "return_20d_pct": 8.846352819451631,
-            "avg_turnover_20": 896106379.5,
+            "avg_turnover_20": 896106380.5,
             "volume_ratio_20": 0.7398973113584925,
             "signal": "价升量缩"
           },
@@ -33093,7 +32836,7 @@
               195.8,
               210.4,
               13483328.0,
-              2739536220.0
+              2739536240.0
             ]
           ]
         }
@@ -33930,7 +33673,7 @@
             "return_6m_pct": -29.71014492753623,
             "max_drawdown_pct": -37.83783783783784,
             "return_20d_pct": -8.490566037735858,
-            "avg_turnover_20": 1379357.5,
+            "avg_turnover_20": 1379356.0,
             "volume_ratio_20": 1.0049063657235964,
             "signal": "量价平稳"
           },
@@ -34167,7 +33910,7 @@
               0.45,
               0.485,
               17864183.0,
-              8490320.0
+              8490290.0
             ]
           ]
         }
@@ -34464,7 +34207,7 @@
             "return_6m_pct": 18.610129564193166,
             "max_drawdown_pct": -16.635859519408513,
             "return_20d_pct": 4.786680541103028,
-            "avg_turnover_20": 681724533.0,
+            "avg_turnover_20": 681724532.0,
             "volume_ratio_20": 0.666100808643899,
             "signal": "价升量缩"
           },
@@ -34701,7 +34444,7 @@
               9.74,
               10.07,
               269468883.0,
-              2683938350.0
+              2683938330.0
             ]
           ]
         }
@@ -34998,7 +34741,7 @@
             "return_6m_pct": 30.569546687330494,
             "max_drawdown_pct": -8.864468864468867,
             "return_20d_pct": 5.891594658287502,
-            "avg_turnover_20": 3826182.0,
+            "avg_turnover_20": 3826180.0,
             "volume_ratio_20": 0.6248533902823427,
             "signal": "价升量缩"
           },
@@ -35235,7 +34978,7 @@
               6.445,
               6.74,
               3259301.0,
-              21374770.0
+              21374730.0
             ]
           ]
         }
@@ -35982,7 +35725,7 @@
             "return_6m_pct": -57.7922077922078,
             "max_drawdown_pct": -62.48508946322067,
             "return_20d_pct": 2.7667984189723382,
-            "avg_turnover_20": 175290647.5,
+            "avg_turnover_20": 175290645.0,
             "volume_ratio_20": 0.5882660996936838,
             "signal": "价升量缩"
           },
@@ -36219,7 +35962,7 @@
               19.02,
               20.8,
               33471673.0,
-              666914330.0
+              666914280.0
             ]
           ]
         }
@@ -36516,7 +36259,7 @@
             "return_6m_pct": -12.07081545064378,
             "max_drawdown_pct": -31.698113207547163,
             "return_20d_pct": 4.394904458598736,
-            "avg_turnover_20": 69018905.0,
+            "avg_turnover_20": 69018904.0,
             "volume_ratio_20": 0.7229034846074194,
             "signal": "价升量缩"
           },
@@ -36753,7 +36496,7 @@
               15.44,
               16.39,
               11025434.0,
-              176044620.0
+              176044600.0
             ]
           ]
         }
@@ -37050,7 +36793,7 @@
             "return_6m_pct": 39.2077425163178,
             "max_drawdown_pct": -7.495675571785521,
             "return_20d_pct": 9.76042590949422,
-            "avg_turnover_20": 180368658.0,
+            "avg_turnover_20": 180368659.0,
             "volume_ratio_20": 1.4929470259286297,
             "signal": "价升量增"
           },
@@ -37287,7 +37030,7 @@
               5.62,
               6.185,
               135406898.0,
-              801111130.0
+              801111150.0
             ]
           ]
         }
@@ -38010,7 +37753,7 @@
             "return_6m_pct": -22.173913043478265,
             "max_drawdown_pct": -61.46818923327895,
             "return_20d_pct": 16.68839634941328,
-            "avg_turnover_20": 161734266.0,
+            "avg_turnover_20": 161734268.0,
             "volume_ratio_20": 1.256136350904399,
             "signal": "价升量增"
           },
@@ -38247,7 +37990,7 @@
               34.6,
               35.8,
               11601842.0,
-              426985810.0
+              426985850.0
             ]
           ]
         }
@@ -39084,7 +38827,7 @@
             "return_6m_pct": -32.1025641025641,
             "max_drawdown_pct": -47.705627705627705,
             "return_20d_pct": 1.1459129106187849,
-            "avg_turnover_20": 33824138.0,
+            "avg_turnover_20": 33824139.0,
             "volume_ratio_20": 0.5300457663915649,
             "signal": "量价平稳"
           },
@@ -39321,7 +39064,7 @@
               6.36,
               6.62,
               14886437.0,
-              96399240.0
+              96399260.0
             ]
           ]
         }
@@ -39618,7 +39361,7 @@
             "return_6m_pct": -55.002444578732025,
             "max_drawdown_pct": -58.393480027014256,
             "return_20d_pct": -3.4653465346534573,
-            "avg_turnover_20": 951148762.0,
+            "avg_turnover_20": 951148761.0,
             "volume_ratio_20": 0.7901803051756325,
             "signal": "价跌量缩"
           },
@@ -39855,7 +39598,7 @@
               296.6,
               312.0,
               8398422.0,
-              2571572080.0
+              2571572060.0
             ]
           ]
         }
@@ -40152,7 +39895,7 @@
             "return_6m_pct": -31.671283471837487,
             "max_drawdown_pct": -43.843594009983356,
             "return_20d_pct": 1.5089163237311354,
-            "avg_turnover_20": 32910180.5,
+            "avg_turnover_20": 32910182.5,
             "volume_ratio_20": 0.539332001246801,
             "signal": "量价平稳"
           },
@@ -40389,7 +40132,7 @@
               14.23,
               14.8,
               8183656.0,
-              118376610.0
+              118376650.0
             ]
           ]
         }
@@ -40686,7 +40429,7 @@
             "return_6m_pct": -27.9642058165548,
             "max_drawdown_pct": -33.826638477801275,
             "return_20d_pct": -5.014749262536866,
-            "avg_turnover_20": 2053511.5,
+            "avg_turnover_20": 2053509.5,
             "volume_ratio_20": 0.4792214111922141,
             "signal": "价跌量缩"
           },
@@ -40923,7 +40666,7 @@
               1.55,
               1.61,
               5687000.0,
-              9015720.0
+              9015680.0
             ]
           ]
         }
